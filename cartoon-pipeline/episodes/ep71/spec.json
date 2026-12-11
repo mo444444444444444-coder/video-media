@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep71",
+  "slug": "el_dor",
+  "title": "الدَّور",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن احترام الكبير",
+  "moral": "اللي يِحترِم الكبير، الناس تِحترمُه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "الصُّبح، النَّاس وَقفين عَلى البير بِدَورُهم.",
+   "caption": "الصُّبح،\\Nالنَّاس وَقفين عَلى البير بِدَورُهم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف وَصَل مِتأخَّر، وَوَقَف في آخِر الدَّور.",
+   "caption": "يوسُف وَصَل مِتأخَّر،\\Nوَوَقَف في آخِر الدَّور."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "شاف عَمّ سَعد واقِف قُدّامُه، وَشايل شُوّال تِقيل.",
+   "caption": "شاف عَمّ سَعد واقِف قُدّامُه،\\Nوَشايل شُوّال تِقيل."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "يوسُف زُقّ الشُّوّال بِرِجلُه، وَسَبَقُه.",
+   "caption": "يوسُف زُقّ الشُّوّال بِرِجلُه،\\Nوَسَبَقُه."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عَمّ سَعد بُصّ لُه، وَما قالَش حاجة.",
+   "caption": "عَمّ سَعد بُصّ لُه،\\Nوَما قالَش حاجة."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَرى يوسُف، كانَت واقفة ست كَبيرة، أُمّ سَعيد.",
+   "caption": "وَرى يوسُف، كانَت واقفة ست كَبيرة،\\Nأُمّ سَعيد."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "يوسُف مَلأ الجَركَن بِسُرعة، وَطَلَع.",
+   "caption": "يوسُف مَلأ الجَركَن بِسُرعة،\\Nوَطَلَع."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الطَّريق، الجَركَن وَقَع من إيدُه.",
+   "caption": "في الطَّريق،\\Nالجَركَن وَقَع من إيدُه."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "المَيّة اتكَبِّت كُلُّها عَلى الأَرض.",
+   "caption": "المَيّة اتكَبِّت كُلُّها عَلى الأَرض."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف قَعَد عَلى الأَرض، زَعلان.",
+   "caption": "يوسُف قَعَد عَلى الأَرض،\\Nزَعلان."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أُمّ سَعيد وَصَلَت، وَشايلَة جَركَنها.",
+   "caption": "أُمّ سَعيد وَصَلَت،\\Nوَشايلَة جَركَنها."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "شافَت يوسُف قاعِد، فَوَقَفَت جَنبُه.",
+   "caption": "شافَت يوسُف قاعِد،\\Nفَوَقَفَت جَنبُه."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: إِيه اللي حَصَل يا يوسُف؟",
+   "caption": "قالَت: إِيه اللي حَصَل يا يوسُف؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: الجَركَن وَقَع، وَالمَيّة راحَت.",
+   "caption": "يوسُف قال: الجَركَن وَقَع،\\Nوَالمَيّة راحَت."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أُمّ سَعيد فَتَحَت جَركَنها، وَصَبَّت لُه نُصُّه.",
+   "caption": "أُمّ سَعيد فَتَحَت جَركَنها،\\Nوَصَبَّت لُه نُصُّه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: لِيه؟ أَنا سَبَقتُك في الدَّور.",
+   "caption": "يوسُف قال: لِيه؟\\Nأَنا سَبَقتُك في الدَّور."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أُمّ سَعيد قالَت: المَيّة بتروح وَبتيجي، بَس الكَلام الوَحِش بيفضَل.",
+   "caption": "أُمّ سَعيد قالَت: المَيّة بتروح وَبتيجي،\\Nبَس الكَلام الوَحِش بيفضَل."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف سِكِت، وَحَسّ إِنُّه غَلَط.",
+   "caption": "يوسُف سِكِت،\\Nوَحَسّ إِنُّه غَلَط."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَجَع البير، وَلَقى عَمّ سَعد لِسه بيشيل الشُّوّال.",
+   "caption": "رَجَع البير،\\Nوَلَقى عَمّ سَعد لِسه بيشيل الشُّوّال."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: خَلّيني أَشيلُه عَنك يا عَمّ.",
+   "caption": "يوسُف قال: خَلّيني أَشيلُه عَنك يا عَمّ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عَمّ سَعد قال: وِإنتَ مِش مُستَعجِل؟",
+   "caption": "عَمّ سَعد قال: وِإنتَ مِش مُستَعجِل؟"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: لَأ، الدَّور بتاعي، وَأَنا هَستَنّى.",
+   "caption": "يوسُف قال: لَأ، الدَّور بتاعي،\\Nوَأَنا هَستَنّى."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "شال الشُّوّال مَعاه لِحد البيت.",
+   "caption": "شال الشُّوّال مَعاه لِحد البيت."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "عَمّ سَعد قال: شُكراً يا يوسُف، إِنتَ راجِل.",
+   "caption": "عَمّ سَعد قال: شُكراً يا يوسُف،\\Nإِنتَ راجِل."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "يوسُف رَجَع البير، وَوَقَف في آخِر الدَّور من تاني.",
+   "caption": "يوسُف رَجَع البير،\\Nوَوَقَف في آخِر الدَّور من تاني."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "النَّاس بُصُّوا لُه، وَواحِد قال: تَعالَ هنا يا يوسُف.",
+   "caption": "النَّاس بُصُّوا لُه،\\Nوَواحِد قال: تَعالَ هنا يا يوسُف."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَل يوسُف يِستَنّى دَورُه، وَهو مِرتاح.",
+   "caption": "فَضَل يوسُف يِستَنّى دَورُه،\\Nوَهو مِرتاح."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep71_s01.mp3",
+   "audio/ep71_s02.mp3",
+   "audio/ep71_s03.mp3",
+   "audio/ep71_s04.mp3",
+   "audio/ep71_s05.mp3",
+   "audio/ep71_s06.mp3",
+   "audio/ep71_s07.mp3",
+   "audio/ep71_s08.mp3",
+   "audio/ep71_s09.mp3",
+   "audio/ep71_s10.mp3",
+   "audio/ep71_s11.mp3",
+   "audio/ep71_s12.mp3",
+   "audio/ep71_s13.mp3",
+   "audio/ep71_s14.mp3",
+   "audio/ep71_s15.mp3",
+   "audio/ep71_s16.mp3",
+   "audio/ep71_s17.mp3",
+   "audio/ep71_s18.mp3",
+   "audio/ep71_s19.mp3",
+   "audio/ep71_s20.mp3",
+   "audio/ep71_s21.mp3",
+   "audio/ep71_s22.mp3",
+   "audio/ep71_s23.mp3",
+   "audio/ep71_s24.mp3",
+   "audio/ep71_s25.mp3",
+   "audio/ep71_s26.mp3",
+   "audio/ep71_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

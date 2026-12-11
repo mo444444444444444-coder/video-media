@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep73",
+  "slug": "tahouna_ell_laaffat",
+  "title": "الطَّاحونة اللي لَفَّت",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن السؤال",
+  "moral": "اللي يِسأل، يِلاقي الحَل",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "الصُّبح طِلِع، وطاحونة القَرية واقفة مَكانها ما بتِلِفّش.",
+   "caption": "الصُّبح طِلِع،\\Nوطاحونة القَرية واقفة مَكانها ما بتِلِفّش."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "الناس واقفين بالجَنب، وكل واحد شايل شُوال فاضي مُستَنّي دَقيقه.",
+   "caption": "الناس واقفين بالجَنب،\\Nوكل واحد شايل شُوال فاضي مُستَنّي دَقيقه."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عَمّ سليم الطَّحّان خرج، بصّ للشِّراع، وزَفّر زَفرة طويلة.",
+   "caption": "عَمّ سليم الطَّحّان خرج،\\Nبصّ للشِّراع، وزَفّر زَفرة طويلة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "«الرِّيح مِش مَعانا النهارده»، قال، وقعد على السَّلَّم ما لوش نَفَس.",
+   "caption": "«الرِّيح مِش مَعانا النهارده»، قال،\\Nوقعد على السَّلَّم ما لوش نَفَس."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أم كَريم جات بِشُوال القَمح، ورجعت بِيه زي ما جات.",
+   "caption": "أم كَريم جات بِشُوال القَمح،\\Nورجعت بِيه زي ما جات."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كَريم واقف بَعيد، شاف الشُّوالات الفاضية، وحسّ إن فيه حاجة غَلَط.",
+   "caption": "كَريم واقف بَعيد، شاف الشُّوالات الفاضية،\\Nوحسّ إن فيه حاجة غَلَط."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "العَصر، كَريم راح للطاحونة لِوَحده، والشِّراع لِسّه واقف.",
+   "caption": "العَصر، كَريم راح للطاحونة لِوَحده،\\Nوالشِّراع لِسّه واقف."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "رَفَع إيده في الهَوا، حسّ بِحاجة بِتِلَفَّف حَواليه، بس خفيفة.",
+   "caption": "رَفَع إيده في الهَوا،\\Nحسّ بِحاجة بِتِلَفَّف حَواليه، بس خفيفة."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "حَطّ إيديه على الشِّراع ودَفَع، الشِّراع اتحرَّك شِبر ورجع مَكانه.",
+   "caption": "حَطّ إيديه على الشِّراع ودَفَع،\\Nالشِّراع اتحرَّك شِبر ورجع مَكانه."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "راح لِجَدّه وقال: «الرِّيح بتيجي من الناحية التانية، مِش من هنا».",
+   "caption": "راح لِجَدّه وقال: «الرِّيح بتيجي من الناحية التانية،\\Nمِش من هنا»."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَدّه بصّ لُه، وقام مَعاه، والاتنين راحوا للطاحونة.",
+   "caption": "جَدّه بصّ لُه، وقام مَعاه،\\Nوالاتنين راحوا للطاحونة."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "جَدّه رَفَع خِرقة على عَصاية، والخِرقة طارت ناحية الشَّرق.",
+   "caption": "جَدّه رَفَع خِرقة على عَصاية،\\Nوالخِرقة طارت ناحية الشَّرق."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "«شُفت؟» قال كَريم، «إحنا بنستَنّى ريح مِش بتيجي من الناحية دي».",
+   "caption": "«شُفت؟» قال كَريم،\\N«إحنا بنستَنّى ريح مِش بتيجي من الناحية دي»."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "جَدّه ضِحِك، وقال: «الطاحونة باصّة ناحية واحدة من زمان».",
+   "caption": "جَدّه ضِحِك،\\Nوقال: «الطاحونة باصّة ناحية واحدة من زمان»."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "الراجِلين مِسكوا السَّقف الخشب، وقعدوا يِلِفّوه شِبر شِبر.",
+   "caption": "الراجِلين مِسكوا السَّقف الخشب،\\Nوقعدوا يِلِفّوه شِبر شِبر."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "الشِّراع بقى في وش الرِّيح، والرِّيح لِقيته ومِسكته.",
+   "caption": "الشِّراع بقى في وش الرِّيح،\\Nوالرِّيح لِقيته ومِسكته."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "الشِّراع لَفّ، والعجلة اللي جوه لَفّت مَعاه، والطاحونة صِحيت.",
+   "caption": "الشِّراع لَفّ، والعجلة اللي جوه لَفّت مَعاه،\\Nوالطاحونة صِحيت."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "صوت الحَجَر وهو بيطحن وصل لآخِر القَرية.",
+   "caption": "صوت الحَجَر وهو بيطحن وصل لآخِر القَرية."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "الناس رجعوا بالشُّوالات، والوشوش بقت بتضحك.",
+   "caption": "الناس رجعوا بالشُّوالات،\\Nوالوشوش بقت بتضحك."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "الدَّقيق طِلِع أبيض ناعِم، وبيتكمِّل في الشُّوال.",
+   "caption": "الدَّقيق طِلِع أبيض ناعِم،\\Nوبيتكمِّل في الشُّوال."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عَمّ سليم حَطّ إيده على كِتف كَريم، وقال: «إنت اللي لَفّيت الطاحونة».",
+   "caption": "عَمّ سليم حَطّ إيده على كِتف كَريم،\\Nوقال: «إنت اللي لَفّيت الطاحونة»."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كَريم قال: «أنا سألت جَدّي، وهو عِرف».",
+   "caption": "كَريم قال: «أنا سألت جَدّي،\\Nوهو عِرف»."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "جَدّه شاله وحَطّه على كِتفه، والطاحونة لِسّه بتِلِفّ وراهم.",
+   "caption": "جَدّه شاله وحَطّه على كِتفه،\\Nوالطاحونة لِسّه بتِلِفّ وراهم."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "باللَّيل، الفُرن وِلِّع، والعيش طِلِع سُخن.",
+   "caption": "باللَّيل، الفُرن وِلِّع،\\Nوالعيش طِلِع سُخن."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "كَريم قعد على الباب، في إيده رَغيف، والقَرية كِلّها بتشُم ريحة العيش.",
+   "caption": "كَريم قعد على الباب، في إيده رَغيف،\\Nوالقَرية كِلّها بتشُم ريحة العيش."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كَريم بصّ للطاحونة من بَعيد، شافها لِسّه بتِلِفّ في نور القَمَر.",
+   "caption": "كَريم بصّ للطاحونة من بَعيد،\\Nشافها لِسّه بتِلِفّ في نور القَمَر."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وسأل نَفسه: تاني مرة الرِّيح تِتغيّر، مين هيسأل؟",
+   "caption": "وسأل نَفسه: تاني مرة الرِّيح تِتغيّر،\\Nمين هيسأل؟"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep73_s01.mp3",
+   "audio/ep73_s02.mp3",
+   "audio/ep73_s03.mp3",
+   "audio/ep73_s04.mp3",
+   "audio/ep73_s05.mp3",
+   "audio/ep73_s06.mp3",
+   "audio/ep73_s07.mp3",
+   "audio/ep73_s08.mp3",
+   "audio/ep73_s09.mp3",
+   "audio/ep73_s10.mp3",
+   "audio/ep73_s11.mp3",
+   "audio/ep73_s12.mp3",
+   "audio/ep73_s13.mp3",
+   "audio/ep73_s14.mp3",
+   "audio/ep73_s15.mp3",
+   "audio/ep73_s16.mp3",
+   "audio/ep73_s17.mp3",
+   "audio/ep73_s18.mp3",
+   "audio/ep73_s19.mp3",
+   "audio/ep73_s20.mp3",
+   "audio/ep73_s21.mp3",
+   "audio/ep73_s22.mp3",
+   "audio/ep73_s23.mp3",
+   "audio/ep73_s24.mp3",
+   "audio/ep73_s25.mp3",
+   "audio/ep73_s26.mp3",
+   "audio/ep73_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

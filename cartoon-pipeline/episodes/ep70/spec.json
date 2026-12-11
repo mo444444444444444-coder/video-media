@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep70",
+  "slug": "ana_haamalha",
+  "title": "أَنا هَعمَلها",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الاعتماد على النَّفس",
+  "moral": "اللي يِتعلّم يِعمَل بِإيدُه، يِقدَر يِساعِد غِيرُه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "الصُّبح، يوسُف صِحى مِتأخَّر، وَصاح: ماما، فِين الجِزم؟",
+   "caption": "الصُّبح، يوسُف صِحى مِتأخَّر،\\Nوَصاح: ماما، فِين الجِزم؟"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أُمُّه جابِت لُه الجِزم، وَقال: اتلَحَّق عَلى المَدرَسة.",
+   "caption": "أُمُّه جابِت لُه الجِزم،\\Nوَقال: اتلَحَّق عَلى المَدرَسة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "صاح تاني: ماما، فِين الشَّنطة؟",
+   "caption": "صاح تاني: ماما،\\Nفِين الشَّنطة؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أُمُّه جابِت الشَّنطة، وَوَقَفَت قُدّامُه.",
+   "caption": "أُمُّه جابِت الشَّنطة،\\Nوَوَقَفَت قُدّامُه."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "قالَت: يا يوسُف، إِنتَ كِبِرْت، دَوَّر عَلى حاجِتك بِنَفسَك.",
+   "caption": "قالَت: يا يوسُف، إِنتَ كِبِرْت،\\Nدَوَّر عَلى حاجِتك بِنَفسَك."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: أَنا مِش عارِف حاجِتي فِين.",
+   "caption": "يوسُف قال: أَنا مِش عارِف حاجِتي فِين."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أُمُّه مِشيَت مَعاه، وَوَرَّت لُه: الشَّنطة عَلى الكُرسي، وَالجِزم تَحت السَّرير.",
+   "caption": "أُمُّه مِشيَت مَعاه، وَوَرَّت لُه: الشَّنطة عَلى الكُرسي،\\Nوَالجِزم تَحت السَّرير."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: بُكرة الصُّبح، اعمَلها لوَحدَك.",
+   "caption": "قالَت: بُكرة الصُّبح،\\Nاعمَلها لوَحدَك."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "تاني يَوم، يوسُف صِحى بَدري، وَقَبل ما يِصيح.",
+   "caption": "تاني يَوم، يوسُف صِحى بَدري،\\Nوَقَبل ما يِصيح."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "لَقى الجِزم تَحت السَّرير، وَلَبِسها لوَحدُه.",
+   "caption": "لَقى الجِزم تَحت السَّرير،\\Nوَلَبِسها لوَحدُه."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَقى الشَّنطة عَلى الكُرسي، وَشالها.",
+   "caption": "لَقى الشَّنطة عَلى الكُرسي،\\Nوَشالها."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "بَس نِسي الأَكل، وَقال: ماما، فِين الأَكل؟",
+   "caption": "بَس نِسي الأَكل،\\Nوَقال: ماما، فِين الأَكل؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أُمُّه قالَت: في المَطبَخ، عَلى الطَّبلِيّة.",
+   "caption": "أُمُّه قالَت: في المَطبَخ،\\Nعَلى الطَّبلِيّة."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف راح المَطبَخ، وَجاب الأَكل لوَحدُه.",
+   "caption": "يوسُف راح المَطبَخ،\\Nوَجاب الأَكل لوَحدُه."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في المَدرَسة، صاحِبُه الصُّغَيَّر نِسي قَلَمُه.",
+   "caption": "في المَدرَسة،\\Nصاحِبُه الصُّغَيَّر نِسي قَلَمُه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: خُد القَلَم بتاعي.",
+   "caption": "يوسُف قال: خُد القَلَم بتاعي."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "صاحِبُه قال: وِإنتَ تِكتُب بِإيه؟",
+   "caption": "صاحِبُه قال: وِإنتَ تِكتُب بِإيه؟"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف ضَحِك، وَقال: أَنا مَعايا تاني.",
+   "caption": "يوسُف ضَحِك،\\Nوَقال: أَنا مَعايا تاني."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "رَجَع البيت، وَلَقى أُختُه الصُّغَيَّرة بتعَيَّط.",
+   "caption": "رَجَع البيت،\\Nوَلَقى أُختُه الصُّغَيَّرة بتعَيَّط."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَأَلها: عايزة إِيه يا سُهى؟",
+   "caption": "سَأَلها: عايزة إِيه يا سُهى؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سُهى قالَت: الجِزم بتاعتي، مِش لاقْياها.",
+   "caption": "سُهى قالَت: الجِزم بتاعتي،\\Nمِش لاقْياها."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: تَعالَي، أَنا هَوريكي هِيَّه فِين.",
+   "caption": "يوسُف قال: تَعالَي،\\Nأَنا هَوريكي هِيَّه فِين."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "سُهى جابِت الجِزم لوَحدَها، وَفِرِحت.",
+   "caption": "سُهى جابِت الجِزم لوَحدَها،\\Nوَفِرِحت."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أُمُّه شافَت المَنظَر من باب الأَوضة، وَسِكِتت.",
+   "caption": "أُمُّه شافَت المَنظَر من باب الأَوضة،\\Nوَسِكِتت."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "بَعد شوَيّة، قالَت: إِيه اللي غَيَّرك يا يوسُف؟",
+   "caption": "بَعد شوَيّة،\\Nقالَت: إِيه اللي غَيَّرك يا يوسُف؟"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: إِنتي قُلتِلي دَوَّر بِنَفسي، وَأَنا هَعَلِّم سُهى كِمان.",
+   "caption": "يوسُف قال: إِنتي قُلتِلي دَوَّر بِنَفسي،\\Nوَأَنا هَعَلِّم سُهى كِمان."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أُمُّه ضِحِكت، وَقالَت: كِده أَنا مِرتَاحة عَليكُم.",
+   "caption": "أُمُّه ضِحِكت،\\Nوَقالَت: كِده أَنا مِرتَاحة عَليكُم."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep70_s01.mp3",
+   "audio/ep70_s02.mp3",
+   "audio/ep70_s03.mp3",
+   "audio/ep70_s04.mp3",
+   "audio/ep70_s05.mp3",
+   "audio/ep70_s06.mp3",
+   "audio/ep70_s07.mp3",
+   "audio/ep70_s08.mp3",
+   "audio/ep70_s09.mp3",
+   "audio/ep70_s10.mp3",
+   "audio/ep70_s11.mp3",
+   "audio/ep70_s12.mp3",
+   "audio/ep70_s13.mp3",
+   "audio/ep70_s14.mp3",
+   "audio/ep70_s15.mp3",
+   "audio/ep70_s16.mp3",
+   "audio/ep70_s17.mp3",
+   "audio/ep70_s18.mp3",
+   "audio/ep70_s19.mp3",
+   "audio/ep70_s20.mp3",
+   "audio/ep70_s21.mp3",
+   "audio/ep70_s22.mp3",
+   "audio/ep70_s23.mp3",
+   "audio/ep70_s24.mp3",
+   "audio/ep70_s25.mp3",
+   "audio/ep70_s26.mp3",
+   "audio/ep70_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep64",
+  "slug": "mayya_wasaboun",
+  "title": "مَيّة وَصابون",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن النَّضافة",
+  "moral": "النَّضافة نُص الصِّحة",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه أَنس، بَيلعَب في التُّراب كِل يَوم.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه أَنس،\\Nبَيلعَب في التُّراب كِل يَوم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ أَنس بَياكُل مِن غِير ما يِغسِل إيدُه.",
+   "caption": "وَكانَ أَنس بَياكُل مِن غِير ما يِغسِل إيدُه."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالت لُه أُمُّه: يا أَنس، اِغسِل إيديك قَبل الأَكل.",
+   "caption": "فَقالت لُه أُمُّه: يا أَنس،\\Nاِغسِل إيديك قَبل الأَكل."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال أَنس: إيديّا نَضيفة.",
+   "caption": "فَقال أَنس: إيديّا نَضيفة."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفي لَيلَة، حَسّ أَنس بِمَغص في بَطنُه.",
+   "caption": "فَفي لَيلَة،\\Nحَسّ أَنس بِمَغص في بَطنُه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقام مِن السَّرير، وَهو بَيتَوجَّع.",
+   "caption": "فَقام مِن السَّرير،\\Nوَهو بَيتَوجَّع."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَصَحِيت أُمُّه، وَقالت: مالك يا أَنس؟",
+   "caption": "فَصَحِيت أُمُّه،\\Nوَقالت: مالك يا أَنس؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال: بَطني بَيوَجَعني.",
+   "caption": "فَقال: بَطني بَيوَجَعني."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجَهت الجَدّة، وَقالت: إِيه اللي كِلتُه النَّهاردة؟",
+   "caption": "فَجَهت الجَدّة،\\Nوَقالت: إِيه اللي كِلتُه النَّهاردة؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال أَنس: عِيش وَجِبْنة.",
+   "caption": "فَقال أَنس: عِيش وَجِبْنة."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالت الجَدّة: وَغَسِلت إيديك؟",
+   "caption": "فَقالت الجَدّة: وَغَسِلت إيديك؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَبُصّ أَنس لِإيدُه، وَسَكَت.",
+   "caption": "فَبُصّ أَنس لِإيدُه،\\Nوَسَكَت."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالت الجَدّة: تَعال أَنا هَوَرِّيك حاجَة.",
+   "caption": "فَقالت الجَدّة: تَعال أَنا هَوَرِّيك حاجَة."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَأَخَدت الصَّابونة، وَغَسَلت إيدُه بِالمَيّة.",
+   "caption": "فَأَخَدت الصَّابونة،\\Nوَغَسَلت إيدُه بِالمَيّة."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَشاف أَنس المَيّة بَقِيت سَودا.",
+   "caption": "فَشاف أَنس المَيّة بَقِيت سَودا."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال: دُول إِيه يا جَدّة؟",
+   "caption": "فَقال: دُول إِيه يا جَدّة؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالت الجَدّة: دُول التُّراب وَاللَّعِب.",
+   "caption": "فَقالت الجَدّة: دُول التُّراب وَاللَّعِب."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَغَسَل إيدُه تاني، لِحَد ما المَيّة بَقِيت نَضيفة.",
+   "caption": "فَغَسَل إيدُه تاني،\\Nلِحَد ما المَيّة بَقِيت نَضيفة."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي بُكرة، لَعِب أَنس في التُّراب تاني.",
+   "caption": "فَفي بُكرة،\\Nلَعِب أَنس في التُّراب تاني."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَلَمّا نادَت أُمُّه لِلأَكل، وَقَف عِند الحَنَفِيّة.",
+   "caption": "فَلَمّا نادَت أُمُّه لِلأَكل،\\Nوَقَف عِند الحَنَفِيّة."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَغَسَل إيدُه مِن غِير ما حَد يِقولُه.",
+   "caption": "فَغَسَل إيدُه مِن غِير ما حَد يِقولُه."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالت أُمُّه: شُفت؟ إيديك بَقِيت نَضيفة.",
+   "caption": "فَقالت أُمُّه: شُفت؟\\Nإيديك بَقِيت نَضيفة."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي اللَّيل، نام أَنس مِن غِير مَغص.",
+   "caption": "فَفي اللَّيل،\\Nنام أَنس مِن غِير مَغص."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، لَقى صَحابُه بَيلعَبوا، فَغَسَل إيدُه قَبل ما يِلعَب.",
+   "caption": "فَفي بُكرة، لَقى صَحابُه بَيلعَبوا،\\Nفَغَسَل إيدُه قَبل ما يِلعَب."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالوا لُه: إِنتَ لِيه بَتِغسِل إيديك كِده؟",
+   "caption": "فَقالوا لُه: إِنتَ لِيه بَتِغسِل إيديك كِده؟"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال أَنس: عَشان بَطني ما يِوجَعنيش.",
+   "caption": "فَقال أَنس: عَشان بَطني ما يِوجَعنيش."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالت الجَدّة: النَّضافة نُص الصِّحة.",
+   "caption": "فَقالت الجَدّة: النَّضافة نُص الصِّحة."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep64_s01.mp3",
+   "audio/ep64_s02.mp3",
+   "audio/ep64_s03.mp3",
+   "audio/ep64_s04.mp3",
+   "audio/ep64_s05.mp3",
+   "audio/ep64_s06.mp3",
+   "audio/ep64_s07.mp3",
+   "audio/ep64_s08.mp3",
+   "audio/ep64_s09.mp3",
+   "audio/ep64_s10.mp3",
+   "audio/ep64_s11.mp3",
+   "audio/ep64_s12.mp3",
+   "audio/ep64_s13.mp3",
+   "audio/ep64_s14.mp3",
+   "audio/ep64_s15.mp3",
+   "audio/ep64_s16.mp3",
+   "audio/ep64_s17.mp3",
+   "audio/ep64_s18.mp3",
+   "audio/ep64_s19.mp3",
+   "audio/ep64_s20.mp3",
+   "audio/ep64_s21.mp3",
+   "audio/ep64_s22.mp3",
+   "audio/ep64_s23.mp3",
+   "audio/ep64_s24.mp3",
+   "audio/ep64_s25.mp3",
+   "audio/ep64_s26.mp3",
+   "audio/ep64_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

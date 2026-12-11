@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep67",
+  "slug": "shoghl_elsah",
+  "title": "الشُّغل الصَّح",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانة في الشُّغل",
+  "moral": "الشُّغل الصح ما بَيستَنّاش حَد يِشوفُه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه حُسَين، بَيِروح المَدرَسة كُل صُبح.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه حُسَين،\\Nبَيِروح المَدرَسة كُل صُبح."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ جارُه عَمّ فَتحي بَيسافِر، فَقال لُه: اسقي الزَّرع كُل يَوم.",
+   "caption": "وَكانَ جارُه عَمّ فَتحي بَيسافِر،\\Nفَقال لُه: اسقي الزَّرع كُل يَوم."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال حُسَين: تِحتَ أَمرك يا عَمّ.",
+   "caption": "فَقال حُسَين: تِحتَ أَمرك يا عَمّ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَفي أَوَّل يَوم، سَقى الزَّرع كُلُّه.",
+   "caption": "فَفي أَوَّل يَوم،\\Nسَقى الزَّرع كُلُّه."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفي تاني يَوم، سَقى نُصُّه.",
+   "caption": "فَفي تاني يَوم،\\Nسَقى نُصُّه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي تالت يَوم، قال لِنَفسُه: مَحدِش شايف، وَسابُه.",
+   "caption": "فَفي تالت يَوم،\\Nقال لِنَفسُه: مَحدِش شايف، وَسابُه."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبَعد أُسبوع، رَجَع عَمّ فَتحي.",
+   "caption": "فَبَعد أُسبوع،\\Nرَجَع عَمّ فَتحي."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَشاف الزَّرع بَقى أَصفَر.",
+   "caption": "فَشاف الزَّرع بَقى أَصفَر."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال: إِيه اللي حَصَل يا حُسَين؟",
+   "caption": "فَقال: إِيه اللي حَصَل يا حُسَين؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال حُسَين: أَنا سَقيتُه يا عَمّ.",
+   "caption": "فَقال حُسَين: أَنا سَقيتُه يا عَمّ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال عَمّ فَتحي: كُل يَوم؟",
+   "caption": "فَقال عَمّ فَتحي: كُل يَوم؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَبُصّ حُسَين لِلأَرض، وَسَكَت.",
+   "caption": "فَبُصّ حُسَين لِلأَرض،\\Nوَسَكَت."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال حُسَين: أَنا سَقيتُه لَمّا كُنت شايف.",
+   "caption": "فَقال حُسَين: أَنا سَقيتُه لَمّا كُنت شايف."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبُصّ عَمّ فَتحي لُه، وَقال: الزَّرع ما بَيشوفش، الزَّرع بَيعَطَش.",
+   "caption": "فَبُصّ عَمّ فَتحي لُه،\\Nوَقال: الزَّرع ما بَيشوفش، الزَّرع بَيعَطَش."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَسّ حُسَين إِنُّه غَلَط.",
+   "caption": "فَحَسّ حُسَين إِنُّه غَلَط."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال: أَنا آسِف يا عَمّ، أَنا هَصلِّحها.",
+   "caption": "فَقال: أَنا آسِف يا عَمّ،\\Nأَنا هَصلِّحها."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجاب المَيّة، وَسَقى الزَّرع كُلُّه.",
+   "caption": "فَجاب المَيّة،\\Nوَسَقى الزَّرع كُلُّه."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، سَقى الزَّرع قَبل المَدرَسة.",
+   "caption": "فَفي بُكرة،\\Nسَقى الزَّرع قَبل المَدرَسة."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبَعد جُمعة، الزَّرع رَجَع أَخضَر.",
+   "caption": "فَبَعد جُمعة،\\Nالزَّرع رَجَع أَخضَر."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال عَمّ فَتحي: شُفت؟ الزَّرع رَجَع.",
+   "caption": "فَقال عَمّ فَتحي: شُفت؟\\Nالزَّرع رَجَع."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال حُسَين: عَشان سَقيتُه كُل يَوم.",
+   "caption": "فَقال حُسَين: عَشان سَقيتُه كُل يَوم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي يَوم، سافَر عَمّ فَتحي تاني.",
+   "caption": "فَفي يَوم،\\Nسافَر عَمّ فَتحي تاني."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال لُه: هَتَسقي الزَّرع يا حُسَين؟",
+   "caption": "فَقال لُه: هَتَسقي الزَّرع يا حُسَين؟"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال حُسَين: أَيوه، حَتى لَو مَحدِش شايف.",
+   "caption": "فَقال حُسَين: أَيوه،\\Nحَتى لَو مَحدِش شايف."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسَقى الزَّرع كُل يَوم، وَهو لِوَحدُه.",
+   "caption": "فَسَقى الزَّرع كُل يَوم،\\Nوَهو لِوَحدُه."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَلِما رَجَع عَمّ فَتحي، لَقي الزَّرع أَخضَر وَفيه وَرد.",
+   "caption": "فَلِما رَجَع عَمّ فَتحي،\\Nلَقي الزَّرع أَخضَر وَفيه وَرد."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال عَمّ فَتحي: الشُّغل الصح ما بَيستَنّاش حَد يِشوفُه.",
+   "caption": "فَقال عَمّ فَتحي: الشُّغل الصح ما بَيستَنّاش حَد يِشوفُه."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep67_s01.mp3",
+   "audio/ep67_s02.mp3",
+   "audio/ep67_s03.mp3",
+   "audio/ep67_s04.mp3",
+   "audio/ep67_s05.mp3",
+   "audio/ep67_s06.mp3",
+   "audio/ep67_s07.mp3",
+   "audio/ep67_s08.mp3",
+   "audio/ep67_s09.mp3",
+   "audio/ep67_s10.mp3",
+   "audio/ep67_s11.mp3",
+   "audio/ep67_s12.mp3",
+   "audio/ep67_s13.mp3",
+   "audio/ep67_s14.mp3",
+   "audio/ep67_s15.mp3",
+   "audio/ep67_s16.mp3",
+   "audio/ep67_s17.mp3",
+   "audio/ep67_s18.mp3",
+   "audio/ep67_s19.mp3",
+   "audio/ep67_s20.mp3",
+   "audio/ep67_s21.mp3",
+   "audio/ep67_s22.mp3",
+   "audio/ep67_s23.mp3",
+   "audio/ep67_s24.mp3",
+   "audio/ep67_s25.mp3",
+   "audio/ep67_s26.mp3",
+   "audio/ep67_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

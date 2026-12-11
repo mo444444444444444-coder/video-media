@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep51",
+  "slug": "elhakm_men_elshakl",
+  "title": "الغَريبُ اللي عِندَ البير",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الحُكم من الشَّكل",
+  "moral": "الحُكم من الشَّكل بيضَيِّع ناس طَيِّبين",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، وَقَف راجِل غَريب جَنب البير، وَهدومُه مَقطوعة.",
+   "caption": "في القَرية، وَقَف راجِل غَريب جَنب البير،\\Nوَهدومُه مَقطوعة."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَشافُه النّاس، وَبُصّوا لِبَعض، وَمَحدِش قَرَب مِنُه.",
+   "caption": "فَشافُه النّاس، وَبُصّوا لِبَعض،\\Nوَمَحدِش قَرَب مِنُه."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الغَريب: أَنا عَطشان، فيه مَيّه؟",
+   "caption": "فَقالَ الغَريب: أَنا عَطشان،\\Nفيه مَيّه؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ راجِل: البير ناشِف مِن أُسبوع، وَمَفيش مَيّه.",
+   "caption": "فَقالَ راجِل: البير ناشِف مِن أُسبوع،\\Nوَمَفيش مَيّه."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقَعَد الغَريب عَلى الأَرض، وَحَطّ راسُه في إيدُه.",
+   "caption": "فَقَعَد الغَريب عَلى الأَرض،\\Nوَحَطّ راسُه في إيدُه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجاءَت سَلمى بِرَغيف، وَحَطَّتهُ جَنبُه.",
+   "caption": "فَجاءَت سَلمى بِرَغيف،\\Nوَحَطَّتهُ جَنبُه."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الغَريب: ليه عَملتي كِده؟ أَنا مَحدِش يِعرِفني.",
+   "caption": "فَقالَ الغَريب: ليه عَملتي كِده؟\\Nأَنا مَحدِش يِعرِفني."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت سَلمى: إِنتَ جُعان، وَأَنا عِندي رَغيف.",
+   "caption": "فَقالَت سَلمى: إِنتَ جُعان،\\Nوَأَنا عِندي رَغيف."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَأَكَلَ الغَريب، وَشَكَرها، وَقال: خُديِني لِلبير.",
+   "caption": "فَأَكَلَ الغَريب، وَشَكَرها،\\Nوَقال: خُديِني لِلبير."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَنَزَلَ في البير بِحَبل، وَغِرِق لِحَد ما وَصَل لِلقاع.",
+   "caption": "فَنَزَلَ في البير بِحَبل،\\Nوَغِرِق لِحَد ما وَصَل لِلقاع."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَصَرَخَ مِن تَحت: الحَبل مَقطوع، وَفي طين كِتير.",
+   "caption": "فَصَرَخَ مِن تَحت: الحَبل مَقطوع،\\Nوَفي طين كِتير."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَمَع النّاس حَوالين البير، وَخافوا عَلَيه.",
+   "caption": "فَجَمَع النّاس حَوالين البير،\\Nوَخافوا عَلَيه."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَطَلَعَ الغَريب بَعد شُوَيَّة، وَفي إيدُه حَبل قَديم.",
+   "caption": "فَطَلَعَ الغَريب بَعد شُوَيَّة،\\Nوَفي إيدُه حَبل قَديم."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال: الحَبل كانَ مَحشور في الطين، أَنا نَضَّفتُه.",
+   "caption": "فَقال: الحَبل كانَ مَحشور في الطين،\\Nأَنا نَضَّفتُه."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَرَبَطوا الحَبل الجِديد، وَطَلَعوا دَلو مَيّه.",
+   "caption": "فَرَبَطوا الحَبل الجِديد،\\Nوَطَلَعوا دَلو مَيّه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَشَرِبوا كُلُّهُم، وَالأَطفال زَغَرَطوا.",
+   "caption": "فَشَرِبوا كُلُّهُم،\\Nوَالأَطفال زَغَرَطوا."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَبُصّ النّاس لِبَعض، وَكُلّ واحِد كانَ مِتكسِّف.",
+   "caption": "فَبُصّ النّاس لِبَعض،\\Nوَكُلّ واحِد كانَ مِتكسِّف."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ راجِل: إِحنا حَكَمنا عَلَيه مِن هدومُه.",
+   "caption": "فَقالَ راجِل: إِحنا حَكَمنا عَلَيه مِن هدومُه."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقامَت سَلمى، وَقالَت: أَنا مِش خايفة، أَنا عَرَفتُه.",
+   "caption": "فَقامَت سَلمى، وَقالَت: أَنا مِش خايفة،\\Nأَنا عَرَفتُه."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَ الغَريب، وَقال: أَنا بَلَّح البير في قُرى كِتير.",
+   "caption": "فَضَحِكَ الغَريب،\\Nوَقال: أَنا بَلَّح البير في قُرى كِتير."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ النّاس: خُد مِنّا أَكل وَهُدوم.",
+   "caption": "فَقالَ النّاس: خُد مِنّا أَكل وَهُدوم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ الغَريب: أَنا عايز حاجَة واحْدَة: سَلمى تِيجي مَعايا تِتعلَّم.",
+   "caption": "فَقالَ الغَريب: أَنا عايز حاجَة واحْدَة: سَلمى تِيجي مَعايا تِتعلَّم."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَرَت سَلمى لِبَيتُها، وَقالَت لِأُمُّها.",
+   "caption": "فَجَرَت سَلمى لِبَيتُها،\\Nوَقالَت لِأُمُّها."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت الأُم: روحي، وَتَعلَّمي، وَارجَعي بِخير.",
+   "caption": "فَقالَت الأُم: روحي،\\Nوَتَعلَّمي، وَارجَعي بِخير."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَفي الصُبح، مَشَت سَلمى مَع الغَريب عَلى الطَّريق.",
+   "caption": "وَفي الصُبح،\\Nمَشَت سَلمى مَع الغَريب عَلى الطَّريق."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَبَعد سِتَّة شُهور، رَجَعَت سَلمى، وَعَلَّمَت أَطفال القَرية.",
+   "caption": "وَبَعد سِتَّة شُهور، رَجَعَت سَلمى،\\Nوَعَلَّمَت أَطفال القَرية."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبَقى البير بَيِسقي، وَالنّاس بَيِحِبّوا الغَريب اللي جُوّه سَلمى.",
+   "caption": "فَبَقى البير بَيِسقي،\\Nوَالنّاس بَيِحِبّوا الغَريب اللي جُوّه سَلمى."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep51_s01.mp3",
+   "audio/ep51_s02.mp3",
+   "audio/ep51_s03.mp3",
+   "audio/ep51_s04.mp3",
+   "audio/ep51_s05.mp3",
+   "audio/ep51_s06.mp3",
+   "audio/ep51_s07.mp3",
+   "audio/ep51_s08.mp3",
+   "audio/ep51_s09.mp3",
+   "audio/ep51_s10.mp3",
+   "audio/ep51_s11.mp3",
+   "audio/ep51_s12.mp3",
+   "audio/ep51_s13.mp3",
+   "audio/ep51_s14.mp3",
+   "audio/ep51_s15.mp3",
+   "audio/ep51_s16.mp3",
+   "audio/ep51_s17.mp3",
+   "audio/ep51_s18.mp3",
+   "audio/ep51_s19.mp3",
+   "audio/ep51_s20.mp3",
+   "audio/ep51_s21.mp3",
+   "audio/ep51_s22.mp3",
+   "audio/ep51_s23.mp3",
+   "audio/ep51_s24.mp3",
+   "audio/ep51_s25.mp3",
+   "audio/ep51_s26.mp3",
+   "audio/ep51_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

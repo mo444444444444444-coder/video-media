@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep60",
+  "slug": "kelmet_asif",
+  "title": "كِلمةُ آسِف",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الاعتِذار",
+  "moral": "الاعتِذار مِش ضَعف، الاعتِذار شَجاعة",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه طارِق، بَيلعَب في الحوش كِل يَوم.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه طارِق،\\Nبَيلعَب في الحوش كِل يَوم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ في الحوش جَرَّة كَبيرة، لِجارُه عَمّ سَليم.",
+   "caption": "وَكانَ في الحوش جَرَّة كَبيرة،\\Nلِجارُه عَمّ سَليم."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي يَوم، طار الكورة، وَخَبَطَت الجَرَّة.",
+   "caption": "فَفي يَوم، طار الكورة،\\Nوَخَبَطَت الجَرَّة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَاتكَسَرَت الجَرَّة، وَوَقَع الشَّقَف عَلى الأَرض.",
+   "caption": "فَاتكَسَرَت الجَرَّة،\\Nوَوَقَع الشَّقَف عَلى الأَرض."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَبُصّ طارِق حَواليه، وَما لَقاش حَد.",
+   "caption": "فَبُصّ طارِق حَواليه،\\Nوَما لَقاش حَد."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجَمَع الشَّقَف، وَخَبّاها تِحت السِّتارة.",
+   "caption": "فَجَمَع الشَّقَف،\\Nوَخَبّاها تِحت السِّتارة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَلِما رَجَع عَمّ سَليم، وَقَف عِند الحوش، وَسَكَت.",
+   "caption": "فَلِما رَجَع عَمّ سَليم،\\Nوَقَف عِند الحوش، وَسَكَت."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال: مين كَسَر الجَرَّة؟",
+   "caption": "فَقال: مين كَسَر الجَرَّة؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسَكَت طارِق، وَبُصّ لِلأَرض.",
+   "caption": "فَسَكَت طارِق،\\Nوَبُصّ لِلأَرض."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال عَمّ سَليم: مَش مُشكِلة، أَنا هَستَنّى اللي كَسَرها يِقول.",
+   "caption": "فَقال عَمّ سَليم: مَش مُشكِلة،\\Nأَنا هَستَنّى اللي كَسَرها يِقول."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمَشى طارِق لِلبَيت، وَقَعَد لِوَحدُه.",
+   "caption": "فَمَشى طارِق لِلبَيت،\\Nوَقَعَد لِوَحدُه."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالت لُه أُمُّه: إِيه فيك يا طارِق؟",
+   "caption": "فَقالت لُه أُمُّه: إِيه فيك يا طارِق؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال: مَفيش حاجَة.",
+   "caption": "فَقال: مَفيش حاجَة."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالت: الوَلَد اللي بَيخَبّي حاجَة، بَيِشيلها مَعه لِلنوم.",
+   "caption": "فَقالت: الوَلَد اللي بَيخَبّي حاجَة،\\Nبَيِشيلها مَعه لِلنوم."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبُصّ طارِق لِأُمُّه، وَسَكَت.",
+   "caption": "فَبُصّ طارِق لِأُمُّه،\\Nوَسَكَت."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقام، وَراح لِعَمّ سَليم.",
+   "caption": "فَقام،\\Nوَراح لِعَمّ سَليم."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَقَف قُدّامُه، وَقال: أَنا اللي كَسَرت الجَرَّة يا عَمّ.",
+   "caption": "فَوَقَف قُدّامُه،\\Nوَقال: أَنا اللي كَسَرت الجَرَّة يا عَمّ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسَكَت عَمّ سَليم شُوَيَّة، وَقال: شُكرًا إِنَّك قُلت.",
+   "caption": "فَسَكَت عَمّ سَليم شُوَيَّة،\\Nوَقال: شُكرًا إِنَّك قُلت."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال طارِق: أَنا هَجيب جَرَّة تانية.",
+   "caption": "فَقال طارِق: أَنا هَجيب جَرَّة تانية."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِك عَمّ سَليم، وَقال: الجَرَّة مِش مُهِمّة، اللي مُهِم إِنَّك رَجَعت.",
+   "caption": "فَضَحِك عَمّ سَليم، وَقال: الجَرَّة مِش مُهِمّة،\\Nاللي مُهِم إِنَّك رَجَعت."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفي بُكرة، جاب طارِق شَقَف الجَرَّة، وَحَطّها قُدّام عَمّ سَليم.",
+   "caption": "فَفي بُكرة، جاب طارِق شَقَف الجَرَّة،\\Nوَحَطّها قُدّام عَمّ سَليم."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال: دُول حَاجَة لِيّا، أَنا عاوِز أِصلَّحها.",
+   "caption": "فَقال: دُول حَاجَة لِيّا،\\Nأَنا عاوِز أِصلَّحها."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَساعَدُه عَمّ سَليم، وَلَزَقوا الشَّقَف بِعَجين.",
+   "caption": "فَساعَدُه عَمّ سَليم،\\Nوَلَزَقوا الشَّقَف بِعَجين."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَالجَرَّة رَجَعَت، وَفيها شَقّ صَغير.",
+   "caption": "فَالجَرَّة رَجَعَت،\\Nوَفيها شَقّ صَغير."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال عَمّ سَليم: الشَّقّ دَه هَيِفكَّرني بِك.",
+   "caption": "فَقال عَمّ سَليم: الشَّقّ دَه هَيِفكَّرني بِك."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، لَمّا غَلَط طارِق تاني، قال بُسرعة: أَنا آسِف.",
+   "caption": "فَفي بُكرة، لَمّا غَلَط طارِق تاني،\\Nقال بُسرعة: أَنا آسِف."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال عَمّ سَليم: الاعتِذار مِش ضَعف، الاعتِذار شَجاعة.",
+   "caption": "فَقال عَمّ سَليم: الاعتِذار مِش ضَعف،\\Nالاعتِذار شَجاعة."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep60_s01.mp3",
+   "audio/ep60_s02.mp3",
+   "audio/ep60_s03.mp3",
+   "audio/ep60_s04.mp3",
+   "audio/ep60_s05.mp3",
+   "audio/ep60_s06.mp3",
+   "audio/ep60_s07.mp3",
+   "audio/ep60_s08.mp3",
+   "audio/ep60_s09.mp3",
+   "audio/ep60_s10.mp3",
+   "audio/ep60_s11.mp3",
+   "audio/ep60_s12.mp3",
+   "audio/ep60_s13.mp3",
+   "audio/ep60_s14.mp3",
+   "audio/ep60_s15.mp3",
+   "audio/ep60_s16.mp3",
+   "audio/ep60_s17.mp3",
+   "audio/ep60_s18.mp3",
+   "audio/ep60_s19.mp3",
+   "audio/ep60_s20.mp3",
+   "audio/ep60_s21.mp3",
+   "audio/ep60_s22.mp3",
+   "audio/ep60_s23.mp3",
+   "audio/ep60_s24.mp3",
+   "audio/ep60_s25.mp3",
+   "audio/ep60_s26.mp3",
+   "audio/ep60_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep65",
+  "slug": "lamma_al_omar_la",
+  "title": "لَمّا قال عُمر لَأ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن قَول لَأ",
+  "moral": "اللي بَيعرِف يِقول لَأ، بَيعرِف يِحمي نَفسُه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه عُمر، بَيلعَب مَع صَحابُه كِل يَوم.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه عُمر،\\Nبَيلعَب مَع صَحابُه كِل يَوم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي يَوم حارّ، قالوا لُه: تَعال نِنطّ في التُّرعة.",
+   "caption": "فَفي يَوم حارّ،\\Nقالوا لُه: تَعال نِنطّ في التُّرعة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال عُمر: المَيّة غَويطة، وَالرَّيِّس قال مَمنوع.",
+   "caption": "فَقال عُمر: المَيّة غَويطة،\\Nوَالرَّيِّس قال مَمنوع."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِكوا، وَقالوا: إِنتَ خَوّاف.",
+   "caption": "فَضَحِكوا،\\Nوَقالوا: إِنتَ خَوّاف."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال عُمر: أَنا مِش خَوّاف، أَنا مِش هَنزِل.",
+   "caption": "فَقال عُمر: أَنا مِش خَوّاف،\\Nأَنا مِش هَنزِل."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَنَزَلوا هُم، وَسابوه عَلى الشَّط.",
+   "caption": "فَنَزَلوا هُم،\\Nوَسابوه عَلى الشَّط."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقَعَد عُمر يِستَنّى، وَبُصّ لِلمَيّة.",
+   "caption": "فَقَعَد عُمر يِستَنّى،\\Nوَبُصّ لِلمَيّة."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَبَعد شُوَيَّة، سِمِع صَوت واحِد مِنهُم بَيصرُخ.",
+   "caption": "فَبَعد شُوَيَّة،\\Nسِمِع صَوت واحِد مِنهُم بَيصرُخ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقام عُمر، وَجري عَلى الرَّيِّس.",
+   "caption": "فَقام عُمر،\\Nوَجري عَلى الرَّيِّس."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجَه الرَّيِّس بِالمِرساة، وَطَلَّع الوَلَد مِن المَيّة.",
+   "caption": "فَجَه الرَّيِّس بِالمِرساة،\\Nوَطَلَّع الوَلَد مِن المَيّة."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الرَّيِّس: مين قال لِكُم تِنزُلوا؟",
+   "caption": "فَقال الرَّيِّس: مين قال لِكُم تِنزُلوا؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَسَكَتوا كُلهُم، وَبُصّوا لِلأَرض.",
+   "caption": "فَسَكَتوا كُلهُم،\\Nوَبُصّوا لِلأَرض."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال عُمر: أَنا ما نِزلتش.",
+   "caption": "فَقال عُمر: أَنا ما نِزلتش."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبُصّ لُه الرَّيِّس، وَقال: عارِف ليه؟",
+   "caption": "فَبُصّ لُه الرَّيِّس،\\Nوَقال: عارِف ليه؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال عُمر: عَشان الرَّيِّس قال مَمنوع.",
+   "caption": "فَقال عُمر: عَشان الرَّيِّس قال مَمنوع."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال الرَّيِّس: وَإِيه اللي خَلاك تِقول لَأ لِصَحابُك؟",
+   "caption": "فَقال الرَّيِّس: وَإِيه اللي خَلاك تِقول لَأ لِصَحابُك؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال عُمر: أَنا خِفت، بس قُلت لَأ.",
+   "caption": "فَقال عُمر: أَنا خِفت،\\Nبس قُلت لَأ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال الرَّيِّس: الخوف مِش عِيب، العِيب تِنزِل وَإِنتَ خايف.",
+   "caption": "فَقال الرَّيِّس: الخوف مِش عِيب،\\Nالعِيب تِنزِل وَإِنتَ خايف."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي بُكرة، جَه صَحابُه، وَقالوا: إِحنا آسفين.",
+   "caption": "فَفي بُكرة، جَه صَحابُه،\\Nوَقالوا: إِحنا آسفين."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال عُمر: خَلاص، إِحنا صَحاب.",
+   "caption": "فَقال عُمر: خَلاص،\\Nإِحنا صَحاب."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال واحِد مِنهُم: وَإِحنا هَنسمَع كَلامك بَعد كِده.",
+   "caption": "فَقال واحِد مِنهُم: وَإِحنا هَنسمَع كَلامك بَعد كِده."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، لَعِبوا كُلهُم بَعيد عَن التُّرعة.",
+   "caption": "فَفي بُكرة،\\Nلَعِبوا كُلهُم بَعيد عَن التُّرعة."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَه الرَّيِّس، وَقال: بَرافو عَلَيكُم.",
+   "caption": "فَجَه الرَّيِّس،\\Nوَقال: بَرافو عَلَيكُم."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال عُمر: إِحنا بَنِلعَب في الأَمان.",
+   "caption": "فَقال عُمر: إِحنا بَنِلعَب في الأَمان."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسالَته أُختُه: إِنتَ ما خِفتش مِن صَحابُك؟",
+   "caption": "فَسالَته أُختُه: إِنتَ ما خِفتش مِن صَحابُك؟"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال عُمر: خِفت، بس الخوف ما خَلّانيش أِقول غَلَط.",
+   "caption": "فَقال عُمر: خِفت،\\Nبس الخوف ما خَلّانيش أِقول غَلَط."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الرَّيِّس: اللي بَيعرِف يِقول لَأ، بَيعرِف يِحمي نَفسُه.",
+   "caption": "فَقال الرَّيِّس: اللي بَيعرِف يِقول لَأ،\\Nبَيعرِف يِحمي نَفسُه."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep65_s01.mp3",
+   "audio/ep65_s02.mp3",
+   "audio/ep65_s03.mp3",
+   "audio/ep65_s04.mp3",
+   "audio/ep65_s05.mp3",
+   "audio/ep65_s06.mp3",
+   "audio/ep65_s07.mp3",
+   "audio/ep65_s08.mp3",
+   "audio/ep65_s09.mp3",
+   "audio/ep65_s10.mp3",
+   "audio/ep65_s11.mp3",
+   "audio/ep65_s12.mp3",
+   "audio/ep65_s13.mp3",
+   "audio/ep65_s14.mp3",
+   "audio/ep65_s15.mp3",
+   "audio/ep65_s16.mp3",
+   "audio/ep65_s17.mp3",
+   "audio/ep65_s18.mp3",
+   "audio/ep65_s19.mp3",
+   "audio/ep65_s20.mp3",
+   "audio/ep65_s21.mp3",
+   "audio/ep65_s22.mp3",
+   "audio/ep65_s23.mp3",
+   "audio/ep65_s24.mp3",
+   "audio/ep65_s25.mp3",
+   "audio/ep65_s26.mp3",
+   "audio/ep65_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

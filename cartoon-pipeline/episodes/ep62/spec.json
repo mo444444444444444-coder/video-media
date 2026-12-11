@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep62",
+  "slug": "shoghl_karim",
+  "title": "شُغلُ كَريم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الشُّغل بإيد الوَلَد",
+  "moral": "اللي بَيِشتغِل بإيدُه بَيرتاح",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه كَريم، وَأُختُه سَلمى.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه كَريم،\\Nوَأُختُه سَلمى."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ كَريم بَيلعَب الكورة، وَبَيِسيب شُغلُه لِسَلمى.",
+   "caption": "وَكانَ كَريم بَيلعَب الكورة،\\Nوَبَيِسيب شُغلُه لِسَلمى."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسَلمى بَتَجيب المَيه، وَبَتَكنِس الحوش، وَكَريم بَيلعَب.",
+   "caption": "فَسَلمى بَتَجيب المَيه،\\Nوَبَتَكنِس الحوش، وَكَريم بَيلعَب."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالت لُه الجَدّة: يا كَريم، إِنتَ ما بَتَعمَلش حاجَة؟",
+   "caption": "فَقالت لُه الجَدّة: يا كَريم،\\Nإِنتَ ما بَتَعمَلش حاجَة؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال كَريم: سَلمى بَتَعمَلها أَحسَن مِنّي.",
+   "caption": "فَقال كَريم: سَلمى بَتَعمَلها أَحسَن مِنّي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَت الجَدّة، وَقالت: تَعال أَنا هَوَرِّيك.",
+   "caption": "فَضَحِكَت الجَدّة،\\Nوَقالت: تَعال أَنا هَوَرِّيك."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي بُكرة، صَحّت الجَدّة كَريم بَدري.",
+   "caption": "فَفي بُكرة،\\Nصَحّت الجَدّة كَريم بَدري."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالت: هات السَّطلة، إِحنا هَنِجيب مَيه.",
+   "caption": "فَقالت: هات السَّطلة،\\Nإِحنا هَنِجيب مَيه."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال كَريم: أَنا تَعبان.",
+   "caption": "فَقال كَريم: أَنا تَعبان."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالت: هات السَّطلة وَبَس.",
+   "caption": "فَقالت: هات السَّطلة وَبَس."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمَشى كَريم مَعهَا لِلبير، وَهو بَيِتزَحلَق.",
+   "caption": "فَمَشى كَريم مَعهَا لِلبير،\\Nوَهو بَيِتزَحلَق."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَمَلَأ السَّطلة، وَشالها عَلى كِتفُه.",
+   "caption": "فَمَلَأ السَّطلة،\\Nوَشالها عَلى كِتفُه."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفي الطَّريق، وَقَع شُوَيَّة مَيه عَلى رِجلُه.",
+   "caption": "فَفي الطَّريق،\\Nوَقَع شُوَيَّة مَيه عَلى رِجلُه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِك، وَقال: المَيه باردة.",
+   "caption": "فَضَحِك،\\Nوَقال: المَيه باردة."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَلِما وَصَلوا، لَقي سَلمى بَتَعجِن العِيش.",
+   "caption": "فَلِما وَصَلوا،\\Nلَقي سَلمى بَتَعجِن العِيش."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالت سَلمى: إِنتَ جِبت المَيه؟ شُكرًا يا كَريم.",
+   "caption": "فَقالت سَلمى: إِنتَ جِبت المَيه؟\\Nشُكرًا يا كَريم."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَسّ كَريم إِنُّه عَمَل حاجَة كَبيرة.",
+   "caption": "فَحَسّ كَريم إِنُّه عَمَل حاجَة كَبيرة."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، كَنَس الحوش قَبل ما حَد يِقولُه.",
+   "caption": "فَفي بُكرة،\\Nكَنَس الحوش قَبل ما حَد يِقولُه."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالت الجَدّة: مين كَنَس الحوش؟",
+   "caption": "فَقالت الجَدّة: مين كَنَس الحوش؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال كَريم: أَنا.",
+   "caption": "فَقال كَريم: أَنا."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالت: شُفت؟ الشُّغل مِش صَعب، الشُّغل بِتِعدّي.",
+   "caption": "فَقالت: شُفت؟ الشُّغل مِش صَعب،\\Nالشُّغل بِتِعدّي."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبَعدها، بَقى كَريم يِعمَل شُغلُه، وَيِساعِد سَلمى بَعد.",
+   "caption": "فَبَعدها، بَقى كَريم يِعمَل شُغلُه،\\Nوَيِساعِد سَلمى بَعد."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي يَوم، لَعِب كَريم الكورة مَع صَحابُه.",
+   "caption": "فَفي يَوم،\\Nلَعِب كَريم الكورة مَع صَحابُه."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالوا لُه: إِنتَ لِيه بَتِشتغِل كِده؟",
+   "caption": "فَقالوا لُه: إِنتَ لِيه بَتِشتغِل كِده؟"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال كَريم: عَشان أَرتاح بَعدين.",
+   "caption": "فَقال كَريم: عَشان أَرتاح بَعدين."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَجَع لِلبَيت، وَشال السَّطلة مِن غِير ما حَد يِطلب مِنه.",
+   "caption": "فَرَجَع لِلبَيت،\\Nوَشال السَّطلة مِن غِير ما حَد يِطلب مِنه."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالت الجَدّة: اللي بَيِشتغِل بإيدُه بَيرتاح.",
+   "caption": "فَقالت الجَدّة: اللي بَيِشتغِل بإيدُه بَيرتاح."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep62_s01.mp3",
+   "audio/ep62_s02.mp3",
+   "audio/ep62_s03.mp3",
+   "audio/ep62_s04.mp3",
+   "audio/ep62_s05.mp3",
+   "audio/ep62_s06.mp3",
+   "audio/ep62_s07.mp3",
+   "audio/ep62_s08.mp3",
+   "audio/ep62_s09.mp3",
+   "audio/ep62_s10.mp3",
+   "audio/ep62_s11.mp3",
+   "audio/ep62_s12.mp3",
+   "audio/ep62_s13.mp3",
+   "audio/ep62_s14.mp3",
+   "audio/ep62_s15.mp3",
+   "audio/ep62_s16.mp3",
+   "audio/ep62_s17.mp3",
+   "audio/ep62_s18.mp3",
+   "audio/ep62_s19.mp3",
+   "audio/ep62_s20.mp3",
+   "audio/ep62_s21.mp3",
+   "audio/ep62_s22.mp3",
+   "audio/ep62_s23.mp3",
+   "audio/ep62_s24.mp3",
+   "audio/ep62_s25.mp3",
+   "audio/ep62_s26.mp3",
+   "audio/ep62_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

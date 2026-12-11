@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep68",
+  "slug": "ahla_akl",
+  "title": "أَحلى أَكل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الشُّكر",
+  "moral": "الشُّكر بَيخلّي القَليل كِتير",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "سَلمى راجعة من المَدرَسة، وَدَخَلت المَطبَخ.",
+   "caption": "سَلمى راجعة من المَدرَسة،\\Nوَدَخَلت المَطبَخ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَطَّت الشَّنطة، وَبُصَّت لِلأَكل عَلى الطَّبلِيّة.",
+   "caption": "حَطَّت الشَّنطة،\\Nوَبُصَّت لِلأَكل عَلى الطَّبلِيّة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقالَت: تاني رِز وَكوسة؟ أَنا زَهقانة.",
+   "caption": "وَقالَت: تاني رِز وَكوسة؟\\Nأَنا زَهقانة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أُمَّها بُصَّت لَها، وَما قالَت شَيء.",
+   "caption": "أُمَّها بُصَّت لَها،\\Nوَما قالَت شَيء."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "بَعد شوَيّة، قالَت أُمَّها: قومي غَيِّري هُدومك، وَتَعالَي مَعايا.",
+   "caption": "بَعد شوَيّة، قالَت أُمَّها: قومي غَيِّري هُدومك،\\Nوَتَعالَي مَعايا."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَلمى قالَت: فِين؟ أُمَّها قالَت: هَتِشوفي.",
+   "caption": "سَلمى قالَت: فِين؟\\Nأُمَّها قالَت: هَتِشوفي."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "مِشيوا في الشَّارِع، وَأُمَّها شايلَة صِينِيّة أَكل.",
+   "caption": "مِشيوا في الشَّارِع،\\Nوَأُمَّها شايلَة صِينِيّة أَكل."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَقَفوا قُدّام بَيت صُغَيَّر في آخِر الحَارة.",
+   "caption": "وَقَفوا قُدّام بَيت صُغَيَّر في آخِر الحَارة."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أُمَّها خَبَّطَت الباب، فَتَحَت لَهُم بِنت صُغَيَّرة اسمَها هُدى.",
+   "caption": "أُمَّها خَبَّطَت الباب،\\Nفَتَحَت لَهُم بِنت صُغَيَّرة اسمَها هُدى."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "هُدى قالَت: أَهلاً، أُمّي تَعبانة وَجُوَّه.",
+   "caption": "هُدى قالَت: أَهلاً،\\Nأُمّي تَعبانة وَجُوَّه."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "دَخَلوا، وَالبَيت بَسيط، وَالأَكل قُدّامَهُم قَليل.",
+   "caption": "دَخَلوا، وَالبَيت بَسيط،\\Nوَالأَكل قُدّامَهُم قَليل."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أُمّ سَلمى حَطَّت الصِينِيّة عَلى الطَّبلِيّة.",
+   "caption": "أُمّ سَلمى حَطَّت الصِينِيّة عَلى الطَّبلِيّة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "هُدى وَأَخوها فِرِحوا، وَقالوا: شُكراً يا خالة!",
+   "caption": "هُدى وَأَخوها فِرِحوا،\\Nوَقالوا: شُكراً يا خالة!"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَلمى بُصَّت لَهُم وَهُم بياكلوا وَبيضحكوا.",
+   "caption": "سَلمى بُصَّت لَهُم وَهُم بياكلوا وَبيضحكوا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "هُدى قالَت لِسَلمى: ده أَحلى أَكل شُفتُه.",
+   "caption": "هُدى قالَت لِسَلمى: ده أَحلى أَكل شُفتُه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "سَلمى سِكِتت، وَافتَكَرت كَلامَها في البيت.",
+   "caption": "سَلمى سِكِتت،\\Nوَافتَكَرت كَلامَها في البيت."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الطَّريق، سَلمى قالَت: ماما، أَنا قُلت كَلام وَحِش.",
+   "caption": "في الطَّريق، سَلمى قالَت: ماما،\\Nأَنا قُلت كَلام وَحِش."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أُمَّها قالَت: إِيه اللي خَلاك تِغَيَّري رَأيِك؟",
+   "caption": "أُمَّها قالَت: إِيه اللي خَلاك تِغَيَّري رَأيِك؟"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "سَلمى قالَت: هُدى فِرِحت بِأَكل أَنا زَهقت مِنهُ.",
+   "caption": "سَلمى قالَت: هُدى فِرِحت بِأَكل أَنا زَهقت مِنهُ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أُمَّها قالَت: النِّعمة ما تِتعَرَّفش غِير لَمّا تِشوفي اللي مِش عِندُه.",
+   "caption": "أُمَّها قالَت: النِّعمة ما تِتعَرَّفش غِير لَمّا تِشوفي اللي مِش عِندُه."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "رَجَعوا البيت، وَسَلمى ساعَدت أُمَّها تِحَضِّر الأَكل.",
+   "caption": "رَجَعوا البيت،\\Nوَسَلمى ساعَدت أُمَّها تِحَضِّر الأَكل."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "حَطَّت الطَّبلِيّة، وَبُصَّت لِلأَكل من تاني.",
+   "caption": "حَطَّت الطَّبلِيّة،\\Nوَبُصَّت لِلأَكل من تاني."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقالَت: الحَمدُ لِله، ده أَحلى أَكل.",
+   "caption": "وَقالَت: الحَمدُ لِله،\\Nده أَحلى أَكل."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "أُمَّها ضِحِكت، وَقالَت: كِده الكَلام.",
+   "caption": "أُمَّها ضِحِكت،\\Nوَقالَت: كِده الكَلام."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "تاني يَوم، سَلمى شافَت هُدى في الشَّارِع.",
+   "caption": "تاني يَوم،\\Nسَلمى شافَت هُدى في الشَّارِع."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "سَلَّمت عَليها، وَقالَت لَها: تَعالَي نِتغَدَّى مَعانا النَّهاردة.",
+   "caption": "سَلَّمت عَليها،\\Nوَقالَت لَها: تَعالَي نِتغَدَّى مَعانا النَّهاردة."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "هُدى قالَت: شُكراً يا سَلمى، وَضِحِكت.",
+   "caption": "هُدى قالَت: شُكراً يا سَلمى،\\Nوَضِحِكت."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep68_s01.mp3",
+   "audio/ep68_s02.mp3",
+   "audio/ep68_s03.mp3",
+   "audio/ep68_s04.mp3",
+   "audio/ep68_s05.mp3",
+   "audio/ep68_s06.mp3",
+   "audio/ep68_s07.mp3",
+   "audio/ep68_s08.mp3",
+   "audio/ep68_s09.mp3",
+   "audio/ep68_s10.mp3",
+   "audio/ep68_s11.mp3",
+   "audio/ep68_s12.mp3",
+   "audio/ep68_s13.mp3",
+   "audio/ep68_s14.mp3",
+   "audio/ep68_s15.mp3",
+   "audio/ep68_s16.mp3",
+   "audio/ep68_s17.mp3",
+   "audio/ep68_s18.mp3",
+   "audio/ep68_s19.mp3",
+   "audio/ep68_s20.mp3",
+   "audio/ep68_s21.mp3",
+   "audio/ep68_s22.mp3",
+   "audio/ep68_s23.mp3",
+   "audio/ep68_s24.mp3",
+   "audio/ep68_s25.mp3",
+   "audio/ep68_s26.mp3",
+   "audio/ep68_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

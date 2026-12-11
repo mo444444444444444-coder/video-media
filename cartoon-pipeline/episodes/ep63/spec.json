@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep63",
+  "slug": "saif_welghadab",
+  "title": "سَيف وَالغَضَب",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن كَتم الغَيظ",
+  "moral": "اللي بَيِمسِك غَضبُه أَقوى مِن اللي بَيِكسَب خِناقة",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه سَيف، بَيلعَب مَع صَحابُه كِل يَوم.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه سَيف،\\Nبَيلعَب مَع صَحابُه كِل يَوم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ سَيف لَو خَسِر في اللَّعِب، بَيِزعَق وَيِرمي الكورة.",
+   "caption": "وَكانَ سَيف لَو خَسِر في اللَّعِب،\\Nبَيِزعَق وَيِرمي الكورة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي يَوم، خَسِر لُعبة الكورة قُدّام أَصحابُه.",
+   "caption": "فَفي يَوم،\\Nخَسِر لُعبة الكورة قُدّام أَصحابُه."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَزَعَق، وَقال: أَنا مِش هَكمِّل.",
+   "caption": "فَزَعَق،\\Nوَقال: أَنا مِش هَكمِّل."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَمَشى صَحابُه، وَسابوه لِوَحدُه.",
+   "caption": "فَمَشى صَحابُه،\\Nوَسابوه لِوَحدُه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقَعَد سَيف تِحت الشَّجَرة، وَهو زَعلان.",
+   "caption": "فَقَعَد سَيف تِحت الشَّجَرة،\\Nوَهو زَعلان."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَه أَبوه، وَقَعَد جَنبُه.",
+   "caption": "فَجَه أَبوه،\\Nوَقَعَد جَنبُه."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال: إِيه اللي حَصَل؟",
+   "caption": "فَقال: إِيه اللي حَصَل؟"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال سَيف: هُم بَيِغشّوا.",
+   "caption": "فَقال سَيف: هُم بَيِغشّوا."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال أَبوه: طَيِّب، إِنتَ غَضَبت ليه؟",
+   "caption": "فَقال أَبوه: طَيِّب،\\Nإِنتَ غَضَبت ليه؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبُصّ سَيف لِلأَرض، وَسَكَت.",
+   "caption": "فَبُصّ سَيف لِلأَرض،\\Nوَسَكَت."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال أَبوه: الغَضَب زَي النَّار، لَو سِبتُه بَيولاَع.",
+   "caption": "فَقال أَبوه: الغَضَب زَي النَّار،\\Nلَو سِبتُه بَيولاَع."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال سَيف: أَعمَل إيه؟",
+   "caption": "فَقال سَيف: أَعمَل إيه؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال أَبوه: لَمّا تِحسّ إِنَّك هَتَزعَق، خُد نَفَس، وَعِد لِخَمْسة.",
+   "caption": "فَقال أَبوه: لَمّا تِحسّ إِنَّك هَتَزعَق،\\Nخُد نَفَس، وَعِد لِخَمْسة."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال سَيف: وَبَعدين؟",
+   "caption": "فَقال سَيف: وَبَعدين؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال أَبوه: وَبَعدين اتكلَّم بِهُدوء.",
+   "caption": "فَقال أَبوه: وَبَعدين اتكلَّم بِهُدوء."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفي بُكرة، لَعِب سَيف تاني.",
+   "caption": "فَفي بُكرة،\\Nلَعِب سَيف تاني."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَخَسِر تاني، وَحَسّ إِنُّه هَيِزعَق.",
+   "caption": "فَخَسِر تاني،\\Nوَحَسّ إِنُّه هَيِزعَق."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَوَقَف، وَخُد نَفَس، وَعِد لِخَمْسة.",
+   "caption": "فَوَقَف، وَخُد نَفَس،\\Nوَعِد لِخَمْسة."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال: طَيِّب، إِنتُم لَعِبتُم أَحسَن مِنّي.",
+   "caption": "فَقال: طَيِّب،\\Nإِنتُم لَعِبتُم أَحسَن مِنّي."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَبُصّ صَحابُه لِبَعض، وَاستَغربوا.",
+   "caption": "فَبُصّ صَحابُه لِبَعض،\\Nوَاستَغربوا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال واحِد مِنهُم: تَعال نِلعَب تاني.",
+   "caption": "فَقال واحِد مِنهُم: تَعال نِلعَب تاني."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَلَعِبوا، وَسَيف بَيلعَب بِهُدوء.",
+   "caption": "فَلَعِبوا،\\Nوَسَيف بَيلعَب بِهُدوء."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَكَسِب اللُّعبة الجاية.",
+   "caption": "فَكَسِب اللُّعبة الجاية."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال لُه أَبوه: شُفت؟ الغَضَب ما بَيكسِبلُكش لُعبة.",
+   "caption": "فَقال لُه أَبوه: شُفت؟\\Nالغَضَب ما بَيكسِبلُكش لُعبة."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسالَته أُختُه الصُّغيرة: إِنتَ لِيه بَقيت هادي؟",
+   "caption": "فَسالَته أُختُه الصُّغيرة: إِنتَ لِيه بَقيت هادي؟"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال سَيف: عَشان بَقيت بَعد لِخَمْسة قَبل ما أِتكلَّم.",
+   "caption": "فَقال سَيف: عَشان بَقيت بَعد لِخَمْسة قَبل ما أِتكلَّم."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep63_s01.mp3",
+   "audio/ep63_s02.mp3",
+   "audio/ep63_s03.mp3",
+   "audio/ep63_s04.mp3",
+   "audio/ep63_s05.mp3",
+   "audio/ep63_s06.mp3",
+   "audio/ep63_s07.mp3",
+   "audio/ep63_s08.mp3",
+   "audio/ep63_s09.mp3",
+   "audio/ep63_s10.mp3",
+   "audio/ep63_s11.mp3",
+   "audio/ep63_s12.mp3",
+   "audio/ep63_s13.mp3",
+   "audio/ep63_s14.mp3",
+   "audio/ep63_s15.mp3",
+   "audio/ep63_s16.mp3",
+   "audio/ep63_s17.mp3",
+   "audio/ep63_s18.mp3",
+   "audio/ep63_s19.mp3",
+   "audio/ep63_s20.mp3",
+   "audio/ep63_s21.mp3",
+   "audio/ep63_s22.mp3",
+   "audio/ep63_s23.mp3",
+   "audio/ep63_s24.mp3",
+   "audio/ep63_s25.mp3",
+   "audio/ep63_s26.mp3",
+   "audio/ep63_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

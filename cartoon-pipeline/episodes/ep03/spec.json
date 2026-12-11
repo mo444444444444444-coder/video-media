@@ -1,0 +1,117 @@
+{
+ "episode": {
+  "id": "ep03",
+  "slug": "alshajara_alatshana",
+  "title": "الشَّجَرَةُ العَطشانَة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصَّبر",
+  "moral": "الصَّبرُ يُثمِرُ خَيرًا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في يَومٍ حارّ، رَأى سَليمٌ شَجَرَةً صَغيرَةً عَطشانَةً قُربَ بَيتِ جَدَّتِه.",
+   "caption": "في يَومٍ حارّ، رَأى سَليمٌ\\Nشَجَرَةً صَغيرَةً عَطشانَة."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجاءَ بِجَرَّةِ ماءٍ مِنَ النيل، وسَكَبَ الماءَ عَلى الشَّجَرَة.",
+   "caption": "فَجاءَ بِجَرَّةِ ماءٍ مِنَ النيل،\\Nوسَكَبَ الماءَ عَلى الشَّجَرَة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وانتَظَرَ... ولم يَحصُل شَيء. فَتَعِبَ سَليمٌ وقال: لِماذا لا تَكبُر؟",
+   "caption": "وانتَظَرَ... ولم يَحصُل شَيء.\\Nفَتَعِبَ سَليمٌ وقال: لِماذا لا تَكبُر؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: اِصْبِر يا سَليم، الشَّجَرَةُ تَشرَبُ بِهُدوء.",
+   "caption": "فَقالَتِ الجَدَّة: اِصْبِر يا سَليم،\\Nالشَّجَرَةُ تَشرَبُ بِهُدوء."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ومَرَّ يَومٌ ويَومان، وسَليمٌ يَسقيها كُلَّ صَباح.",
+   "caption": "ومَرَّ يَومٌ ويَومان،\\Nوسَليمٌ يَسقيها كُلَّ صَباح."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وفي يَومٍ، رَأى وَرَقَةً خَضراءَ صَغيرَةً تَظهَرُ عَلى الغُصن.",
+   "caption": "وفي يَومٍ، رَأى وَرَقَةً خَضراءَ\\Nصَغيرَةً تَظهَرُ عَلى الغُصن."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَكَبُرَتِ الشَّجَرَة، وصارَت ظِلًّا وثَمَرًا، وجاءَتِ الطُّيورُ تُغَنّي.",
+   "caption": "فَكَبُرَتِ الشَّجَرَة، وصارَت ظِلًّا\\Nوثَمَرًا، وجاءَتِ الطُّيورُ تُغَنّي."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وقالَتِ الجَدَّة: كُلُّ شَيءٍ جَميلٍ يَحتاجُ صَبرًا، والصَّبرُ يُثمِرُ خَيرًا.",
+   "caption": "كُلُّ شَيءٍ جَميلٍ يَحتاجُ صَبرًا،\\Nوالصَّبرُ يُثمِرُ خَيرًا."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep03_s01.mp3",
+   "audio/ep03_s02.mp3",
+   "audio/ep03_s03.mp3",
+   "audio/ep03_s04.mp3",
+   "audio/ep03_s05.mp3",
+   "audio/ep03_s06.mp3",
+   "audio/ep03_s07.mp3",
+   "audio/ep03_s08.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "duration_range": [
+  70,
+  100
+ ]
+}

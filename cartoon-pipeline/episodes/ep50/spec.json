@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep50",
+  "slug": "alqantara_elli_banoha",
+  "title": "القَنطَرَةُ اللي بَنُوها",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الإيدين اللي بيشتغلوا مع بعض",
+  "moral": "الإيد لوَحدها مِش بِتِبنى، والإيدين مَع بَعض بِتِبنوا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كان في قَناة بَتفصَل بَين الحَقل والسُّوق.",
+   "caption": "في القَرية،\\Nكان في قَناة بَتفصَل بَين الحَقل والسُّوق."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ في خَشَبَة قَديمَة عَلى حافَّة القَناة، النّاس بيعَدّوا عَلَيها.",
+   "caption": "وَكانَ في خَشَبَة قَديمَة عَلى حافَّة القَناة،\\Nالنّاس بيعَدّوا عَلَيها."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي يَوم، كَسَر السَّيل الخَشَبَة، وبَقى النّاس مِش عارفين يِعدّوا.",
+   "caption": "وفي يَوم، كَسَر السَّيل الخَشَبَة،\\Nوبَقى النّاس مِش عارفين يِعدّوا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَمَع الأَهالي الخَشَب، وَقالوا: مين يِبنى؟",
+   "caption": "فَجَمَع الأَهالي الخَشَب،\\Nوَقالوا: مين يِبنى؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَتَقَدَّم وَلَدَين: سَعد مِن ناحِيَة الحَقل، وَماجِد مِن ناحِيَة السُّوق.",
+   "caption": "فَتَقَدَّم وَلَدَين: سَعد مِن ناحِيَة الحَقل،\\Nوَماجِد مِن ناحِيَة السُّوق."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَعد: أَنا هَبنى مِن ناحيتي، وِإنتَ مِن ناحيتَك.",
+   "caption": "فَقالَ سَعد: أَنا هَبنى مِن ناحيتي،\\Nوِإنتَ مِن ناحيتَك."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ ماجِد: طَيِّب، كُلّ واحِد يِخلَّص بِسُرعَة.",
+   "caption": "فَقالَ ماجِد: طَيِّب،\\Nكُلّ واحِد يِخلَّص بِسُرعَة."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَشالَ سَعد خَشَبَتَين وَحَطَّهم عَلى الأَرض.",
+   "caption": "فَشالَ سَعد خَشَبَتَين وَحَطَّهم عَلى الأَرض."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَشالَ ماجِد خَشَبَتَين، وَحَطَّهم مِن ناحيتُه.",
+   "caption": "وَشالَ ماجِد خَشَبَتَين،\\Nوَحَطَّهم مِن ناحيتُه."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَبَعد شُوَيَّة، وَصَلوا لِلنُّص، وَلَقوا فُرجَة في النُّص.",
+   "caption": "وَبَعد شُوَيَّة، وَصَلوا لِلنُّص،\\Nوَلَقوا فُرجَة في النُّص."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَعد: خَشَبي مِش طَويل.",
+   "caption": "فَقالَ سَعد: خَشَبي مِش طَويل."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ ماجِد: خَشَبي كَمان مِش طَويل.",
+   "caption": "فَقالَ ماجِد: خَشَبي كَمان مِش طَويل."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقَعَدوا عَلى حافَّة القَناة، وَكُلّ واحِد بيبُص لِلتاني.",
+   "caption": "فَقَعَدوا عَلى حافَّة القَناة،\\Nوَكُلّ واحِد بيبُص لِلتاني."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَعد: لَو حَطّينا الخَشَب مَع بَعض؟",
+   "caption": "فَقالَ سَعد: لَو حَطّينا الخَشَب مَع بَعض؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ ماجِد: يَعني إيه؟",
+   "caption": "فَقالَ ماجِد: يَعني إيه؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَعد: خَشَبَتي وَخَشَبَتك، مَع بَعض، بَيبَقوا طَويلين.",
+   "caption": "فَقالَ سَعد: خَشَبَتي وَخَشَبَتك،\\Nمَع بَعض، بَيبَقوا طَويلين."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقاموا، وَحَطّوا الخَشَبَتَين جَنب بَعض في النُّص.",
+   "caption": "فَقاموا،\\Nوَحَطّوا الخَشَبَتَين جَنب بَعض في النُّص."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبَقى النُّص مَسَدود، وَالطَّريق كامِل.",
+   "caption": "فَبَقى النُّص مَسَدود،\\Nوَالطَّريق كامِل."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَرَب سَعد يِعدّي، وَماجِد شَدّ إيدُه.",
+   "caption": "فَجَرَب سَعد يِعدّي،\\Nوَماجِد شَدّ إيدُه."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَعَدّى سَعد، وَبَعدين شَدّ إيد ماجِد وَعَدّى هُوَ كَمان.",
+   "caption": "فَعَدّى سَعد،\\Nوَبَعدين شَدّ إيد ماجِد وَعَدّى هُوَ كَمان."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَزَغَرَطَت النِّسوان، وَالأَطفال جَروا عَلى القَنطَرَة.",
+   "caption": "فَزَغَرَطَت النِّسوان،\\Nوَالأَطفال جَروا عَلى القَنطَرَة."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ الجَدّ: القَنطَرَة مِش خَشَب، القَنطَرَة إيدين.",
+   "caption": "فَقالَ الجَدّ: القَنطَرَة مِش خَشَب،\\Nالقَنطَرَة إيدين."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي المَغرب، قَعَد سَعد وَماجِد عَلى القَنطَرَة يِتكلّموا.",
+   "caption": "وفي المَغرب،\\Nقَعَد سَعد وَماجِد عَلى القَنطَرَة يِتكلّموا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ ماجِد: أَنا آسِف، أَنا كُنت فاكِر إِنّي لَوَحدي.",
+   "caption": "فَقالَ ماجِد: أَنا آسِف،\\Nأَنا كُنت فاكِر إِنّي لَوَحدي."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَعد: وَأَنا كُنت فاكِر إِنّي لَوَحدي كَمان.",
+   "caption": "فَقالَ سَعد: وَأَنا كُنت فاكِر إِنّي لَوَحدي كَمان."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِكوا، وَوَعدوا إِنّهم يِبنوا كُل حاجَة مَع بَعض.",
+   "caption": "فَضَحِكوا،\\Nوَوَعدوا إِنّهم يِبنوا كُل حاجَة مَع بَعض."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبَقى النّاس بيعَدّوا كُل يَوم، وَيِفتَكِروا إيدين اشتَغَلوا مَع بَعض.",
+   "caption": "فَبَقى النّاس بيعَدّوا كُل يَوم،\\Nوَيِفتَكِروا إيدين اشتَغَلوا مَع بَعض."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep50_s01.mp3",
+   "audio/ep50_s02.mp3",
+   "audio/ep50_s03.mp3",
+   "audio/ep50_s04.mp3",
+   "audio/ep50_s05.mp3",
+   "audio/ep50_s06.mp3",
+   "audio/ep50_s07.mp3",
+   "audio/ep50_s08.mp3",
+   "audio/ep50_s09.mp3",
+   "audio/ep50_s10.mp3",
+   "audio/ep50_s11.mp3",
+   "audio/ep50_s12.mp3",
+   "audio/ep50_s13.mp3",
+   "audio/ep50_s14.mp3",
+   "audio/ep50_s15.mp3",
+   "audio/ep50_s16.mp3",
+   "audio/ep50_s17.mp3",
+   "audio/ep50_s18.mp3",
+   "audio/ep50_s19.mp3",
+   "audio/ep50_s20.mp3",
+   "audio/ep50_s21.mp3",
+   "audio/ep50_s22.mp3",
+   "audio/ep50_s23.mp3",
+   "audio/ep50_s24.mp3",
+   "audio/ep50_s25.mp3",
+   "audio/ep50_s26.mp3",
+   "audio/ep50_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

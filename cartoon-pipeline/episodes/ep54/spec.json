@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep54",
+  "slug": "awal_garra",
+  "title": "أَوَّلُ جَرَّة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن اللي بيِجرَب",
+  "moral": "اللي مِش بيِجرَب عُمرُه ما هيتعلَّم",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الوِرْشَة، قَعَد فارِس جَنب بابا، وَالطِّين قُدّامُه.",
+   "caption": "في الوِرْشَة، قَعَد فارِس جَنب بابا،\\Nوَالطِّين قُدّامُه."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال بابا: حُطّ إيديك في الطِّين، وَخُد راحتُك.",
+   "caption": "فَقال بابا: حُطّ إيديك في الطِّين،\\Nوَخُد راحتُك."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَطّ فارِس إيدُه، وَالطِّين لَزِق في صوابعُه.",
+   "caption": "فَحَطّ فارِس إيدُه،\\Nوَالطِّين لَزِق في صوابعُه."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِك، وَقال: دَه بَيِلَزَّق زي العَجين.",
+   "caption": "فَضَحِك،\\Nوَقال: دَه بَيِلَزَّق زي العَجين."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال بابا: أَيوه، بَس بِهُدوء.",
+   "caption": "فَقال بابا: أَيوه،\\Nبَس بِهُدوء."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجَرَب فارِس يِعمِل جَرَّة، وَطَلَعَت مايلة.",
+   "caption": "فَجَرَب فارِس يِعمِل جَرَّة،\\Nوَطَلَعَت مايلة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال: دِي مِش جَرَّة، دِي حاجَة مِكسَّرة.",
+   "caption": "فَقال: دِي مِش جَرَّة،\\Nدِي حاجَة مِكسَّرة."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَرَماها عَلى الأَرض، وَقال: أَنا مِش هَعمِل تاني.",
+   "caption": "فَرَماها عَلى الأَرض،\\Nوَقال: أَنا مِش هَعمِل تاني."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسَكَت بابا، وَشال قِطعة طين تانية.",
+   "caption": "فَسَكَت بابا،\\Nوَشال قِطعة طين تانية."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَعَمِل جَرَّة قُدّامُه، بُطء وَبُطء، وَهِيَ طالعة مَظبوطة.",
+   "caption": "فَعَمِل جَرَّة قُدّامُه،\\Nبُطء وَبُطء، وَهِيَ طالعة مَظبوطة."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال: شُفت؟ أَنا كَمان بَوَّظت كِتير قَبل كِده.",
+   "caption": "فَقال: شُفت؟\\Nأَنا كَمان بَوَّظت كِتير قَبل كِده."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال فارِس: إِنتَ؟ إِنتَ بَتعمِل مِن سِتِّين سَنة!",
+   "caption": "فَقال فارِس: إِنتَ؟\\Nإِنتَ بَتعمِل مِن سِتِّين سَنة!"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال بابا: أَيوه، وَأَوَّل جَرَّة عِندي مَكسورة في الرُكن.",
+   "caption": "فَقال بابا: أَيوه،\\Nوَأَوَّل جَرَّة عِندي مَكسورة في الرُكن."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبُصّ فارِس، وَلَقى جَرَّة قَديمة مايلة في الرُكن.",
+   "caption": "فَبُصّ فارِس،\\Nوَلَقى جَرَّة قَديمة مايلة في الرُكن."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال: دِي بَتَاعتك؟",
+   "caption": "فَقال: دِي بَتَاعتك؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال بابا: دِي اللي عَلَّمتني.",
+   "caption": "فَقال بابا: دِي اللي عَلَّمتني."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرَجَع فارِس لِلطِّين، وَحَطّ إيدُه تاني.",
+   "caption": "فَرَجَع فارِس لِلطِّين،\\Nوَحَطّ إيدُه تاني."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَعَمِل جَرَّة، وَطَلَعَت مايلة شُوَيَّة.",
+   "caption": "فَعَمِل جَرَّة،\\Nوَطَلَعَت مايلة شُوَيَّة."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال: مايلة، بَس مِش مِكسَّرة.",
+   "caption": "فَقال: مايلة،\\Nبَس مِش مِكسَّرة."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَعَمِل تالتة، وَطَلَعَت أَحسَن.",
+   "caption": "فَعَمِل تالتة،\\Nوَطَلَعَت أَحسَن."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَعَمِل رابعة، وَحَطّ فيها مَيّه، وَالمَيّه ما سالتش.",
+   "caption": "فَعَمِل رابعة، وَحَطّ فيها مَيّه،\\Nوَالمَيّه ما سالتش."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَجَرى عَلى بابا، وَقال: بُصّ! المَيّه جُوّه!",
+   "caption": "فَجَرى عَلى بابا،\\Nوَقال: بُصّ! المَيّه جُوّه!"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِك بابا، وَحَطّ الجَرَّة عَلى الرَّف.",
+   "caption": "فَضَحِك بابا،\\Nوَحَطّ الجَرَّة عَلى الرَّف."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَفي المَغرب، دَخَلَت أُمُّه، وَشافَت الجَرَر.",
+   "caption": "وَفي المَغرب، دَخَلَت أُمُّه،\\Nوَشافَت الجَرَر."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت: مين عَمِل دُول؟",
+   "caption": "فَقالَت: مين عَمِل دُول؟"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال فارِس: أَنا. أَوَّل واحِدة مايلة، وَالتانية أَحسَن.",
+   "caption": "فَقال فارِس: أَنا. أَوَّل واحِدة مايلة،\\Nوَالتانية أَحسَن."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال بابا: وَاللي بَيِجرَب، عُمرُه ما يِخسَر.",
+   "caption": "فَقال بابا: وَاللي بَيِجرَب،\\Nعُمرُه ما يِخسَر."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep54_s01.mp3",
+   "audio/ep54_s02.mp3",
+   "audio/ep54_s03.mp3",
+   "audio/ep54_s04.mp3",
+   "audio/ep54_s05.mp3",
+   "audio/ep54_s06.mp3",
+   "audio/ep54_s07.mp3",
+   "audio/ep54_s08.mp3",
+   "audio/ep54_s09.mp3",
+   "audio/ep54_s10.mp3",
+   "audio/ep54_s11.mp3",
+   "audio/ep54_s12.mp3",
+   "audio/ep54_s13.mp3",
+   "audio/ep54_s14.mp3",
+   "audio/ep54_s15.mp3",
+   "audio/ep54_s16.mp3",
+   "audio/ep54_s17.mp3",
+   "audio/ep54_s18.mp3",
+   "audio/ep54_s19.mp3",
+   "audio/ep54_s20.mp3",
+   "audio/ep54_s21.mp3",
+   "audio/ep54_s22.mp3",
+   "audio/ep54_s23.mp3",
+   "audio/ep54_s24.mp3",
+   "audio/ep54_s25.mp3",
+   "audio/ep54_s26.mp3",
+   "audio/ep54_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

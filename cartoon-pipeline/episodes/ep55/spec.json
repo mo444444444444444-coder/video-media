@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep55",
+  "slug": "elwaad_elmesa",
+  "title": "الحَمامَةُ اللي استَنَّت",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الوَعد",
+  "moral": "الوَعد مِش كَلام، الوَعد شُغل",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ سَعد وَعَمّار بَيِبنوا بِيت حَمام عَلى السَّطح.",
+   "caption": "في القَرية،\\Nكانَ سَعد وَعَمّار بَيِبنوا بِيت حَمام عَلى السَّطح."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال عَمّار: بُكرة الصُبح أَنا هَجي بِالخَشَب.",
+   "caption": "فَقال عَمّار: بُكرة الصُبح أَنا هَجي بِالخَشَب."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال سَعد: وَأَنا هَستَنّاك، وَمِش هَبدأ مِن غِيرك.",
+   "caption": "فَقال سَعد: وَأَنا هَستَنّاك،\\Nوَمِش هَبدأ مِن غِيرك."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وفي بُكرة، صَحِيَ سَعد بُدرِي، وَجَهَّز الخَشَب وَالمَسمار.",
+   "caption": "وفي بُكرة، صَحِيَ سَعد بُدرِي،\\Nوَجَهَّز الخَشَب وَالمَسمار."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجاءَ وَلَد مِن الجيران، وَقال: تَعال نِلعَب كوَرَة.",
+   "caption": "فَجاءَ وَلَد مِن الجيران،\\Nوَقال: تَعال نِلعَب كوَرَة."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال سَعد: أَنا مُستَنّي عَمّار. قال: خُد ساعة وارجَع.",
+   "caption": "فَقال سَعد: أَنا مُستَنّي عَمّار.\\Nقال: خُد ساعة وارجَع."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمَشى سَعد يِلعَب، وَنِسِي الوَقت.",
+   "caption": "فَمَشى سَعد يِلعَب،\\Nوَنِسِي الوَقت."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَعَمّار وَصَل، وَلَقى السَّطح فاضي، فَقَعَد يِستَنّى.",
+   "caption": "وَعَمّار وَصَل، وَلَقى السَّطح فاضي،\\Nفَقَعَد يِستَنّى."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَالشَّمَس عِلِيت، وَعَمّار لِسّه قاعِد.",
+   "caption": "وَالشَّمَس عِلِيت،\\Nوَعَمّار لِسّه قاعِد."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال لِنَفسُه: أَكيد نِسِي.",
+   "caption": "فَقال لِنَفسُه: أَكيد نِسِي."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقام، وَشال خَشَبُه، وَمَشى.",
+   "caption": "فَقام، وَشال خَشَبُه،\\Nوَمَشى."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَبَعد الضُّهر، رَجَع سَعد مِن اللَّعِب، وَفاكِر عَمّار جاي.",
+   "caption": "وَبَعد الضُّهر، رَجَع سَعد مِن اللَّعِب،\\Nوَفاكِر عَمّار جاي."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَلَقى السَّطح فاضي، وَالخَشَب مَشيّل.",
+   "caption": "فَلَقى السَّطح فاضي،\\Nوَالخَشَب مَشيّل."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقَعَد عَلى الأَرض، وَقال: أَنا اللي بَوَّظت.",
+   "caption": "فَقَعَد عَلى الأَرض،\\Nوَقال: أَنا اللي بَوَّظت."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَرى عَلى بَيت عَمّار، وَخَبَط عَلى الباب.",
+   "caption": "فَجَرى عَلى بَيت عَمّار،\\Nوَخَبَط عَلى الباب."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَفتَح عَمّار، وَوَجهُه زَعلان.",
+   "caption": "فَفتَح عَمّار،\\Nوَوَجهُه زَعلان."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال سَعد: أَنا آسِف، أَنا نِسيت، وَإِنتَ كُنت مُستَني.",
+   "caption": "فَقال سَعد: أَنا آسِف، أَنا نِسيت،\\Nوَإِنتَ كُنت مُستَني."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسَكَت عَمّار شُوَيَّة، ثُمَّ قال: أَنا استَنِّيت كِتير.",
+   "caption": "فَسَكَت عَمّار شُوَيَّة،\\Nثُمَّ قال: أَنا استَنِّيت كِتير."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال سَعد: تَعال دِلوقتي، أَنا هَشيل الخَشَب كُلُّه.",
+   "caption": "فَقال سَعد: تَعال دِلوقتي،\\Nأَنا هَشيل الخَشَب كُلُّه."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَمَشوا مَع بَعض لِلسَّطح، وَالشَّمس بَتدِل.",
+   "caption": "فَمَشوا مَع بَعض لِلسَّطح،\\Nوَالشَّمس بَتدِل."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَشالَ سَعد الخَشَب، وَعَمّار بَيِمسِك المَسمار.",
+   "caption": "فَشالَ سَعد الخَشَب،\\Nوَعَمّار بَيِمسِك المَسمار."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبَقى البِيت واقِف قَبل ما يِغيب النُّور.",
+   "caption": "فَبَقى البِيت واقِف قَبل ما يِغيب النُّور."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجاءَت حَمامَة، وَقَعَدَت عَلى الباب.",
+   "caption": "فَجاءَت حَمامَة،\\Nوَقَعَدَت عَلى الباب."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِك عَمّار، وَقال: هِيَ كَمان كانَت مُستَنّية.",
+   "caption": "فَضَحِك عَمّار،\\Nوَقال: هِيَ كَمان كانَت مُستَنّية."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال سَعد: مِن دِلوقتي، لَو قُلت وَعد، هَعمِلُه قَبل أَي حاجَة.",
+   "caption": "فَقال سَعد: مِن دِلوقتي، لَو قُلت وَعد،\\Nهَعمِلُه قَبل أَي حاجَة."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبَقى الحَمام يِجي كُل يَوم، وَالوَلَدين يِتكلّموا تَحت البِيت.",
+   "caption": "فَبَقى الحَمام يِجي كُل يَوم،\\Nوَالوَلَدين يِتكلّموا تَحت البِيت."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: الوَعد مِش كَلام، الوَعد شُغل.",
+   "caption": "فَقال الجَدّ: الوَعد مِش كَلام،\\Nالوَعد شُغل."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep55_s01.mp3",
+   "audio/ep55_s02.mp3",
+   "audio/ep55_s03.mp3",
+   "audio/ep55_s04.mp3",
+   "audio/ep55_s05.mp3",
+   "audio/ep55_s06.mp3",
+   "audio/ep55_s07.mp3",
+   "audio/ep55_s08.mp3",
+   "audio/ep55_s09.mp3",
+   "audio/ep55_s10.mp3",
+   "audio/ep55_s11.mp3",
+   "audio/ep55_s12.mp3",
+   "audio/ep55_s13.mp3",
+   "audio/ep55_s14.mp3",
+   "audio/ep55_s15.mp3",
+   "audio/ep55_s16.mp3",
+   "audio/ep55_s17.mp3",
+   "audio/ep55_s18.mp3",
+   "audio/ep55_s19.mp3",
+   "audio/ep55_s20.mp3",
+   "audio/ep55_s21.mp3",
+   "audio/ep55_s22.mp3",
+   "audio/ep55_s23.mp3",
+   "audio/ep55_s24.mp3",
+   "audio/ep55_s25.mp3",
+   "audio/ep55_s26.mp3",
+   "audio/ep55_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

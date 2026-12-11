@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep58",
+  "slug": "elagouz_elli_beyemshi_behodo",
+  "title": "العَجوزُ اللي بَيمشي بِهُدوء",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن احتِرام الكبير",
+  "moral": "الكبير مِش بَطء، الكبير مَشى كِتير",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في عَجوز بَيمشي بِهُدوء وَبَيتَّكَّى عَلى عَصاية.",
+   "caption": "في القَرية،\\Nكانَ في عَجوز بَيمشي بِهُدوء وَبَيتَّكَّى عَلى عَصاية."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَشافُه سَعد، وَضَحِك، وَقال لِأَصحابُه: بُصّوا بَيمشي إزّاي.",
+   "caption": "فَشافُه سَعد، وَضَحِك،\\Nوَقال لِأَصحابُه: بُصّوا بَيمشي إزّاي."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسِمِعُه الجَدّ، وَسَكَت.",
+   "caption": "فَسِمِعُه الجَدّ،\\Nوَسَكَت."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال الجَدّ: بُكرة، إِنتَ هتوصّل العَجوز لِلبَيت كُل يَوم.",
+   "caption": "فَقال الجَدّ: بُكرة،\\Nإِنتَ هتوصّل العَجوز لِلبَيت كُل يَوم."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال سَعد: ليه؟ أَنا مِش فاضي.",
+   "caption": "فَقال سَعد: ليه؟\\Nأَنا مِش فاضي."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال الجَدّ: عَشان تِتعلَّم.",
+   "caption": "فَقال الجَدّ: عَشان تِتعلَّم."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي بُكرة، مَشى سَعد جَنب العَجوز.",
+   "caption": "فَفي بُكرة،\\Nمَشى سَعد جَنب العَجوز."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَالعَجوز بَيمشي خُطوة خُطوة.",
+   "caption": "فَالعَجوز بَيمشي خُطوة خُطوة."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال سَعد: إِحنا مِش هنوصل.",
+   "caption": "فَقال سَعد: إِحنا مِش هنوصل."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِك العَجوز، وَقال: ولا يِهِمّك، إِحنا هنوصل.",
+   "caption": "فَضَحِك العَجوز،\\Nوَقال: ولا يِهِمّك، إِحنا هنوصل."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمَشوا، وَسَعد بَيِتنَفَّس بِصُعوبة.",
+   "caption": "فَمَشوا،\\Nوَسَعد بَيِتنَفَّس بِصُعوبة."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال العَجوز: تَعبان؟ اقعُد مَعايا شُوَيَّة.",
+   "caption": "فَقال العَجوز: تَعبان؟\\Nاقعُد مَعايا شُوَيَّة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقَعَدوا تِحت الشَّجَرة.",
+   "caption": "فَقَعَدوا تِحت الشَّجَرة."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال العَجوز: شايف البير دَه؟",
+   "caption": "فَقال العَجوز: شايف البير دَه؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال سَعد: أَيوه.",
+   "caption": "فَقال سَعد: أَيوه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال العَجوز: أَنا اللي حَفَرتُه، وَأَنا شاب.",
+   "caption": "فَقال العَجوز: أَنا اللي حَفَرتُه،\\Nوَأَنا شاب."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَبُصّ سَعد لُه، وَسَكَت.",
+   "caption": "فَبُصّ سَعد لُه،\\Nوَسَكَت."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال العَجوز: وَشايف المَدرَسة؟",
+   "caption": "فَقال العَجوز: وَشايف المَدرَسة؟"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال سَعد: أَيوه.",
+   "caption": "فَقال سَعد: أَيوه."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال العَجوز: أَنا اللي شِلت الطُّوب الأَوَّل فيها.",
+   "caption": "فَقال العَجوز: أَنا اللي شِلت الطُّوب الأَوَّل فيها."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقام سَعد، وَمَدّ إيدُه لِلعَجوز.",
+   "caption": "فَقام سَعد،\\Nوَمَدّ إيدُه لِلعَجوز."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال: يَلّا نِكمِّل الطَّريق.",
+   "caption": "فَقال: يَلّا نِكمِّل الطَّريق."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمَشوا، وَسَعد بَيمشي جَنبُه بِهُدوء.",
+   "caption": "فَمَشوا،\\Nوَسَعد بَيمشي جَنبُه بِهُدوء."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَلِما وَصَلوا، قال العَجوز: شُكرًا يا وَلَد.",
+   "caption": "فَلِما وَصَلوا،\\Nقال العَجوز: شُكرًا يا وَلَد."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال سَعد: أَنا اللي بَشكُرُك.",
+   "caption": "فَقال سَعد: أَنا اللي بَشكُرُك."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي بُكرة، جَري سَعد عَلى بَيت العَجوز مِن غِير ما حَديد يِقولُه.",
+   "caption": "وَفي بُكرة،\\Nجَري سَعد عَلى بَيت العَجوز مِن غِير ما حَديد يِقولُه."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: الكبير مِش بَطء، الكبير مَشى كِتير.",
+   "caption": "فَقال الجَدّ: الكبير مِش بَطء،\\Nالكبير مَشى كِتير."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep58_s01.mp3",
+   "audio/ep58_s02.mp3",
+   "audio/ep58_s03.mp3",
+   "audio/ep58_s04.mp3",
+   "audio/ep58_s05.mp3",
+   "audio/ep58_s06.mp3",
+   "audio/ep58_s07.mp3",
+   "audio/ep58_s08.mp3",
+   "audio/ep58_s09.mp3",
+   "audio/ep58_s10.mp3",
+   "audio/ep58_s11.mp3",
+   "audio/ep58_s12.mp3",
+   "audio/ep58_s13.mp3",
+   "audio/ep58_s14.mp3",
+   "audio/ep58_s15.mp3",
+   "audio/ep58_s16.mp3",
+   "audio/ep58_s17.mp3",
+   "audio/ep58_s18.mp3",
+   "audio/ep58_s19.mp3",
+   "audio/ep58_s20.mp3",
+   "audio/ep58_s21.mp3",
+   "audio/ep58_s22.mp3",
+   "audio/ep58_s23.mp3",
+   "audio/ep58_s24.mp3",
+   "audio/ep58_s25.mp3",
+   "audio/ep58_s26.mp3",
+   "audio/ep58_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

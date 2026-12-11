@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep61",
+  "slug": "salem_elli_saal",
+  "title": "سالِم اللي سأل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن السُّؤال",
+  "moral": "اللي بَيسأل يِتعلَّم، واللي بَيستَحى يِفضل مَكانُه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه سالِم، بَيِروح الكُتّاب كِل يَوم.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه سالِم،\\Nبَيِروح الكُتّاب كِل يَوم."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ سالِم بَيستَحى يِسأل، لَو مِش فاهِم حاجَة.",
+   "caption": "وَكانَ سالِم بَيستَحى يِسأل،\\Nلَو مِش فاهِم حاجَة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفي يَوم، قال الشِّيخ: هَكتُب لِكُم كِلمة عَلى السَّبورة.",
+   "caption": "فَفي يَوم،\\Nقال الشِّيخ: هَكتُب لِكُم كِلمة عَلى السَّبورة."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَكَتَب كِلمة صَعبة، وَقال: مين يِقراها؟",
+   "caption": "فَكَتَب كِلمة صَعبة،\\Nوَقال: مين يِقراها؟"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسالِم ما كانش فاهِم، بس رَفَع إيدُه.",
+   "caption": "فَسالِم ما كانش فاهِم،\\Nبس رَفَع إيدُه."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال الشِّيخ: اتفَضَّل يا سالِم.",
+   "caption": "فَقال الشِّيخ: اتفَضَّل يا سالِم."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَوَقَف سالِم، وَبُصّ لِلسَّبورة، وَسَكَت.",
+   "caption": "فَوَقَف سالِم،\\Nوَبُصّ لِلسَّبورة، وَسَكَت."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِك الأَولاد، وَسالِم بُصّ لِلأَرض.",
+   "caption": "فَضَحِك الأَولاد،\\Nوَسالِم بُصّ لِلأَرض."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال الشِّيخ: اقعُد يا سالِم، وَبَعد الحَصة كَلِّمني.",
+   "caption": "فَقال الشِّيخ: اقعُد يا سالِم،\\Nوَبَعد الحَصة كَلِّمني."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَبَعد الحَصة، وَقَف سالِم قُدّام الشِّيخ.",
+   "caption": "فَبَعد الحَصة،\\Nوَقَف سالِم قُدّام الشِّيخ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الشِّيخ: إِنتَ فاهِم الكِلمة؟",
+   "caption": "فَقال الشِّيخ: إِنتَ فاهِم الكِلمة؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال سالِم: لَأ، أَنا مِش فاهِم.",
+   "caption": "فَقال سالِم: لَأ،\\Nأَنا مِش فاهِم."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال الشِّيخ: وَليه ما سألتش؟",
+   "caption": "فَقال الشِّيخ: وَليه ما سألتش؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال سالِم: أَنا خِفت الأَولاد يِضحَكوا.",
+   "caption": "فَقال سالِم: أَنا خِفت الأَولاد يِضحَكوا."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الشِّيخ: هُم ضِحِكوا بَعدين بَردُه.",
+   "caption": "فَقال الشِّيخ: هُم ضِحِكوا بَعدين بَردُه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَبُصّ سالِم، وَسَكَت.",
+   "caption": "فَبُصّ سالِم،\\Nوَسَكَت."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال الشِّيخ: تَعال، أَنا هَفَهِّمك واحِد واحِد.",
+   "caption": "فَقال الشِّيخ: تَعال،\\Nأَنا هَفَهِّمك واحِد واحِد."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقَعَدوا عَلى الدَّرَج، وَالشِّيخ بَيشرَح، وَسالِم بَيسأل.",
+   "caption": "فَقَعَدوا عَلى الدَّرَج،\\Nوَالشِّيخ بَيشرَح، وَسالِم بَيسأل."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسالِم سأل: وَلِيه الكِلمة مَكتوبة كِده؟",
+   "caption": "فَسالِم سأل: وَلِيه الكِلمة مَكتوبة كِده؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَالشِّيخ رَدّ، وَسالِم فَهِم.",
+   "caption": "فَالشِّيخ رَدّ،\\Nوَسالِم فَهِم."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفي بُكرة، رَفَع سالِم إيدُه تاني.",
+   "caption": "فَفي بُكرة،\\Nرَفَع سالِم إيدُه تاني."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال الشِّيخ: اتفَضَّل يا سالِم.",
+   "caption": "فَقال الشِّيخ: اتفَضَّل يا سالِم."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسالِم قَرا الكِلمة صَح، وَالأَولاد سَكَتوا.",
+   "caption": "فَسالِم قَرا الكِلمة صَح،\\Nوَالأَولاد سَكَتوا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال الشِّيخ: شُفتوا؟ سالِم سأل، فَهِم.",
+   "caption": "فَقال الشِّيخ: شُفتوا؟\\Nسالِم سأل، فَهِم."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسالِم بَقى يِسأل كِل يَوم، وَما بَقاش يِستَحى.",
+   "caption": "فَسالِم بَقى يِسأل كِل يَوم،\\Nوَما بَقاش يِستَحى."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي يَوم، سألُه وَلَد صَغير: إِنتَ لِيه بَتسأل كِتير؟",
+   "caption": "وَفي يَوم،\\Nسألُه وَلَد صَغير: إِنتَ لِيه بَتسأل كِتير؟"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال سالِم: عَشان أِتعلَّم. السُّؤال مِش عِيب.",
+   "caption": "فَقال سالِم: عَشان أِتعلَّم.\\Nالسُّؤال مِش عِيب."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep61_s01.mp3",
+   "audio/ep61_s02.mp3",
+   "audio/ep61_s03.mp3",
+   "audio/ep61_s04.mp3",
+   "audio/ep61_s05.mp3",
+   "audio/ep61_s06.mp3",
+   "audio/ep61_s07.mp3",
+   "audio/ep61_s08.mp3",
+   "audio/ep61_s09.mp3",
+   "audio/ep61_s10.mp3",
+   "audio/ep61_s11.mp3",
+   "audio/ep61_s12.mp3",
+   "audio/ep61_s13.mp3",
+   "audio/ep61_s14.mp3",
+   "audio/ep61_s15.mp3",
+   "audio/ep61_s16.mp3",
+   "audio/ep61_s17.mp3",
+   "audio/ep61_s18.mp3",
+   "audio/ep61_s19.mp3",
+   "audio/ep61_s20.mp3",
+   "audio/ep61_s21.mp3",
+   "audio/ep61_s22.mp3",
+   "audio/ep61_s23.mp3",
+   "audio/ep61_s24.mp3",
+   "audio/ep61_s25.mp3",
+   "audio/ep61_s26.mp3",
+   "audio/ep61_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

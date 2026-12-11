@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep66",
+  "slug": "elhassala",
+  "title": "الحَصّالة",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الادِّخار",
+  "moral": "اللي بَيِدَّخِر لِيُومه، بَيلاقي في بُكرَه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه ياسين، بَياخُد كُل يَوم قِرشين مِن أَبوه.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه ياسين،\\Nبَياخُد كُل يَوم قِرشين مِن أَبوه."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ ياسين بَيصرِف القِرشين كُلهُم عَلى الحَلَوى.",
+   "caption": "وَكانَ ياسين بَيصرِف القِرشين كُلهُم عَلى الحَلَوى."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالت لُه أُختُه: وَليه ما تِدَّخِرش يا ياسين؟",
+   "caption": "فَقالت لُه أُختُه: وَليه ما تِدَّخِرش يا ياسين؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال ياسين: أَنا عاوِز آكُل دِلوقتي.",
+   "caption": "فَقال ياسين: أَنا عاوِز آكُل دِلوقتي."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجَه الشِّتا، وَالمَطَر قَطَع الطَّريق.",
+   "caption": "فَجَه الشِّتا،\\Nوَالمَطَر قَطَع الطَّريق."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَما بَقاش في السُّوق حَلَوى، وَلا حَد قِدِر يِنزِل.",
+   "caption": "فَما بَقاش في السُّوق حَلَوى،\\Nوَلا حَد قِدِر يِنزِل."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقَعَد ياسين جَنب الشُّبّاك، وَهو زَعلان.",
+   "caption": "فَقَعَد ياسين جَنب الشُّبّاك،\\Nوَهو زَعلان."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَهت الجَدّة، وَمَعهَا حَصّالة قَديمة.",
+   "caption": "فَجَهت الجَدّة،\\Nوَمَعهَا حَصّالة قَديمة."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالت: شُوف يا ياسين، أَنا بَدَّخِر مِن زَمان.",
+   "caption": "فَقالت: شُوف يا ياسين،\\Nأَنا بَدَّخِر مِن زَمان."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفاتَحَت الحَصّالة، وَطَلَع مِنهَا قُرُوش كِتير.",
+   "caption": "فَفاتَحَت الحَصّالة،\\Nوَطَلَع مِنهَا قُرُوش كِتير."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال ياسين: دُول كُلهُم لِيك يا جَدّة؟",
+   "caption": "فَقال ياسين: دُول كُلهُم لِيك يا جَدّة؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالت الجَدّة: دُول لِليَوم اللي زَي النَّهاردة.",
+   "caption": "فَقالت الجَدّة: دُول لِليَوم اللي زَي النَّهاردة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال ياسين: وَأَنا أَعمَل إيه؟",
+   "caption": "فَقال ياسين: وَأَنا أَعمَل إيه؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالت: خُد حَصّالة صَغيرة، وَحُط فيها قِرش كُل يَوم.",
+   "caption": "فَقالت: خُد حَصّالة صَغيرة،\\Nوَحُط فيها قِرش كُل يَوم."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَأَخَد ياسين الحَصّالة، وَحَطّ فيها قِرش.",
+   "caption": "فَأَخَد ياسين الحَصّالة،\\Nوَحَطّ فيها قِرش."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، حَطّ قِرش تاني.",
+   "caption": "فَفي بُكرة،\\Nحَطّ قِرش تاني."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَبَعد شَهر، الحَصّالة بَقِيت تِتقَّل.",
+   "caption": "فَبَعد شَهر،\\Nالحَصّالة بَقِيت تِتقَّل."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفاتَحها ياسين، وَعَدّ القُرُوش.",
+   "caption": "فَفاتَحها ياسين،\\Nوَعَدّ القُرُوش."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال: دُول يِجيبوا شِنطة مَدرَسة.",
+   "caption": "فَقال: دُول يِجيبوا شِنطة مَدرَسة."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، راح السُّوق، وَجاب الشِّنطة.",
+   "caption": "فَفي بُكرة، راح السُّوق،\\Nوَجاب الشِّنطة."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالت أُختُه: إِنتَ جِبتها مِنين؟",
+   "caption": "فَقالت أُختُه: إِنتَ جِبتها مِنين؟"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال ياسين: مِن الحَصّالة.",
+   "caption": "فَقال ياسين: مِن الحَصّالة."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِكَت، وَقالت: أَنا كَمان عاوِزة حَصّالة زَيَّها.",
+   "caption": "فَضَحِكَت،\\Nوَقالت: أَنا كَمان عاوِزة حَصّالة زَيَّها."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَفي الشِّتا الجاي، ما قَعَدش في البَيت حَد مِن غِير حاجَة.",
+   "caption": "فَفي الشِّتا الجاي،\\Nما قَعَدش في البَيت حَد مِن غِير حاجَة."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسالَته أُمُّه: إِنتَ لِيه بَقيت تِدَّخِر يا ياسين؟",
+   "caption": "فَسالَته أُمُّه: إِنتَ لِيه بَقيت تِدَّخِر يا ياسين؟"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال ياسين: عَشان بُكرَه يِجي في وَقتُه.",
+   "caption": "فَقال ياسين: عَشان بُكرَه يِجي في وَقتُه."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالت الجَدّة: اللي بَيِدَّخِر لِيُومه، بَيلاقي في بُكرَه.",
+   "caption": "فَقالت الجَدّة: اللي بَيِدَّخِر لِيُومه،\\Nبَيلاقي في بُكرَه."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep66_s01.mp3",
+   "audio/ep66_s02.mp3",
+   "audio/ep66_s03.mp3",
+   "audio/ep66_s04.mp3",
+   "audio/ep66_s05.mp3",
+   "audio/ep66_s06.mp3",
+   "audio/ep66_s07.mp3",
+   "audio/ep66_s08.mp3",
+   "audio/ep66_s09.mp3",
+   "audio/ep66_s10.mp3",
+   "audio/ep66_s11.mp3",
+   "audio/ep66_s12.mp3",
+   "audio/ep66_s13.mp3",
+   "audio/ep66_s14.mp3",
+   "audio/ep66_s15.mp3",
+   "audio/ep66_s16.mp3",
+   "audio/ep66_s17.mp3",
+   "audio/ep66_s18.mp3",
+   "audio/ep66_s19.mp3",
+   "audio/ep66_s20.mp3",
+   "audio/ep66_s21.mp3",
+   "audio/ep66_s22.mp3",
+   "audio/ep66_s23.mp3",
+   "audio/ep66_s24.mp3",
+   "audio/ep66_s25.mp3",
+   "audio/ep66_s26.mp3",
+   "audio/ep66_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

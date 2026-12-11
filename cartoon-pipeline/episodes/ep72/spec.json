@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep72",
+  "slug": "shamsiya_fel_matar",
+  "title": "شَمسية في المَطَر",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الإيثار",
+  "moral": "اللي يِساعِد غِيرُه، الفَرَح يِرجَع لُه",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "الصُّبح، السَّما بَقِيت غامقة، وَالرِّيح بَتِلعَب في الشَّجَر.",
+   "caption": "الصُّبح، السَّما بَقِيت غامقة،\\Nوَالرِّيح بَتِلعَب في الشَّجَر."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف خَد الشَّمسية بتاعتُه، وَراح المَدرَسة.",
+   "caption": "يوسُف خَد الشَّمسية بتاعتُه،\\Nوَراح المَدرَسة."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "في الطَّريق، الدُّنيا مَطَرت جامِد.",
+   "caption": "في الطَّريق،\\Nالدُّنيا مَطَرت جامِد."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "يوسُف فَتَح الشَّمسية، وَمِشي تَحتِها.",
+   "caption": "يوسُف فَتَح الشَّمسية،\\Nوَمِشي تَحتِها."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "بُصّ تَحت الشَّجَرة، لَقى وَلَد صُغَيَّر بيس تخبّى من المَطَر.",
+   "caption": "بُصّ تَحت الشَّجَرة،\\Nلَقى وَلَد صُغَيَّر بيس تخبّى من المَطَر."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "الوَلَد مِش مَعاه شَمسية، وَهُدومُه بَقِيت مَيّة.",
+   "caption": "الوَلَد مِش مَعاه شَمسية،\\Nوَهُدومُه بَقِيت مَيّة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "يوسُف وَقَف، وَبُصّ لُه.",
+   "caption": "يوسُف وَقَف،\\Nوَبُصّ لُه."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قال: تَعالَ تَحت الشَّمسية.",
+   "caption": "قال: تَعالَ تَحت الشَّمسية."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "الوَلَد قال: وَأَنا هَروح بيتنا إِزّاي؟",
+   "caption": "الوَلَد قال: وَأَنا هَروح بيتنا إِزّاي؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: خُد الشَّمسية.",
+   "caption": "يوسُف قال: خُد الشَّمسية."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "الوَلَد قال: وِإنتَ؟",
+   "caption": "الوَلَد قال: وِإنتَ؟"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: بيتي قُرَيِّب، أَنا هَجري.",
+   "caption": "يوسُف قال: بيتي قُرَيِّب،\\Nأَنا هَجري."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "الوَلَد خَد الشَّمسية، وَشَكَرُه، وَراح.",
+   "caption": "الوَلَد خَد الشَّمسية،\\Nوَشَكَرُه، وَراح."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف جِري في المَطَر، وَهُدومُه بَقِيت مَيّة.",
+   "caption": "يوسُف جِري في المَطَر،\\Nوَهُدومُه بَقِيت مَيّة."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَصَل البيت، أُمُّه شافَتُه، وَقالَت: إِيه ده؟",
+   "caption": "وَصَل البيت، أُمُّه شافَتُه،\\Nوَقالَت: إِيه ده؟"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "يوسُف قال: شَمسيتي مَع وَلَد صُغَيَّر.",
+   "caption": "يوسُف قال: شَمسيتي مَع وَلَد صُغَيَّر."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أُمُّه سِكِتت، وَبَعد شوَيّة جابِت لُه فَوطة.",
+   "caption": "أُمُّه سِكِتت،\\Nوَبَعد شوَيّة جابِت لُه فَوطة."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَت: مِش زَعلان؟",
+   "caption": "قالَت: مِش زَعلان؟"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "يوسُف قال: لَأ، هُوَ كان مُحتاجها أَكتر مِنّي.",
+   "caption": "يوسُف قال: لَأ،\\Nهُوَ كان مُحتاجها أَكتر مِنّي."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "تاني يَوم، السَّما بَقِيت صافية، وَالشَّمس طَلِعَت.",
+   "caption": "تاني يَوم، السَّما بَقِيت صافية،\\Nوَالشَّمس طَلِعَت."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "يوسُف راح المَدرَسة من غِير شَمسية.",
+   "caption": "يوسُف راح المَدرَسة من غِير شَمسية."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الفَسحة، الوَلَد الصُغَيَّر جاله.",
+   "caption": "في الفَسحة،\\Nالوَلَد الصُغَيَّر جاله."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "مَعاه الشَّمسية، وَمَعاه حاجة تانية في إيدُه.",
+   "caption": "مَعاه الشَّمسية،\\Nوَمَعاه حاجة تانية في إيدُه."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قال: دي شَمسيتَك، وَشُكراً.",
+   "caption": "قال: دي شَمسيتَك،\\Nوَشُكراً."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَحَطّ في إيد يوسُف شَمسية وَرَق صُغَيَّرة، عَمَلها بِنَفسُه.",
+   "caption": "وَحَطّ في إيد يوسُف شَمسية وَرَق صُغَيَّرة،\\Nعَمَلها بِنَفسُه."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "يوسُف ضَحِك، وَقال: دي أَحلى شَمسية.",
+   "caption": "يوسُف ضَحِك،\\Nوَقال: دي أَحلى شَمسية."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "الوَلَد ضَحِك مَعاه، وَقال: وَإِنتَ أَحلى مِنّي.",
+   "caption": "الوَلَد ضَحِك مَعاه،\\Nوَقال: وَإِنتَ أَحلى مِنّي."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep72_s01.mp3",
+   "audio/ep72_s02.mp3",
+   "audio/ep72_s03.mp3",
+   "audio/ep72_s04.mp3",
+   "audio/ep72_s05.mp3",
+   "audio/ep72_s06.mp3",
+   "audio/ep72_s07.mp3",
+   "audio/ep72_s08.mp3",
+   "audio/ep72_s09.mp3",
+   "audio/ep72_s10.mp3",
+   "audio/ep72_s11.mp3",
+   "audio/ep72_s12.mp3",
+   "audio/ep72_s13.mp3",
+   "audio/ep72_s14.mp3",
+   "audio/ep72_s15.mp3",
+   "audio/ep72_s16.mp3",
+   "audio/ep72_s17.mp3",
+   "audio/ep72_s18.mp3",
+   "audio/ep72_s19.mp3",
+   "audio/ep72_s20.mp3",
+   "audio/ep72_s21.mp3",
+   "audio/ep72_s22.mp3",
+   "audio/ep72_s23.mp3",
+   "audio/ep72_s24.mp3",
+   "audio/ep72_s25.mp3",
+   "audio/ep72_s26.mp3",
+   "audio/ep72_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

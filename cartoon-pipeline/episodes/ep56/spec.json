@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep56",
+  "slug": "elqesma_eladl",
+  "title": "البِطِّيخةُ اللي اتقَسَمت",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَدل",
+  "moral": "اللي بيِقسِم يِختار لِغيرُه الأَوَّل",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الحَقل، لَقى سَعد وَعَمّار بِطِّيخة كَبيرة.",
+   "caption": "في الحَقل،\\Nلَقى سَعد وَعَمّار بِطِّيخة كَبيرة."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال سَعد: أَنا شِفتها الأَوَّل، هِيَ لِيّا.",
+   "caption": "فَقال سَعد: أَنا شِفتها الأَوَّل،\\Nهِيَ لِيّا."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال عَمّار: وَأَنا اللي شِلتُها، هِيَ لِيّا.",
+   "caption": "فَقال عَمّار: وَأَنا اللي شِلتُها،\\Nهِيَ لِيّا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَشَدّ سَعد مِن ناحِية، وَعَمّار مِن ناحِية.",
+   "caption": "فَشَدّ سَعد مِن ناحِية،\\Nوَعَمّار مِن ناحِية."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسِمِعَتهم الجَدَّة، وَجاءَت.",
+   "caption": "فَسِمِعَتهم الجَدَّة،\\Nوَجاءَت."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت: إيهِ الحِكايَة؟",
+   "caption": "فَقالَت: إيهِ الحِكايَة؟"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالوا: إِحنا مِش عارفين نِقسِمها.",
+   "caption": "فَقالوا: إِحنا مِش عارفين نِقسِمها."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت: هاتوا السِّكِّينة.",
+   "caption": "فَقالَت: هاتوا السِّكِّينة."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَطَّت السِّكِّينة في إيد سَعد، وَقالَت: إِنتَ هتِقسِم.",
+   "caption": "فَحَطَّت السِّكِّينة في إيد سَعد،\\Nوَقالَت: إِنتَ هتِقسِم."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ قالَت لِعَمّار: وَإِنتَ هتِختار الأَوَّل.",
+   "caption": "ثُمَّ قالَت لِعَمّار: وَإِنتَ هتِختار الأَوَّل."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبُصّ سَعد لِلسِّكِّينة، وَبُصّ لِعَمّار.",
+   "caption": "فَبُصّ سَعد لِلسِّكِّينة،\\Nوَبُصّ لِعَمّار."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقَسَمها نُصّين زي المِيزان.",
+   "caption": "فَقَسَمها نُصّين زي المِيزان."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَاختار عَمّار النُّص الكَبير، لَكِن مَفيش نُص كَبير.",
+   "caption": "فَاختار عَمّار النُّص الكَبير،\\Nلَكِن مَفيش نُص كَبير."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِك، وَقال: الاتنين زي بَعض.",
+   "caption": "فَضَحِك،\\Nوَقال: الاتنين زي بَعض."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَأَكَلوا، وَهُم قاعِدين جَنب بَعض.",
+   "caption": "فَأَكَلوا،\\Nوَهُم قاعِدين جَنب بَعض."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ عَمّار: ليه ما اتخانَقناش مِن الأَوَّل؟",
+   "caption": "فَقالَ عَمّار: ليه ما اتخانَقناش مِن الأَوَّل؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَعد: عَشان كُل واحِد كانَ عايز نُصُه.",
+   "caption": "فَقالَ سَعد: عَشان كُل واحِد كانَ عايز نُصُه."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَت الجَدَّة، وَقالَت: الحَق بَيبان لَمّا تِقسِم.",
+   "caption": "فَضَحِكَت الجَدَّة،\\Nوَقالَت: الحَق بَيبان لَمّا تِقسِم."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَفي بُكرة، لَقوا بِطِّيخة تانية.",
+   "caption": "وَفي بُكرة،\\Nلَقوا بِطِّيخة تانية."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَعد: إِنتَ تِقسِم، وَأَنا هَختار.",
+   "caption": "فَقالَ سَعد: إِنتَ تِقسِم،\\Nوَأَنا هَختار."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقَسَم عَمّار بِهُدوء، وَطَلَعوا زي بَعض.",
+   "caption": "فَقَسَم عَمّار بِهُدوء،\\Nوَطَلَعوا زي بَعض."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَأَكَلوا، وَحَكوا لِأَصحابُهم.",
+   "caption": "فَأَكَلوا،\\Nوَحَكوا لِأَصحابُهم."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَبَقى الوَلاد في القَرية يِقسموا كُل حاجَة كِده.",
+   "caption": "فَبَقى الوَلاد في القَرية يِقسموا كُل حاجَة كِده."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَفي يَوم، جاءَ وَلَد صَغير، وَمَعاه تَمرة واحْدَة.",
+   "caption": "وَفي يَوم، جاءَ وَلَد صَغير،\\Nوَمَعاه تَمرة واحْدَة."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقَسَمها سَعد نُصّين، وَأَدّى لُه نُص.",
+   "caption": "فَقَسَمها سَعد نُصّين،\\Nوَأَدّى لُه نُص."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال الوَلَد: شُكرًا، إِنتَ عادِل.",
+   "caption": "فَقال الوَلَد: شُكرًا،\\Nإِنتَ عادِل."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَعد: دِي حاجَة الجَدَّة عَلَّمَتناها.",
+   "caption": "فَقالَ سَعد: دِي حاجَة الجَدَّة عَلَّمَتناها."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep56_s01.mp3",
+   "audio/ep56_s02.mp3",
+   "audio/ep56_s03.mp3",
+   "audio/ep56_s04.mp3",
+   "audio/ep56_s05.mp3",
+   "audio/ep56_s06.mp3",
+   "audio/ep56_s07.mp3",
+   "audio/ep56_s08.mp3",
+   "audio/ep56_s09.mp3",
+   "audio/ep56_s10.mp3",
+   "audio/ep56_s11.mp3",
+   "audio/ep56_s12.mp3",
+   "audio/ep56_s13.mp3",
+   "audio/ep56_s14.mp3",
+   "audio/ep56_s15.mp3",
+   "audio/ep56_s16.mp3",
+   "audio/ep56_s17.mp3",
+   "audio/ep56_s18.mp3",
+   "audio/ep56_s19.mp3",
+   "audio/ep56_s20.mp3",
+   "audio/ep56_s21.mp3",
+   "audio/ep56_s22.mp3",
+   "audio/ep56_s23.mp3",
+   "audio/ep56_s24.mp3",
+   "audio/ep56_s25.mp3",
+   "audio/ep56_s26.mp3",
+   "audio/ep56_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

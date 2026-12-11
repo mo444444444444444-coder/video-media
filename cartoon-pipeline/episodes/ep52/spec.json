@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep52",
+  "slug": "serag_fi_lel",
+  "title": "سِراجٌ في اللَّيل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الخوف اللي بِيِصغَر",
+  "moral": "الخوف بِيِكبر في الضَّلَم، وبِيِصغَر لَمّا تِساعِد حَد",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "night_blue",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في لَيلَة شِتا، خَرَج بابا لِلقَرية، وَساب سَيّد لوَحدُه في البيت.",
+   "caption": "في لَيلَة شِتا، خَرَج بابا لِلقَرية،\\Nوَساب سَيّد لوَحدُه في البيت."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَقبل ما يِنام، طَفى السِّراج، وَبَقى البيت ضَلَم.",
+   "caption": "وَقبل ما يِنام، طَفى السِّراج،\\Nوَبَقى البيت ضَلَم."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَشافَ خَيال كَبير عَلى الحيط، وَخاف.",
+   "caption": "فَشافَ خَيال كَبير عَلى الحيط،\\Nوَخاف."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَغَطّى نَفسُه بِالبَطّانِيّة، وَقال: أَنا مِش شايف حاجَة.",
+   "caption": "فَغَطّى نَفسُه بِالبَطّانِيّة،\\Nوَقال: أَنا مِش شايف حاجَة."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَبَعد شُوَيَّة، سِمِع صَوت بَرّه: مَاعِ مَاعِ.",
+   "caption": "وَبَعد شُوَيَّة،\\Nسِمِع صَوت بَرّه: مَاعِ مَاعِ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال: دَه خَيال تاني، أَنا مِش هَفتَح.",
+   "caption": "فَقال: دَه خَيال تاني،\\Nأَنا مِش هَفتَح."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَالصَوت رَجَع تاني، وَكانَ ضَعيف زي صَوت بَهم.",
+   "caption": "فَالصَوت رَجَع تاني،\\Nوَكانَ ضَعيف زي صَوت بَهم."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقامَ سَيّد، وَوَلَّع سِراج صَغير، وَمَشى ناحِيَة الباب.",
+   "caption": "فَقامَ سَيّد، وَوَلَّع سِراج صَغير،\\Nوَمَشى ناحِيَة الباب."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفتَح الباب، وَالهَوا دَخَل، وَالسِّراج رَقَص.",
+   "caption": "فَفتَح الباب، وَالهَوا دَخَل،\\Nوَالسِّراج رَقَص."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَشافَ في الأَرضِ بَهم صَغير، رِجلُه مَحشورة في حَبل.",
+   "caption": "فَشافَ في الأَرضِ بَهم صَغير،\\Nرِجلُه مَحشورة في حَبل."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال: إِنتَ اللي كُنت بتعَيَّط؟ أَنا كُنت خايف مِنك.",
+   "caption": "فَقال: إِنتَ اللي كُنت بتعَيَّط؟\\Nأَنا كُنت خايف مِنك."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقَرَب مِنُه بِهُدوء، وَحَلّ الحَبل شُوَيَّة شُوَيَّة.",
+   "caption": "فَقَرَب مِنُه بِهُدوء،\\Nوَحَلّ الحَبل شُوَيَّة شُوَيَّة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَالبَهم شَدّ رِجلُه، وَجَرى، وَرَجَع تاني جَنبُه.",
+   "caption": "فَالبَهم شَدّ رِجلُه، وَجَرى،\\Nوَرَجَع تاني جَنبُه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَ سَيّد، وَقال: إِنتَ كَمان خايف زيي.",
+   "caption": "فَضَحِكَ سَيّد،\\Nوَقال: إِنتَ كَمان خايف زيي."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمَشى سَيّد لِلبَيت، وَالبَهم بَيِمشي وَراه.",
+   "caption": "فَمَشى سَيّد لِلبَيت،\\Nوَالبَهم بَيِمشي وَراه."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَلِما وَصَلوا، حَطّ لِلبهَم قَش في الرُكن.",
+   "caption": "فَلِما وَصَلوا،\\Nحَطّ لِلبهَم قَش في الرُكن."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَنام البَهم، وَسَيّد قَعَد يِبُص لُه.",
+   "caption": "فَنام البَهم،\\Nوَسَيّد قَعَد يِبُص لُه."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَفي نُص اللَّيل، سِمِع خَبَط عَلى الباب.",
+   "caption": "وَفي نُص اللَّيل،\\Nسِمِع خَبَط عَلى الباب."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفتَح، وَلَقى صاحِب البَهم، راجِل عَجوز بَيِدَوَّر عَلَيه.",
+   "caption": "فَفتَح، وَلَقى صاحِب البَهم،\\Nراجِل عَجوز بَيِدَوَّر عَلَيه."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ الراجِل: البَهم سِبتُه في الغيط، وَأَنا خايف عَلَيه.",
+   "caption": "فَقالَ الراجِل: البَهم سِبتُه في الغيط،\\Nوَأَنا خايف عَلَيه."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَيّد: هُوَ عِندي، نايم جَنب السِّراج.",
+   "caption": "فَقالَ سَيّد: هُوَ عِندي،\\Nنايم جَنب السِّراج."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَشَكَرَه الراجِل، وَشال البَهم، وَمَشى.",
+   "caption": "فَشَكَرَه الراجِل،\\Nوَشال البَهم، وَمَشى."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَسَيّد قَعَد في الضَّلَم تاني، لَكِن مَبقى خايف.",
+   "caption": "وَسَيّد قَعَد في الضَّلَم تاني،\\Nلَكِن مَبقى خايف."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال لِنَفسُه: الخَيال اللي شِفتُه كان بَهم محتاج.",
+   "caption": "فَقال لِنَفسُه: الخَيال اللي شِفتُه كان بَهم محتاج."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَفي الصُبح، رَجَع بابا، وَلَقى سَيّد صاحي وَبَيسَطَّح.",
+   "caption": "وَفي الصُبح، رَجَع بابا،\\Nوَلَقى سَيّد صاحي وَبَيسَطَّح."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَحَكى لُه الحِكايَة كُلُّها، وَبابا سِمِع وَهُوَ بيِبتَسِم.",
+   "caption": "فَحَكى لُه الحِكايَة كُلُّها،\\Nوَبابا سِمِع وَهُوَ بيِبتَسِم."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال بابا: الخوف بِيِكبر في الضَّلَم، وبِيِصغَر لَمّا تِساعِد.",
+   "caption": "فَقال بابا: الخوف بِيِكبر في الضَّلَم،\\Nوبِيِصغَر لَمّا تِساعِد."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep52_s01.mp3",
+   "audio/ep52_s02.mp3",
+   "audio/ep52_s03.mp3",
+   "audio/ep52_s04.mp3",
+   "audio/ep52_s05.mp3",
+   "audio/ep52_s06.mp3",
+   "audio/ep52_s07.mp3",
+   "audio/ep52_s08.mp3",
+   "audio/ep52_s09.mp3",
+   "audio/ep52_s10.mp3",
+   "audio/ep52_s11.mp3",
+   "audio/ep52_s12.mp3",
+   "audio/ep52_s13.mp3",
+   "audio/ep52_s14.mp3",
+   "audio/ep52_s15.mp3",
+   "audio/ep52_s16.mp3",
+   "audio/ep52_s17.mp3",
+   "audio/ep52_s18.mp3",
+   "audio/ep52_s19.mp3",
+   "audio/ep52_s20.mp3",
+   "audio/ep52_s21.mp3",
+   "audio/ep52_s22.mp3",
+   "audio/ep52_s23.mp3",
+   "audio/ep52_s24.mp3",
+   "audio/ep52_s25.mp3",
+   "audio/ep52_s26.mp3",
+   "audio/ep52_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep49",
+  "slug": "alanza_elli_daat",
+  "title": "العَنزَةُ اللي ضاعَت",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأمانَة",
+  "moral": "الأمانَةُ بِيِحاسِبها صاحِبها قَبلَ النّاس",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصُبحِ، قالَ الجَدُّ لِهِنْد: خُدي العَنزَة لِلمَرعى، وارجَعي قَبل الغُروب.",
+   "caption": "في الصُبحِ، قالَ الجَدُّ لِهِنْد: خُدي العَنزَة لِلمَرعى،\\Nوارجَعي قَبل الغُروب."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَأَخَذَت هِنْد الحَبْلَ، وَمَشَتِ العَنزَة جَنبَها.",
+   "caption": "فَأَخَذَت هِنْد الحَبْلَ،\\Nوَمَشَتِ العَنزَة جَنبَها."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي الطَّريقِ، لَقِيَت صاحِباتُها بيلعَبوا.",
+   "caption": "وفي الطَّريقِ،\\Nلَقِيَت صاحِباتُها بيلعَبوا."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت لِنَفسِها: شُوَيَّة لَعِب وَأَرجَع.",
+   "caption": "فَقالَت لِنَفسِها: شُوَيَّة لَعِب وَأَرجَع."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرَبَطَتِ الحَبْلَ عَلى شَجَرَة، وَجَرَت تِلعَب.",
+   "caption": "فَرَبَطَتِ الحَبْلَ عَلى شَجَرَة،\\Nوَجَرَت تِلعَب."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَلِما رَجَعَت، لَقِيَت الحَبْلَ مَقطوع، وَالعَنزَة مِش مَوجودة.",
+   "caption": "وَلِما رَجَعَت، لَقِيَت الحَبْلَ مَقطوع،\\Nوَالعَنزَة مِش مَوجودة."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَنادَت: يا عَنزَة! يا عَنزَة! وَلا حَديد رَدّ.",
+   "caption": "فَنادَت: يا عَنزَة!\\Nيا عَنزَة! وَلا حَديد رَدّ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَرَت في الحَقلِ يَمين وَشمال، وَقَلبها بيدُق.",
+   "caption": "فَجَرَت في الحَقلِ يَمين وَشمال،\\Nوَقَلبها بيدُق."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَتَذَكَّرَت كَلامَ الجَدّ: العَنزَة بتحب الوَرَق الأَخضَر.",
+   "caption": "فَتَذَكَّرَت كَلامَ الجَدّ: العَنزَة بتحب الوَرَق الأَخضَر."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَمَشَت عَلى الأَرضِ وَدَوَّرَت عَلى آثَر الأَقدام.",
+   "caption": "فَمَشَت عَلى الأَرضِ وَدَوَّرَت عَلى آثَر الأَقدام."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَلَقِيَت وَرَقًا مأكول عَلى الأَرض، وَخُطوات صَغيرَة.",
+   "caption": "وَلَقِيَت وَرَقًا مأكول عَلى الأَرض،\\Nوَخُطوات صَغيرَة."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَتَبِعَت الخُطوات لِحَدِّ البُستان.",
+   "caption": "فَتَبِعَت الخُطوات لِحَدِّ البُستان."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "هُناكَ لَقِيَت راعيًا عَجوزًا يِسقي زَرعُه.",
+   "caption": "هُناكَ لَقِيَت راعيًا عَجوزًا يِسقي زَرعُه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسَأَلَته: شُفت عَنزَة بَيضا؟",
+   "caption": "فَسَأَلَته: شُفت عَنزَة بَيضا؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال: أَيوه، شُفتها رايحة ناحِيَة الشَّجَرَة الكَبيرة.",
+   "caption": "فَقال: أَيوه،\\Nشُفتها رايحة ناحِيَة الشَّجَرَة الكَبيرة."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَشَكَرَته وَجَرَت، وَالشَّمَس بَتدِل ناحِيَة الغُروب.",
+   "caption": "فَشَكَرَته وَجَرَت،\\Nوَالشَّمَس بَتدِل ناحِيَة الغُروب."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَلَقِيَت العَنزَة واقفة تِحت الشَّجَرَة، بترعَى بِهُدوء.",
+   "caption": "وَلَقِيَت العَنزَة واقفة تِحت الشَّجَرَة،\\Nبترعَى بِهُدوء."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَحَضَنَت رَقَبَتها، وَقالَت: أَنا آسفة، سِبتِك لوَحدِك.",
+   "caption": "فَحَضَنَت رَقَبَتها،\\Nوَقالَت: أَنا آسفة، سِبتِك لوَحدِك."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَفي الطَّريقِ لِلبَيت، مَشَت جَنبَها وَلِسّه خايفة.",
+   "caption": "وَفي الطَّريقِ لِلبَيت،\\Nمَشَت جَنبَها وَلِسّه خايفة."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَلِما وَصَلَت، كانَ الجَدّ واقِف عَلى الباب.",
+   "caption": "فَلِما وَصَلَت،\\Nكانَ الجَدّ واقِف عَلى الباب."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت: أَنا الغَلطانة، سِبت الحَبل وَلَعِبت.",
+   "caption": "فَقالَت: أَنا الغَلطانة،\\Nسِبت الحَبل وَلَعِبت."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسَكَتَ الجَدّ شُوَيَّة، ثُمَّ حَطّ إيدُه عَلى كَتفها.",
+   "caption": "فَسَكَتَ الجَدّ شُوَيَّة،\\Nثُمَّ حَطّ إيدُه عَلى كَتفها."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَقال: الأمانَة مِش لَعِب. اللي بيسيبها، بيسيب قَلبُه مَعاها.",
+   "caption": "وَقال: الأمانَة مِش لَعِب.\\Nاللي بيسيبها، بيسيب قَلبُه مَعاها."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت هِنْد: مُش هِسيبها تاني.",
+   "caption": "فَقالَت هِنْد: مُش هِسيبها تاني."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وفي بُكرةِ اليَومِ التاني، أَخَذَت الحَبْلَ وَمَشَت مِن بُكرة.",
+   "caption": "وفي بُكرةِ اليَومِ التاني،\\Nأَخَذَت الحَبْلَ وَمَشَت مِن بُكرة."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَلَعِبَت صاحِباتها، وَهِنْد واقفة جَنبَ العَنزَة.",
+   "caption": "وَلَعِبَت صاحِباتها،\\Nوَهِنْد واقفة جَنبَ العَنزَة."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِكَ الجَدّ وَقال: الأمانَة راجعة لِصاحِبها.",
+   "caption": "فَضَحِكَ الجَدّ وَقال: الأمانَة راجعة لِصاحِبها."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep49_s01.mp3",
+   "audio/ep49_s02.mp3",
+   "audio/ep49_s03.mp3",
+   "audio/ep49_s04.mp3",
+   "audio/ep49_s05.mp3",
+   "audio/ep49_s06.mp3",
+   "audio/ep49_s07.mp3",
+   "audio/ep49_s08.mp3",
+   "audio/ep49_s09.mp3",
+   "audio/ep49_s10.mp3",
+   "audio/ep49_s11.mp3",
+   "audio/ep49_s12.mp3",
+   "audio/ep49_s13.mp3",
+   "audio/ep49_s14.mp3",
+   "audio/ep49_s15.mp3",
+   "audio/ep49_s16.mp3",
+   "audio/ep49_s17.mp3",
+   "audio/ep49_s18.mp3",
+   "audio/ep49_s19.mp3",
+   "audio/ep49_s20.mp3",
+   "audio/ep49_s21.mp3",
+   "audio/ep49_s22.mp3",
+   "audio/ep49_s23.mp3",
+   "audio/ep49_s24.mp3",
+   "audio/ep49_s25.mp3",
+   "audio/ep49_s26.mp3",
+   "audio/ep49_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

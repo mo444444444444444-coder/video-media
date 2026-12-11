@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep59",
+  "slug": "elgarra_elli_gamaat_elsout",
+  "title": "الجَرَّةُ اللي جَمَعَت الصَّوت",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن السُّكوت والاِستماع",
+  "moral": "اللي بَيسكُت شُوَيَّة بَيسِمَع حاجات كِتير",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في القَرية، كانَ في وَلَد اسمُه نادِر، بَيتكلَّم كِتير.",
+   "caption": "في القَرية، كانَ في وَلَد اسمُه نادِر،\\Nبَيتكلَّم كِتير."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَكانَ نادِر بَيقطَع كَلام النَّاس مِن غِير ما يِستَأذِن.",
+   "caption": "وَكانَ نادِر بَيقطَع كَلام النَّاس مِن غِير ما يِستَأذِن."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال لُه جَدّه: يا نادِر، إِنتَ بَتسمَع حَد؟",
+   "caption": "فَقال لُه جَدّه: يا نادِر،\\Nإِنتَ بَتسمَع حَد؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال نادِر: أَنا بَسمَع، بس بَردّ بِسُرعة.",
+   "caption": "فَقال نادِر: أَنا بَسمَع،\\Nبس بَردّ بِسُرعة."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: خُد الجَرَّة دي، وَاملاها بِصَوت القَرية.",
+   "caption": "فَقال الجَدّ: خُد الجَرَّة دي،\\Nوَاملاها بِصَوت القَرية."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال نادِر: إزّاي؟ الجَرَّة مِش هتِشيل صَوت.",
+   "caption": "فَقال نادِر: إزّاي؟\\Nالجَرَّة مِش هتِشيل صَوت."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: هتِشيلُه لَو سِمِعتُه. وَبُكرة كُلها، ما تِتكلَّمش.",
+   "caption": "فَقال الجَدّ: هتِشيلُه لَو سِمِعتُه.\\Nوَبُكرة كُلها، ما تِتكلَّمش."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، قام نادِر، وَخَطَف الجَرَّة، وَخَرَج.",
+   "caption": "فَفي بُكرة، قام نادِر،\\Nوَخَطَف الجَرَّة، وَخَرَج."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَوَقَف عِند البير، وَسَكَت.",
+   "caption": "وَوَقَف عِند البير،\\Nوَسَكَت."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسِمِع العَصافير بَتَقول حاجَة فَوق النَّخلَة.",
+   "caption": "فَسِمِع العَصافير بَتَقول حاجَة فَوق النَّخلَة."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَمَشى عَلى الطَّريق، وَسَكَت.",
+   "caption": "فَمَشى عَلى الطَّريق،\\Nوَسَكَت."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَسِمِع الطَّاحونة بَتَقول وَا وَا، وَالعَجَل بَيدور.",
+   "caption": "فَسِمِع الطَّاحونة بَتَقول وَا وَا،\\Nوَالعَجَل بَيدور."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقَعَد عَلى القَعدة، وَشاف ابن الجيران بَيصرُخ لِأُمُّه.",
+   "caption": "فَقَعَد عَلى القَعدة،\\Nوَشاف ابن الجيران بَيصرُخ لِأُمُّه."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَسِمِع أُمُّه بَتَقول: أَنا تَعبانة يا وَلَد.",
+   "caption": "فَسِمِع أُمُّه بَتَقول: أَنا تَعبانة يا وَلَد."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقام نادِر، وَراح ساعَد ابن الجيران يِشيل الزَّمبيل.",
+   "caption": "فَقام نادِر،\\Nوَراح ساعَد ابن الجيران يِشيل الزَّمبيل."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَابن الجيران قال: شُكرًا، أَنا مِش سامع نَفسي مِن التَّعب.",
+   "caption": "فَابن الجيران قال: شُكرًا،\\Nأَنا مِش سامع نَفسي مِن التَّعب."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَسَكَت نادِر، وَسِمِع الجَرَّة بَتَقول كِل حاجَة.",
+   "caption": "فَسَكَت نادِر،\\Nوَسِمِع الجَرَّة بَتَقول كِل حاجَة."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَجَع لِلبَيت، وَحَطّ الجَرَّة قُدّام جَدّه.",
+   "caption": "فَرَجَع لِلبَيت،\\Nوَحَطّ الجَرَّة قُدّام جَدّه."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: الجَرَّة مَليانة؟",
+   "caption": "فَقال الجَدّ: الجَرَّة مَليانة؟"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقال نادِر: مَليانة، وَأَنا ما قُلتش وِلا كِلمة.",
+   "caption": "فَقال نادِر: مَليانة،\\Nوَأَنا ما قُلتش وِلا كِلمة."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: طَيِّب، إِيه اللي سِمِعتُه؟",
+   "caption": "فَقال الجَدّ: طَيِّب،\\Nإِيه اللي سِمِعتُه؟"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقال نادِر: سِمِعت العَصافير، وَسِمِعت الوَلَد بَيتعَب.",
+   "caption": "فَقال نادِر: سِمِعت العَصافير،\\Nوَسِمِعت الوَلَد بَيتعَب."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: وَقبل كِده، كُنتَ بتسمَع دُول؟",
+   "caption": "فَقال الجَدّ: وَقبل كِده،\\Nكُنتَ بتسمَع دُول؟"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَبُصّ نادِر لِلجَرَّة، وَسَكَت.",
+   "caption": "فَبُصّ نادِر لِلجَرَّة،\\Nوَسَكَت."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: الصَّوت مِش بَيِحتاج إِيد، الصَّوت بَيِحتاج سُكوت.",
+   "caption": "فَقال الجَدّ: الصَّوت مِش بَيِحتاج إِيد،\\Nالصَّوت بَيِحتاج سُكوت."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَفي بُكرة، لَمّا اتكلَّم الجَدّ، سَكَت نادِر لِحَد ما خَلَّص.",
+   "caption": "فَفي بُكرة، لَمّا اتكلَّم الجَدّ،\\Nسَكَت نادِر لِحَد ما خَلَّص."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقال الجَدّ: اللي بَيسكُت شُوَيَّة بَيسِمَع حاجات كِتير.",
+   "caption": "فَقال الجَدّ: اللي بَيسكُت شُوَيَّة بَيسِمَع حاجات كِتير."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep59_s01.mp3",
+   "audio/ep59_s02.mp3",
+   "audio/ep59_s03.mp3",
+   "audio/ep59_s04.mp3",
+   "audio/ep59_s05.mp3",
+   "audio/ep59_s06.mp3",
+   "audio/ep59_s07.mp3",
+   "audio/ep59_s08.mp3",
+   "audio/ep59_s09.mp3",
+   "audio/ep59_s10.mp3",
+   "audio/ep59_s11.mp3",
+   "audio/ep59_s12.mp3",
+   "audio/ep59_s13.mp3",
+   "audio/ep59_s14.mp3",
+   "audio/ep59_s15.mp3",
+   "audio/ep59_s16.mp3",
+   "audio/ep59_s17.mp3",
+   "audio/ep59_s18.mp3",
+   "audio/ep59_s19.mp3",
+   "audio/ep59_s20.mp3",
+   "audio/ep59_s21.mp3",
+   "audio/ep59_s22.mp3",
+   "audio/ep59_s23.mp3",
+   "audio/ep59_s24.mp3",
+   "audio/ep59_s25.mp3",
+   "audio/ep59_s26.mp3",
+   "audio/ep59_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

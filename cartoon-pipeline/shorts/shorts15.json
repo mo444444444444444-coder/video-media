@@ -1,0 +1,560 @@
+[
+ {
+  "id": "s73a",
+  "title": "الطَّاحونة اللي لَفَّت",
+  "moral": "اللي يِسأل، يِلاقي الحَل",
+  "plates": [
+   "episodes/ep73/images/s06.png",
+   "episodes/ep73/images/s12.png",
+   "episodes/ep73/images/s18.png",
+   "episodes/ep73/images/s24.png",
+   "episodes/ep73/images/moral.png"
+  ],
+  "lines": [
+   "كَريم واقف بَعيد، شاف الشُّوالات الفاضية.",
+   "جَدّه رَفَع خِرقة على عَصاية.",
+   "صوت الحَجَر وهو بيطحن وصل لآخِر القَرية.",
+   "باللَّيل، الفُرن وِلِّع، والعيش طِلِع سُخن."
+  ]
+ },
+ {
+  "id": "s73b",
+  "title": "الطَّاحونة اللي لَفَّت",
+  "moral": "اللي يِسأل، يِلاقي الحَل",
+  "plates": [
+   "episodes/ep73/images/s04.png",
+   "episodes/ep73/images/s10.png",
+   "episodes/ep73/images/s16.png",
+   "episodes/ep73/images/s22.png",
+   "episodes/ep73/images/moral.png"
+  ],
+  "lines": [
+   "الرِّيح مِش مَعانا النهارده، قال.",
+   "الرِّيح بتيجي من الناحية التانية.",
+   "الشِّراع بقى في وش الرِّيح.",
+   "أنا سألت جَدّي، وهو عِرف."
+  ]
+ },
+ {
+  "id": "s72a",
+  "title": "شَمسية في المَطَر",
+  "moral": "اللي يِساعِد غِيرُه، الفَرَح يِرجَع لُه",
+  "plates": [
+   "episodes/ep72/images/s06.png",
+   "episodes/ep72/images/s12.png",
+   "episodes/ep72/images/s18.png",
+   "episodes/ep72/images/s24.png",
+   "episodes/ep72/images/moral.png"
+  ],
+  "lines": [
+   "الوَلَد مِش مَعاه شَمسية، وَهُدومُه بَقِيت مَيّة.",
+   "بيتي قُرَيِّب، أَنا هَجري.",
+   "قالَت: مِش زَعلان؟",
+   "دي شَمسيتَك، وَشُكراً."
+  ]
+ },
+ {
+  "id": "s72b",
+  "title": "شَمسية في المَطَر",
+  "moral": "اللي يِساعِد غِيرُه، الفَرَح يِرجَع لُه",
+  "plates": [
+   "episodes/ep72/images/s04.png",
+   "episodes/ep72/images/s10.png",
+   "episodes/ep72/images/s16.png",
+   "episodes/ep72/images/s22.png",
+   "episodes/ep72/images/moral.png"
+  ],
+  "lines": [
+   "يوسُف فَتَح الشَّمسية، وَمِشي تَحتِها.",
+   "خُد الشَّمسية.",
+   "شَمسيتي مَع وَلَد صُغَيَّر.",
+   "في الفَسحة، الوَلَد الصُغَيَّر جاله."
+  ]
+ },
+ {
+  "id": "s71a",
+  "title": "الدَّور",
+  "moral": "اللي يِحترِم الكبير، الناس تِحترمُه",
+  "plates": [
+   "episodes/ep71/images/s06.png",
+   "episodes/ep71/images/s12.png",
+   "episodes/ep71/images/s18.png",
+   "episodes/ep71/images/s24.png",
+   "episodes/ep71/images/moral.png"
+  ],
+  "lines": [
+   "وَرى يوسُف، كانَت واقفة ست كَبيرة.",
+   "شاف يوسف قاعد، ووقف جنبه.",
+   "يوسُف سِكِت، وَحَسّ إِنُّه غَلَط.",
+   "شُكراً يا يوسُف، إِنتَ راجِل."
+  ]
+ },
+ {
+  "id": "s71b",
+  "title": "الدَّور",
+  "moral": "اللي يِحترِم الكبير، الناس تِحترمُه",
+  "plates": [
+   "episodes/ep71/images/s04.png",
+   "episodes/ep71/images/s10.png",
+   "episodes/ep71/images/s16.png",
+   "episodes/ep71/images/s22.png",
+   "episodes/ep71/images/moral.png"
+  ],
+  "lines": [
+   "يوسُف زُقّ الشُّوّال بِرِجلُه، وَسَبَقُه.",
+   "يوسُف قَعَد عَلى الأَرض، زَعلان.",
+   "لِيه؟ أَنا سَبَقتُك في الدَّور.",
+   "لَأ، الدَّور بتاعي، وَأَنا هَستَنّى."
+  ]
+ },
+ {
+  "id": "s70a",
+  "title": "أَنا هَعمَلها",
+  "moral": "اللي يِتعلّم يِعمَل بِإيدُه، يِقدَر يِساعِد غِيرُه",
+  "plates": [
+   "episodes/ep70/images/s06.png",
+   "episodes/ep70/images/s12.png",
+   "episodes/ep70/images/s18.png",
+   "episodes/ep70/images/s24.png",
+   "episodes/ep70/images/moral.png"
+  ],
+  "lines": [
+   "أَنا مِش عارِف حاجِتي فِين.",
+   "بَس نِسي الأَكل، وَقال: ماما، فِين الأَكل؟",
+   "يوسُف ضَحِك، وَقال: أَنا مَعايا تاني.",
+   "أُمُّه شافَت المَنظَر من باب الأَوضة، وَسِكِتت."
+  ]
+ },
+ {
+  "id": "s70b",
+  "title": "أَنا هَعمَلها",
+  "moral": "اللي يِتعلّم يِعمَل بِإيدُه، يِقدَر يِساعِد غِيرُه",
+  "plates": [
+   "episodes/ep70/images/s04.png",
+   "episodes/ep70/images/s10.png",
+   "episodes/ep70/images/s16.png",
+   "episodes/ep70/images/s22.png",
+   "episodes/ep70/images/moral.png"
+  ],
+  "lines": [
+   "أُمُّه جابِت الشَّنطة، وَوَقَفَت قُدّامُه.",
+   "لَقى الجِزم تَحت السَّرير، وَلَبِسها لوَحدُه.",
+   "خُد القَلَم بتاعي.",
+   "تَعالَي، أَنا هَوريكي هِيَّه فِين."
+  ]
+ },
+ {
+  "id": "s69a",
+  "title": "بَلَح بُدري",
+  "moral": "الصَّبر بَيِحلّي، وَالطَّمَع بَيِمرّ",
+  "plates": [
+   "episodes/ep69/images/s06.png",
+   "episodes/ep69/images/s12.png",
+   "episodes/ep69/images/s18.png",
+   "episodes/ep69/images/s24.png",
+   "episodes/ep69/images/moral.png"
+  ],
+  "lines": [
+   "عَمّ سَعد شافُه من بَعيد، وَناداه.",
+   "داق تانية، بَرْضُه مُرّة.",
+   "أُمُّه قالَت: البَلَح بيستَوي عَلى النَّخلة.",
+   "بَعد أُسبوع، عَمّ سَعد قال: بُصّ فُوق."
+  ]
+ },
+ {
+  "id": "s69b",
+  "title": "بَلَح بُدري",
+  "moral": "الصَّبر بَيِحلّي، وَالطَّمَع بَيِمرّ",
+  "plates": [
+   "episodes/ep69/images/s04.png",
+   "episodes/ep69/images/s10.png",
+   "episodes/ep69/images/s16.png",
+   "episodes/ep69/images/s22.png",
+   "episodes/ep69/images/moral.png"
+  ],
+  "lines": [
+   "طَلَع النَّخلة، وَجَمَع اللي قِدِر عَليه.",
+   "طَلَّع بَلحة، وَداقَها.",
+   "قالَت: إِيه ده يا ياسين؟",
+   "تَعالَ ساعِدني أُسبوع، وَشوف بِنَفسَك."
+  ]
+ },
+ {
+  "id": "s68a",
+  "title": "أَحلى أَكل",
+  "moral": "الشُّكر بَيخلّي القَليل كِتير",
+  "plates": [
+   "episodes/ep68/images/s06.png",
+   "episodes/ep68/images/s12.png",
+   "episodes/ep68/images/s18.png",
+   "episodes/ep68/images/s24.png",
+   "episodes/ep68/images/moral.png"
+  ],
+  "lines": [
+   "سَلمى قالَت: فِين؟ أُمَّها قالَت: هَتِشوفي.",
+   "أُمّ سَلمى حَطَّت الصِينِيّة عَلى الطَّبلِيّة.",
+   "أُمَّها قالَت: إِيه اللي خَلاك تِغَيَّري رَأيِك؟",
+   "أُمَّها ضِحِكت، وَقالَت: كِده الكَلام."
+  ]
+ },
+ {
+  "id": "s68b",
+  "title": "أَحلى أَكل",
+  "moral": "الشُّكر بَيخلّي القَليل كِتير",
+  "plates": [
+   "episodes/ep68/images/s04.png",
+   "episodes/ep68/images/s10.png",
+   "episodes/ep68/images/s16.png",
+   "episodes/ep68/images/s22.png",
+   "episodes/ep68/images/moral.png"
+  ],
+  "lines": [
+   "أُمَّها بُصَّت لَها، وَما قالَت شَيء.",
+   "هُدى قالَت: أَهلاً، أُمّي تَعبانة وَجُوَّه.",
+   "سَلمى سِكِتت، وَافتَكَرت كَلامَها في البيت.",
+   "حَطَّت الطَّبلِيّة، وَبُصَّت لِلأَكل من تاني."
+  ]
+ },
+ {
+  "id": "s67a",
+  "title": "الشُّغل الصَّح",
+  "moral": "الشُّغل الصح ما بَيستَنّاش حَد يِشوفُه",
+  "plates": [
+   "episodes/ep67/images/s06.png",
+   "episodes/ep67/images/s12.png",
+   "episodes/ep67/images/s18.png",
+   "episodes/ep67/images/s24.png",
+   "episodes/ep67/images/moral.png"
+  ],
+  "lines": [
+   "فَفي تالت يَوم، قال لِنَفسُه: مَحدِش شايف.",
+   "فَبُصّ حُسَين لِلأَرض، وَسَكَت.",
+   "فَفي بُكرة، سَقى الزَّرع قَبل المَدرَسة.",
+   "فَقال حُسَين: أَيوه، حَتى لَو مَحدِش شايف."
+  ]
+ },
+ {
+  "id": "s67b",
+  "title": "الشُّغل الصَّح",
+  "moral": "الشُّغل الصح ما بَيستَنّاش حَد يِشوفُه",
+  "plates": [
+   "episodes/ep67/images/s04.png",
+   "episodes/ep67/images/s10.png",
+   "episodes/ep67/images/s16.png",
+   "episodes/ep67/images/s22.png",
+   "episodes/ep67/images/moral.png"
+  ],
+  "lines": [
+   "فَفي أَوَّل يَوم، سَقى الزَّرع كُلُّه.",
+   "فَقال حُسَين: أَنا سَقيتُه يا عَمّ.",
+   "فَقال: أَنا آسِف يا عَمّ، أَنا هَصلِّحها.",
+   "فَفي يَوم، سافَر عَمّ فَتحي تاني."
+  ]
+ },
+ {
+  "id": "s66a",
+  "title": "الحَصّالة",
+  "moral": "اللي بَيِدَّخِر لِيُومه، بَيلاقي في بُكرَه",
+  "plates": [
+   "episodes/ep66/images/s06.png",
+   "episodes/ep66/images/s12.png",
+   "episodes/ep66/images/s18.png",
+   "episodes/ep66/images/s24.png",
+   "episodes/ep66/images/moral.png"
+  ],
+  "lines": [
+   "فَما بَقاش في السُّوق حَلَوى.",
+   "فَقالت الجَدّة: دُول لِليَوم اللي زَي النَّهاردة.",
+   "فَفاتَحها ياسين، وَعَدّ القُرُوش.",
+   "فَفي الشِّتا الجاي."
+  ]
+ },
+ {
+  "id": "s66b",
+  "title": "الحَصّالة",
+  "moral": "اللي بَيِدَّخِر لِيُومه، بَيلاقي في بُكرَه",
+  "plates": [
+   "episodes/ep66/images/s04.png",
+   "episodes/ep66/images/s10.png",
+   "episodes/ep66/images/s16.png",
+   "episodes/ep66/images/s22.png",
+   "episodes/ep66/images/moral.png"
+  ],
+  "lines": [
+   "فَقال ياسين: أَنا عاوِز آكُل دِلوقتي.",
+   "فَفاتَحَت الحَصّالة، وَطَلَع مِنهَا قُرُوش كِتير.",
+   "فَفي بُكرة، حَطّ قِرش تاني.",
+   "فَقال ياسين: مِن الحَصّالة."
+  ]
+ },
+ {
+  "id": "s65a",
+  "title": "لَمّا قال عُمر لَأ",
+  "moral": "اللي بَيعرِف يِقول لَأ، بَيعرِف يِحمي نَفسُه",
+  "plates": [
+   "episodes/ep65/images/s06.png",
+   "episodes/ep65/images/s12.png",
+   "episodes/ep65/images/s18.png",
+   "episodes/ep65/images/s24.png",
+   "episodes/ep65/images/moral.png"
+  ],
+  "lines": [
+   "فَنَزَلوا هُم، وَسابوه عَلى الشَّط.",
+   "فَسَكَتوا كُلهُم، وَبُصّوا لِلأَرض.",
+   "فَقال الرَّيِّس: الخوف مِش عِيب.",
+   "فَقال عُمر: إِحنا بَنِلعَب في الأَمان."
+  ]
+ },
+ {
+  "id": "s65b",
+  "title": "لَمّا قال عُمر لَأ",
+  "moral": "اللي بَيعرِف يِقول لَأ، بَيعرِف يِحمي نَفسُه",
+  "plates": [
+   "episodes/ep65/images/s04.png",
+   "episodes/ep65/images/s10.png",
+   "episodes/ep65/images/s16.png",
+   "episodes/ep65/images/s22.png",
+   "episodes/ep65/images/moral.png"
+  ],
+  "lines": [
+   "فَضَحِكوا، وَقالوا: إِنتَ خَوّاف.",
+   "فَجَه الرَّيِّس بِالمِرساة، وَطَلَّع الوَلَد مِن المَيّة.",
+   "فَقال الرَّيِّس.",
+   "فَفي بُكرة، لَعِبوا كُلهُم بَعيد عَن التُّرعة."
+  ]
+ },
+ {
+  "id": "s64a",
+  "title": "مَيّة وَصابون",
+  "moral": "النَّضافة نُص الصِّحة",
+  "plates": [
+   "episodes/ep64/images/s06.png",
+   "episodes/ep64/images/s12.png",
+   "episodes/ep64/images/s18.png",
+   "episodes/ep64/images/s24.png",
+   "episodes/ep64/images/moral.png"
+  ],
+  "lines": [
+   "فَقام مِن السَّرير، وَهو بَيتَوجَّع.",
+   "فَبُصّ أَنس لِإيدُه، وَسَكَت.",
+   "فَغَسَل إيدُه تاني.",
+   "فَفي بُكرة، لَقى صَحابُه بَيلعَبوا."
+  ]
+ },
+ {
+  "id": "s64b",
+  "title": "مَيّة وَصابون",
+  "moral": "النَّضافة نُص الصِّحة",
+  "plates": [
+   "episodes/ep64/images/s04.png",
+   "episodes/ep64/images/s10.png",
+   "episodes/ep64/images/s16.png",
+   "episodes/ep64/images/s22.png",
+   "episodes/ep64/images/moral.png"
+  ],
+  "lines": [
+   "فَقال أَنس: إيديّا نَضيفة.",
+   "فَقال أَنس: عِيش وَجِبْنة.",
+   "فَقال: دُول إِيه يا جَدّة؟",
+   "فَقالت أُمُّه: شُفت؟ إيديك بَقِيت نَضيفة."
+  ]
+ },
+ {
+  "id": "s63a",
+  "title": "سَيف وَالغَضَب",
+  "moral": "اللي بَيِمسِك غَضبُه أَقوى مِن اللي بَيِكسَب خِناقة",
+  "plates": [
+   "episodes/ep63/images/s06.png",
+   "episodes/ep63/images/s12.png",
+   "episodes/ep63/images/s18.png",
+   "episodes/ep63/images/s24.png",
+   "episodes/ep63/images/moral.png"
+  ],
+  "lines": [
+   "فَقَعَد سَيف تِحت الشَّجَرة، وَهو زَعلان.",
+   "فَقال أَبوه: الغَضَب زَي النَّار.",
+   "فَخَسِر تاني، وَحَسّ إِنُّه هَيِزعَق.",
+   "فَكَسِب اللُّعبة الجاية."
+  ]
+ },
+ {
+  "id": "s63b",
+  "title": "سَيف وَالغَضَب",
+  "moral": "اللي بَيِمسِك غَضبُه أَقوى مِن اللي بَيِكسَب خِناقة",
+  "plates": [
+   "episodes/ep63/images/s04.png",
+   "episodes/ep63/images/s10.png",
+   "episodes/ep63/images/s16.png",
+   "episodes/ep63/images/s22.png",
+   "episodes/ep63/images/moral.png"
+  ],
+  "lines": [
+   "فَزَعَق، وَقال: أَنا مِش هَكمِّل.",
+   "فَقال أَبوه: طَيِّب، إِنتَ غَضَبت ليه؟",
+   "فَقال أَبوه: وَبَعدين اتكلَّم بِهُدوء.",
+   "فَقال واحِد مِنهُم: تَعال نِلعَب تاني."
+  ]
+ },
+ {
+  "id": "s62a",
+  "title": "شُغلُ كَريم",
+  "moral": "اللي بَيِشتغِل بإيدُه بَيرتاح",
+  "plates": [
+   "episodes/ep62/images/s06.png",
+   "episodes/ep62/images/s12.png",
+   "episodes/ep62/images/s18.png",
+   "episodes/ep62/images/s24.png",
+   "episodes/ep62/images/moral.png"
+  ],
+  "lines": [
+   "فَضَحِكَت الجَدّة، وَقالت: تَعال أَنا هَوَرِّيك.",
+   "فَمَلَأ السَّطلة، وَشالها عَلى كِتفُه.",
+   "فَفي بُكرة.",
+   "فَقالوا لُه: إِنتَ لِيه بَتِشتغِل كِده؟"
+  ]
+ },
+ {
+  "id": "s62b",
+  "title": "شُغلُ كَريم",
+  "moral": "اللي بَيِشتغِل بإيدُه بَيرتاح",
+  "plates": [
+   "episodes/ep62/images/s04.png",
+   "episodes/ep62/images/s10.png",
+   "episodes/ep62/images/s16.png",
+   "episodes/ep62/images/s22.png",
+   "episodes/ep62/images/moral.png"
+  ],
+  "lines": [
+   "فَقالت لُه الجَدّة: يا كَريم.",
+   "فَقالت: هات السَّطلة وَبَس.",
+   "فَقالت سَلمى: إِنتَ جِبت المَيه؟",
+   "فَبَعدها، بَقى كَريم يِعمَل شُغلُه."
+  ]
+ },
+ {
+  "id": "s61a",
+  "title": "سالِم اللي سأل",
+  "moral": "اللي بَيسأل يِتعلَّم، واللي بَيستَحى يِفضل مَكانُه",
+  "plates": [
+   "episodes/ep61/images/s06.png",
+   "episodes/ep61/images/s12.png",
+   "episodes/ep61/images/s18.png",
+   "episodes/ep61/images/s24.png",
+   "episodes/ep61/images/moral.png"
+  ],
+  "lines": [
+   "فَقال الشِّيخ: اتفَضَّل يا سالِم.",
+   "فَقال سالِم: لَأ، أَنا مِش فاهِم.",
+   "فَقَعَدوا عَلى الدَّرَج، وَالشِّيخ بَيشرَح، وَسالِم بَيسأل.",
+   "فَقال الشِّيخ: شُفتوا؟ سالِم سأل، فَهِم."
+  ]
+ },
+ {
+  "id": "s61b",
+  "title": "سالِم اللي سأل",
+  "moral": "اللي بَيسأل يِتعلَّم، واللي بَيستَحى يِفضل مَكانُه",
+  "plates": [
+   "episodes/ep61/images/s04.png",
+   "episodes/ep61/images/s10.png",
+   "episodes/ep61/images/s16.png",
+   "episodes/ep61/images/s22.png",
+   "episodes/ep61/images/moral.png"
+  ],
+  "lines": [
+   "فَكَتَب كِلمة صَعبة، وَقال: مين يِقراها؟",
+   "فَبَعد الحَصة، وَقَف سالِم قُدّام الشِّيخ.",
+   "فَبُصّ سالِم، وَسَكَت.",
+   "فَقال الشِّيخ: اتفَضَّل يا سالِم."
+  ]
+ },
+ {
+  "id": "s60a",
+  "title": "كِلمةُ آسِف",
+  "moral": "الاعتِذار مِش ضَعف، الاعتِذار شَجاعة",
+  "plates": [
+   "episodes/ep60/images/s06.png",
+   "episodes/ep60/images/s12.png",
+   "episodes/ep60/images/s18.png",
+   "episodes/ep60/images/s24.png",
+   "episodes/ep60/images/moral.png"
+  ],
+  "lines": [
+   "فَجَمَع الشَّقَف، وَخَبّاها تِحت السِّتارة.",
+   "فَقالت لُه أُمُّه: إِيه فيك يا طارِق؟",
+   "فَسَكَت عَمّ سَليم شُوَيَّة، وَقال.",
+   "فَالجَرَّة رَجَعَت، وَفيها شَقّ صَغير."
+  ]
+ },
+ {
+  "id": "s60b",
+  "title": "كِلمةُ آسِف",
+  "moral": "الاعتِذار مِش ضَعف، الاعتِذار شَجاعة",
+  "plates": [
+   "episodes/ep60/images/s04.png",
+   "episodes/ep60/images/s10.png",
+   "episodes/ep60/images/s16.png",
+   "episodes/ep60/images/s22.png",
+   "episodes/ep60/images/moral.png"
+  ],
+  "lines": [
+   "فَاتكَسَرَت الجَرَّة، وَوَقَع الشَّقَف عَلى الأَرض.",
+   "فَقال عَمّ سَليم: مَش مُشكِلة.",
+   "فَقام، وَراح لِعَمّ سَليم.",
+   "فَقال: دُول حَاجَة لِيّا، أَنا عاوِز أِصلَّحها."
+  ]
+ },
+ {
+  "id": "s59a",
+  "title": "الجَرَّةُ اللي جَمَعَت الصَّوت",
+  "moral": "اللي بَيسكُت شُوَيَّة بَيسِمَع حاجات كِتير",
+  "plates": [
+   "episodes/ep59/images/s06.png",
+   "episodes/ep59/images/s12.png",
+   "episodes/ep59/images/s18.png",
+   "episodes/ep59/images/s24.png",
+   "episodes/ep59/images/moral.png"
+  ],
+  "lines": [
+   "فَقال نادِر: إزّاي؟ الجَرَّة مِش هتِشيل صَوت.",
+   "فَسِمِع الطَّاحونة بَتَقول وَا وَا، وَالعَجَل بَيدور.",
+   "فَرَجَع لِلبَيت، وَحَطّ الجَرَّة قُدّام جَدّه.",
+   "فَبُصّ نادِر لِلجَرَّة، وَسَكَت."
+  ]
+ },
+ {
+  "id": "s59b",
+  "title": "الجَرَّةُ اللي جَمَعَت الصَّوت",
+  "moral": "اللي بَيسكُت شُوَيَّة بَيسِمَع حاجات كِتير",
+  "plates": [
+   "episodes/ep59/images/s04.png",
+   "episodes/ep59/images/s10.png",
+   "episodes/ep59/images/s16.png",
+   "episodes/ep59/images/s22.png",
+   "episodes/ep59/images/moral.png"
+  ],
+  "lines": [
+   "فَقال نادِر: أَنا بَسمَع، بس بَردّ بِسُرعة.",
+   "فَسِمِع العَصافير بَتَقول حاجَة فَوق النَّخلَة.",
+   "شُكرًا، أَنا مِش سامع نَفسي مِن التَّعب.",
+   "فَقال نادِر: سِمِعت العَصافير، وَسِمِعت الوَلَد بَيتعَب."
+  ]
+ },
+ {
+  "id": "d1",
+  "title": "الزَّهرة اللي في الشَّارِع",
+  "moral": "اللي يِزرَع حاجة حلوة، كِل الناس تِستَفيد",
+  "plates": [
+   "shorts/plates/d1/s01.png",
+   "shorts/plates/d1/s02.png",
+   "shorts/plates/d1/s03.png",
+   "shorts/plates/d1/s04.png",
+   "shorts/plates/d1/s05.png"
+  ],
+  "lines": [
+   "الزهرة في الشارع عطشانة، ومحدش باصص.",
+   "يوسف جاب ميّة من البيت وسقاها.",
+   "كل يوم يجي، لحد ما بقى عندها ورق أخضر.",
+   "وبعد شهر، الشارع كله قعد في ضلها."
+  ]
+ }
+]

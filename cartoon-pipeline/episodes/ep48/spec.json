@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep48",
+  "slug": "alhabba_elli_sabaret",
+  "title": "الحَبَّةُ اللي صَبَرَت",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصَّبر اللي بيزرَع",
+  "moral": "الصَّبرُ بِيِزرَع النَّهاردة، وبِيِحصُد بُكرة",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في بُستانِ الجَدِّ، وَجَدَت نَدى حَبَّةً صَغيرَةً في كَفِّها.",
+   "caption": "في بُستانِ الجَدِّ،\\Nوَجَدَت نَدى حَبَّةً صَغيرَةً في كَفِّها."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت لِأَخيها حَسَن: هَزرَعها، وبُكرة نِشوف.",
+   "caption": "فَقالَت لِأَخيها حَسَن: هَزرَعها،\\Nوبُكرة نِشوف."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِكَ حَسَن وَقال: حَبَّة واحْدَة؟ دَه كَلام أَطفال.",
+   "caption": "فَضَحِكَ حَسَن وَقال: حَبَّة واحْدَة؟\\Nدَه كَلام أَطفال."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَحَفَرَت نَدى حُفرَةً صَغيرَةً، ووَضَعَتِ الحَبَّةَ في التُّراب.",
+   "caption": "فَحَفَرَت نَدى حُفرَةً صَغيرَةً،\\Nووَضَعَتِ الحَبَّةَ في التُّراب."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وَغَطَّتها بِالطّين، وَسَقَتها مِن شَنَّةِ الماء.",
+   "caption": "وَغَطَّتها بِالطّين،\\Nوَسَقَتها مِن شَنَّةِ الماء."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وفي الصُبحِ، جَرَت نَدى عَلى البُستانِ لِتَشوف.",
+   "caption": "وفي الصُبحِ،\\Nجَرَت نَدى عَلى البُستانِ لِتَشوف."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَلَقِيَت الأَرضَ زي ما هِيَ، ولا حاجَة خارْجَة.",
+   "caption": "فَلَقِيَت الأَرضَ زي ما هِيَ،\\Nولا حاجَة خارْجَة."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت لِنَفسِها: هَستَنّى. الحَبَّة بَتحتاج وَقْت.",
+   "caption": "فَقالَت لِنَفسِها: هَستَنّى.\\Nالحَبَّة بَتحتاج وَقْت."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "أَمّا حَسَن، فَزَرَعَ حَبَّةً كَمان، وبَعدَ يَومَين قَلَبَ التُّرابَ بِإيدُه.",
+   "caption": "أَمّا حَسَن، فَزَرَعَ حَبَّةً كَمان،\\Nوبَعدَ يَومَين قَلَبَ التُّرابَ بِإيدُه."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في السُّوقِ، بَاعَ النّاسُ خُبزًا طازَجًا، وَحَسَن يَنظُر بِحَسَد.",
+   "caption": "في السُّوقِ، بَاعَ النّاسُ خُبزًا طازَجًا،\\Nوَحَسَن يَنظُر بِحَسَد."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ لِنَدى: أَنا هَستَخَبَّى حَبَّتي بِسُرعَة.",
+   "caption": "فَقالَ لِنَدى: أَنا هَستَخَبَّى حَبَّتي بِسُرعَة."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وفي الأُسبُوعِ التاني، طَلَعَ لِنَدى وَرَقَةٌ خَضراء صَغيرَة.",
+   "caption": "وفي الأُسبُوعِ التاني،\\Nطَلَعَ لِنَدى وَرَقَةٌ خَضراء صَغيرَة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجَرَت نَدى لِلحَقلِ، وَحَكَت لِلنّاسِ عَن الوَرَقَة.",
+   "caption": "فَجَرَت نَدى لِلحَقلِ،\\Nوَحَكَت لِلنّاسِ عَن الوَرَقَة."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَ بَعضُهُم: وَرَقَةٌ واحْدَة؟ إيهِ الدَّه؟",
+   "caption": "فَضَحِكَ بَعضُهُم: وَرَقَةٌ واحْدَة؟\\Nإيهِ الدَّه؟"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسَكَتَت نَدى، وَسَقَتِ الوَرَقَةَ كُلَّ يَومٍ قَبلَ الغُروب.",
+   "caption": "فَسَكَتَت نَدى،\\Nوَسَقَتِ الوَرَقَةَ كُلَّ يَومٍ قَبلَ الغُروب."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَجاءَ الهَوا يِهُزّها، فَخافَت نَدى عَلَيها.",
+   "caption": "وَجاءَ الهَوا يِهُزّها،\\Nفَخافَت نَدى عَلَيها."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَطَّت حَولَها حِجارَةً صَغيرَة تِحميها مِن الرِّيح.",
+   "caption": "فَحَطَّت حَولَها حِجارَةً صَغيرَة تِحميها مِن الرِّيح."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وفي اللَّيلِ، قَعَدَت نَدى جَنْبَ البُستانِ تِستَنّى.",
+   "caption": "وفي اللَّيلِ،\\Nقَعَدَت نَدى جَنْبَ البُستانِ تِستَنّى."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وبَعدَ شَهْرٍ، بَقى في البُستانِ سُنبُلَةٌ طَويلَة.",
+   "caption": "وبَعدَ شَهْرٍ،\\Nبَقى في البُستانِ سُنبُلَةٌ طَويلَة."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجاءَ حَسَن يِشوف، وَلَقى سُنبُلَتَه لِسّه خَضرا، مِش ناضْجَة.",
+   "caption": "فَجاءَ حَسَن يِشوف،\\Nوَلَقى سُنبُلَتَه لِسّه خَضرا، مِش ناضْجَة."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ: أَنا استَعجَلت، وَقَطَعتُها بَدرِي.",
+   "caption": "فَقالَ: أَنا استَعجَلت،\\Nوَقَطَعتُها بَدرِي."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت نَدى: خُد مِنّي. أَنا هَستَنّى بَعد شُوَيَّة.",
+   "caption": "فَقالَت نَدى: خُد مِنّي.\\Nأَنا هَستَنّى بَعد شُوَيَّة."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي يَومِ الحَصادِ، جَمَعَت نَدى سُنبُلَتَها بِإيدَيها.",
+   "caption": "وفي يَومِ الحَصادِ،\\Nجَمَعَت نَدى سُنبُلَتَها بِإيدَيها."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وَفَرَحَت لَمّا شافَت الحَبَّ اللي جُوّه.",
+   "caption": "وَفَرَحَت لَمّا شافَت الحَبَّ اللي جُوّه."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَطَحَنَتهُ الجَدَّة، وَعَجَنَت مِنهُ خُبزًا لِلبَيت كُلّه.",
+   "caption": "فَطَحَنَتهُ الجَدَّة،\\Nوَعَجَنَت مِنهُ خُبزًا لِلبَيت كُلّه."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَقَسَّمَت نَدى الخُبزَ عَلى الجيران، وَحَسَن واقِف جَنبَها.",
+   "caption": "وَقَسَّمَت نَدى الخُبزَ عَلى الجيران،\\Nوَحَسَن واقِف جَنبَها."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَت الجَدَّة: اللي بِيِزرَع النّهاردة، بِيِحصُد بُكرة.",
+   "caption": "فَقالَت الجَدَّة: اللي بِيِزرَع النّهاردة،\\Nبِيِحصُد بُكرة."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep48_s01.mp3",
+   "audio/ep48_s02.mp3",
+   "audio/ep48_s03.mp3",
+   "audio/ep48_s04.mp3",
+   "audio/ep48_s05.mp3",
+   "audio/ep48_s06.mp3",
+   "audio/ep48_s07.mp3",
+   "audio/ep48_s08.mp3",
+   "audio/ep48_s09.mp3",
+   "audio/ep48_s10.mp3",
+   "audio/ep48_s11.mp3",
+   "audio/ep48_s12.mp3",
+   "audio/ep48_s13.mp3",
+   "audio/ep48_s14.mp3",
+   "audio/ep48_s15.mp3",
+   "audio/ep48_s16.mp3",
+   "audio/ep48_s17.mp3",
+   "audio/ep48_s18.mp3",
+   "audio/ep48_s19.mp3",
+   "audio/ep48_s20.mp3",
+   "audio/ep48_s21.mp3",
+   "audio/ep48_s22.mp3",
+   "audio/ep48_s23.mp3",
+   "audio/ep48_s24.mp3",
+   "audio/ep48_s25.mp3",
+   "audio/ep48_s26.mp3",
+   "audio/ep48_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

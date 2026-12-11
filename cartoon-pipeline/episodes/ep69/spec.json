@@ -1,0 +1,303 @@
+{
+ "episode": {
+  "id": "ep69",
+  "slug": "balah_bodri",
+  "title": "بَلَح بُدري",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الطَّمَع",
+  "moral": "الصَّبر بَيِحلّي، وَالطَّمَع بَيِمرّ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في آخِر الحَارة، نَخلة عالْية، وَالبَلَح بيتِلَّون.",
+   "caption": "في آخِر الحَارة، نَخلة عالْية،\\Nوَالبَلَح بيتِلَّون."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ياسين وَقَف تَحت النَّخلة، وَشاف البَلَح أَحمَر.",
+   "caption": "ياسين وَقَف تَحت النَّخلة،\\Nوَشاف البَلَح أَحمَر."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "قال: أَنا عايز البَلَح ده كُلُّه.",
+   "caption": "قال: أَنا عايز البَلَح ده كُلُّه."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "طَلَع النَّخلة، وَجَمَع اللي قِدِر عَليه.",
+   "caption": "طَلَع النَّخلة،\\Nوَجَمَع اللي قِدِر عَليه."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "حَطَّه في شَنطة كَبيرة، وَالشَّنطة بَقِيت تِتقَل.",
+   "caption": "حَطَّه في شَنطة كَبيرة،\\Nوَالشَّنطة بَقِيت تِتقَل."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "عَمّ سَعد شافُه من بَعيد، وَناداه.",
+   "caption": "عَمّ سَعد شافُه من بَعيد،\\Nوَناداه."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عَمّ سَعد قال: لِسه بُدري يا ياسين، البَلَح ده مِش مُستَوي.",
+   "caption": "عَمّ سَعد قال: لِسه بُدري يا ياسين،\\Nالبَلَح ده مِش مُستَوي."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ياسين ضَحِك، وَقال: أَنا عايزه كُلُّه دِلِوَقتي.",
+   "caption": "ياسين ضَحِك،\\Nوَقال: أَنا عايزه كُلُّه دِلِوَقتي."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "راح البيت، وَفَتَح الشَّنطة عَلى السَّطح.",
+   "caption": "راح البيت،\\Nوَفَتَح الشَّنطة عَلى السَّطح."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "طَلَّع بَلحة، وَداقَها.",
+   "caption": "طَلَّع بَلحة،\\Nوَداقَها."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "لَقاها مُرّة، وَوَجهُه اتغَيَّر.",
+   "caption": "لَقاها مُرّة،\\Nوَوَجهُه اتغَيَّر."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "داق تانية، بَرْضُه مُرّة.",
+   "caption": "داق تانية،\\Nبَرْضُه مُرّة."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "حَطَّ البَلَح في الشَّمس، وَقال: بُكرة يِستَوي.",
+   "caption": "حَطَّ البَلَح في الشَّمس،\\Nوَقال: بُكرة يِستَوي."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "بَعد يَومين، البَلَح نَشِف، وَبَقى زَي الحَجَر.",
+   "caption": "بَعد يَومين، البَلَح نَشِف،\\Nوَبَقى زَي الحَجَر."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "أُمُّه طَلِعَت السَّطح، وَشافَت الشَّنطة.",
+   "caption": "أُمُّه طَلِعَت السَّطح،\\Nوَشافَت الشَّنطة."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قالَت: إِيه ده يا ياسين؟",
+   "caption": "قالَت: إِيه ده يا ياسين؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ياسين قال: بَلَح جِبتُه بدري، وَبَقى كِده.",
+   "caption": "ياسين قال: بَلَح جِبتُه بدري،\\Nوَبَقى كِده."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "أُمُّه قالَت: البَلَح بيستَوي عَلى النَّخلة، مِش في الشَّمس.",
+   "caption": "أُمُّه قالَت: البَلَح بيستَوي عَلى النَّخلة،\\Nمِش في الشَّمس."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ياسين راح لِعَمّ سَعد، وَشايل الشَّنطة.",
+   "caption": "ياسين راح لِعَمّ سَعد،\\Nوَشايل الشَّنطة."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "قال: يا عَمّ، لِيه البَلَح بَقى مُرّ؟",
+   "caption": "قال: يا عَمّ،\\Nلِيه البَلَح بَقى مُرّ؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "عَمّ سَعد ضِحِك، وَقال: عَشان خَدتُه قَبل وَقتُه.",
+   "caption": "عَمّ سَعد ضِحِك،\\Nوَقال: عَشان خَدتُه قَبل وَقتُه."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قال: تَعالَ ساعِدني أُسبوع، وَشوف بِنَفسَك.",
+   "caption": "قال: تَعالَ ساعِدني أُسبوع،\\Nوَشوف بِنَفسَك."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ياسين سَقى النَّخل، وَحَرَسُه كُل يَوم.",
+   "caption": "ياسين سَقى النَّخل،\\Nوَحَرَسُه كُل يَوم."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "بَعد أُسبوع، عَمّ سَعد قال: بُصّ فُوق.",
+   "caption": "بَعد أُسبوع،\\Nعَمّ سَعد قال: بُصّ فُوق."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "البَلَح بَقى أَحمَر، وَطَرى، وَحِلو.",
+   "caption": "البَلَح بَقى أَحمَر،\\Nوَطَرى، وَحِلو."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ياسين قال: أَحلى بَلَح! وَعَزَم أَصحابُه عَليه.",
+   "caption": "ياسين قال: أَحلى بَلَح!\\Nوَعَزَم أَصحابُه عَليه."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "عَمّ سَعد قال: الصَّبر بَيِحلّي، وَالطَّمَع بَيِمرّ.",
+   "caption": "عَمّ سَعد قال: الصَّبر بَيِحلّي،\\Nوَالطَّمَع بَيِمرّ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep69_s01.mp3",
+   "audio/ep69_s02.mp3",
+   "audio/ep69_s03.mp3",
+   "audio/ep69_s04.mp3",
+   "audio/ep69_s05.mp3",
+   "audio/ep69_s06.mp3",
+   "audio/ep69_s07.mp3",
+   "audio/ep69_s08.mp3",
+   "audio/ep69_s09.mp3",
+   "audio/ep69_s10.mp3",
+   "audio/ep69_s11.mp3",
+   "audio/ep69_s12.mp3",
+   "audio/ep69_s13.mp3",
+   "audio/ep69_s14.mp3",
+   "audio/ep69_s15.mp3",
+   "audio/ep69_s16.mp3",
+   "audio/ep69_s17.mp3",
+   "audio/ep69_s18.mp3",
+   "audio/ep69_s19.mp3",
+   "audio/ep69_s20.mp3",
+   "audio/ep69_s21.mp3",
+   "audio/ep69_s22.mp3",
+   "audio/ep69_s23.mp3",
+   "audio/ep69_s24.mp3",
+   "audio/ep69_s25.mp3",
+   "audio/ep69_s26.mp3",
+   "audio/ep69_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}
