@@ -47,7 +47,7 @@ PLAN = dict(
                     cast=[A("hagg", 720, 1610, 2.05, "calm", 96, 102, flip=True),
                           A("salim", 360, 1620, 1.75, "sorry", 20, 30)]),
         "s09": dict(bg=KUT(830, 475),
-                    cast=[A("salim", 470, 1620, 1.95, "sorry", 86, 90)]),
+                    cast=[A("salim", 470, 1620, 1.95, "sorry", 86, 90, sit=1.0)]),
         "s10": dict(bg=KUT(840, 480),
                     cast=[A("salim", 460, 1620, 2.00, "sad", 100, 94)],
                     props=[Q("table", x=180, y_top=1500, w=190, h=180)]),

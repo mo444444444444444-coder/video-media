@@ -58,7 +58,7 @@ PLAN = dict(
                     props=[Q("kite", x=700, y=1660, s=0.8)],
                     fg=FG_N, atmos=AIR(870, 455)),
         "s07": dict(bg=YARD(880, 460),
-                    cast=[A("salim", 470, 1620, 1.85, "sad", 86, 90)],
+                    cast=[A("salim", 470, 1620, 1.85, "sad", 86, 90, sit=1.0)],
                     fg=FG_G, atmos=AIR(880, 460)),
         "s08": dict(bg=YARD(880, 460),
                     cast=[A("granny", 700, 1600, 2.00, "calm", 110, 104, flip=True),

@@ -35,7 +35,7 @@ PLAN = dict(
                     cast=[A("hagg", 620, 1610, 2.05, "calm", 100, 94, flip=True),
                           A("salim", 380, 1620, 1.75, "happy", 20, 30)]),
         "s05": dict(bg=YARD(860, 450),
-                    cast=[A("salim", 470, 1620, 1.95, "happy", 110, 104)],
+                    cast=[A("salim", 470, 1620, 1.95, "happy", 110, 104, sit=1.0)],
                     props=[Q("stool", x=760, y_base=1660, w=170, h=110)]),
         "s06": dict(bg=YARD(870, 455),
                     cast=[A("salim", 420, 1620, 1.90, "happy", 110, 96),

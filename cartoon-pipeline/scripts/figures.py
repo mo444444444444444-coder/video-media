@@ -105,7 +105,7 @@ def _mouth(lay, cx, cy, expr):
         lay.capsule((cx - 10, cy), (cx + 10, cy), 5, (120, 58, 48))
 
 
-def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
+def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False, sit=None,
         shadow=True, head_tilt=0.0, crouch=0.0, dress=CREAM, vest=VEST,
         hair=None, skin=None):
     """Salim. (x,y) = feet on the ground, s = scale (1.0 -> ~330 tall)."""
@@ -174,7 +174,7 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
     return lay
 
 
-def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False,
+def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False, sit=None,
            shadow=True, dress=NAVY, head_tilt=0.0, arm_top=True):
     """Grandmother. (x,y) = feet on the ground, s = 1.0 -> ~330 tall."""
     f = -1 if flip else 1

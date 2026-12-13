@@ -72,6 +72,8 @@ PROPS = {
 
 
 def A(name, x, y, s=1.55, expr="happy", arm_l=12, arm_r=12, **kw):
+    """sit=1.0 marks a scene where the caption has the character sitting down.
+    The pose itself comes from the shared rig; until it lands the flag is inert."""
     return (name, dict(x=x, y=y, s=s, expr=expr, arm_l=arm_l, arm_r=arm_r, **kw))
 
 
