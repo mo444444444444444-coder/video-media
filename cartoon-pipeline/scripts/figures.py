@@ -64,13 +64,13 @@ def _arm(lay, sx, sy, ang, side, L, w, skin, sleeve=None, sleeve_frac=0.6,
             my = sy + (ey - sy) * sleeve_frac
             lay.capsule((sx, sy), (mx, my), w + 7, sleeve)
     # hand: a palm plus four fingers and a thumb, so it reads as a hand, not a blob
-    r = w / 2 + 1.5
+    r = w * 0.72 + 2.0
     lay.ell((hx_ - r * 1.05, hy_ - r * 0.92, hx_ + r * 1.05, hy_ + r * 0.92), skin)
     fan = rad2
     for k in range(3):
         a = fan + math.radians(-13 + k * 13)
-        fx = hx_ + math.sin(a) * (r * 1.02) * side
-        fy = hy_ + math.cos(a) * (r * 1.02)
+        fx = hx_ + math.sin(a) * (r * 1.30) * side
+        fy = hy_ + math.cos(a) * (r * 1.30)
         lay.capsule((hx_ + math.sin(a) * r * 0.5 * side, hy_ + math.cos(a) * r * 0.5),
                     (fx, fy), max(2.5, w * 0.26), skin)
     ta = fan + math.radians(62)
@@ -164,7 +164,7 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
     # sit: hips drop to the ground, knees fold, the galabeya spreads on the floor
     # (parent, 2026-12-13). (x,y) stays the ground line; arms keep their pose.
     by = y + crouch * 52 * s - bob * s + sit * 88 * s
-    lay = Layer((x - 140 * s, y - 360 * s, x + 140 * s, y + 20 * s), cv.R, pad=30)
+    lay = Layer((x - 168 * s, y - 372 * s, x + 168 * s, y + 32 * s), cv.R, pad=36)
     cx = x + head_tilt * 0.6 * s * f
 
     # legs + feet
@@ -181,7 +181,7 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
         # forward toward the camera as two mounds, the shins are short, and the two
         # shoes are separate with a gap - one merged oval read as a single foot.
         hem_w = 78 * s
-        _ground_shadow(cv, x, y + 12 * s, 106 * s, 30 * s)
+        _ground_shadow(cv, x, y + 14 * s, 142 * s, 34 * s)
         # the skirt spreads behind the knees and reaches the sand
         lay.poly([(x - 46 * s, by - 200 * s), (x + 46 * s, by - 200 * s),
                   (x + hem_w, y - 10 * s), (x - hem_w, y - 10 * s)], dress)
@@ -203,8 +203,8 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
     else:
         lay.poly([(x - 46 * s, by - 200 * s), (x + 46 * s, by - 200 * s),
                   (x + 66 * s, by - 66 * s), (x - 66 * s, by - 66 * s)], dress)
-        lay.rr((x - 66 * s, by - 90 * s, x + 66 * s, by - 62 * s), 13 * s, dress)
-        lay.rr((x - 66 * s, by - 78 * s, x + 66 * s, by - 62 * s), 8 * s, shade(dress, 0.91))
+        lay.ell((x - 68 * s, by - 96 * s, x + 68 * s, by - 56 * s), dress)
+        lay.ell((x - 64 * s, by - 84 * s, x + 64 * s, by - 58 * s), shade(dress, 0.91))
 
     # collar + vest panels
     lay.ell((cx - 20 * s, by - 206 * s, cx + 20 * s, by - 186 * s), shade(dress, 0.88))
@@ -279,7 +279,7 @@ def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False,
     if sit > 0.05:
         # seated: the dress spreads on the ground, two separate feet in front
         # the shadow reaches past the dress on both sides so it reads on the sand
-        _ground_shadow(cv, x, y0 + 14 * s, 122 * s, 32 * s)
+        _ground_shadow(cv, x, y0 + 14 * s, 148 * s, 34 * s)
         lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
                   (x + 86 * s, y0 - 34 * s), (x - 86 * s, y0 - 34 * s)], dress)
         # the hem pools on the ground in a curve, like the boy's robe
