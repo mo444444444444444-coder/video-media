@@ -157,6 +157,15 @@ def render(i,c,sig):
      feet.ellipse((q-15*s,y-10*s,q+16*s,y+3),fill='#4A3220')
    hd=R.face(name,sh,nod,blink,amp,t); hpos=(round(x-hd.width/2 + nod*.41*s),round(y-268*s-hd.height/2 + 2*math.sin(t*3.2))); lay.alpha_composite(hd,hpos)
    hand=R.limb(lay,x+side*47*s,y-194*s,action,wrist,side,s,coat); hands.append(hand);hand_range[k].append(hand[1])
+   if i in BLANKET_SCENES and k==0:
+    # scene 02: hiding under the blanket, only his face out
+    bl=ImageDraw.Draw(lay); t0=y-206*s; b0=y+6*s
+    bl.polygon([(x-80*s,t0),(x+80*s,t0),(x+126*s,b0),(x-126*s,b0)],fill='#C7A06B')
+    bl.ellipse((x-126*s,b0-24*s,x+126*s,b0+12*s),fill='#C7A06B')
+    bl.polygon([(x-80*s,t0),(x-18*s,t0),(x-12*s,b0),(x-126*s,b0)],fill='#D3B27C')
+    for fx in (-62,-18,30,74):
+     bl.line((x+fx*s,t0+22*s,x+fx*1.28*s,b0-14*s),fill='#A9834F',width=max(2,int(4*s)))
+    bl.line((x-92*s,t0+3*s,x+92*s,t0+3*s),fill='#8F6B3E',width=max(2,int(5*s)))
   actor_bounds=lay.getbbox()
   d=ImageDraw.Draw(frame)
   # ground detail goes UNDER the actors: grass tufts must never cross a hem
