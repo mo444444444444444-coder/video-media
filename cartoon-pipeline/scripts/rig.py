@@ -147,7 +147,7 @@ def _mean_lum(im, box):
     return float(a.mean()) if a.size else None
 
 
-def draw_shadow(fr, actor, alpha=0.34):
+def draw_shadow(fr, actor, alpha=0.55):
     """Soft contact shadow under the figure so it stands on the ground.
 
     Returns how much the shadow actually darkened the ground (0..1). A shadow drawn
@@ -156,16 +156,19 @@ def draw_shadow(fr, actor, alpha=0.34):
     figure's shadow is invisible against its ground.
     """
     x, y, s = actor["x"], actor["y"], actor.get("s", 1.0)
-    box = (int(x - 102 * s), int(y - 28 * s), int(x + 102 * s), int(y + 14 * s))
+    # footprint on the ground: about the shoulder width, so the shadow stops at the
+    # body edge and never smears across the props next to the figure (parent, 2026-12-13)
+    w, h = 56 * s, 15 * s
+    cy = y - 5 * s
+    box = (int(x - w - 8 * s), int(cy - h - 8 * s), int(x + w + 8 * s), int(cy + h + 8 * s))
     before = _mean_lum(fr.img, box)
-    # ONE soft shadow (parent, 2026-12-13): a blurred ellipse keeps the old 20% depth
+    # ONE soft shadow (parent, 2026-12-13): a blurred ellipse keeps the 20% depth
     # but loses the hard edge, so it reads as a single shadow under the figure.
-    cy, w, h = y - 7 * s, 102 * s, 21 * s
-    pad = 30 * s
+    pad = 24 * s
     lay = fr.layer((x - w - pad, cy - h - pad, x + w + pad, cy + h + pad))
     lay.ell((x - w, cy - h, x + w, cy + h), SHADOW_RGB + (255,))
     a = lay.img.split()[3].point(lambda v: int(v * alpha))
-    a = a.filter(ImageFilter.GaussianBlur(max(2, int(9 * getattr(fr, "R", 2)))))
+    a = a.filter(ImageFilter.GaussianBlur(max(2, int(7 * getattr(fr, "R", 2)))))
     lay.img.putalpha(a)
     fr.paste(lay)
     after = _mean_lum(fr.img, box)
@@ -180,7 +183,7 @@ SHADOW_LOG = []
 def draw_actor(fr, actor, t, env, fps):
     kw = phase_kwargs(actor, t, env, fps)
     if actor.get("shadow", True):
-        d = draw_shadow(fr, actor, actor.get("shadow_alpha", 0.34))
+        d = draw_shadow(fr, actor, actor.get("shadow_alpha", 0.55))
         if d is not None:
             SHADOW_LOG.append(d)
     kind = actor.get("kind", "boy")
