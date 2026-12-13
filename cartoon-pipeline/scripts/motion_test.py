@@ -2,7 +2,8 @@
 import math, subprocess, sys
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+import os
+from PIL import Image, ImageDraw, ImageFont,ImageFilter
 from paperart import Canvas
 from plan_ep40 import M, O, F
 from scene_engine import BG
@@ -62,11 +63,17 @@ def torso(canvas,x,y,s,name,legs=True):
  d=ImageDraw.Draw(canvas); body,trim,_=pal(name)
  def p(u,v):return x+s*u,y+s*v
  def box(a,b,c,e):return (*p(a,b),*p(c,e))
- d.ellipse(box(-74,-14,77,12),fill=(52,38,22,125))
+ # soft ground shadow: blurred ellipse, 30% dark, scaled with the body
+ if not os.environ.get('MT_NOSHADOW'):
+  sh_w=int(95*s); sh_h=int(66*s)
+  _sh=Image.new('RGBA',(sh_w,sh_h),(0,0,0,0)); _sd=ImageDraw.Draw(_sh)
+  _sd.ellipse((int(sh_w*.05),int(sh_h*.05),int(sh_w*.95),int(sh_h*.95)),fill=(46,32,20,72))
+  _sh=_sh.filter(ImageFilter.GaussianBlur(max(8,int(9*s))))
+  canvas.alpha_composite(_sh,(int(x-sh_w/2),int(y-sh_h*.5)))
  if name!='granny' and legs:
     for side in (-1,1):
       d.rounded_rectangle(box(side*28-13,-88,side*28+13,-13),radius=round(10*s),fill=DARK)
-      d.ellipse(box(side*29-22,-22,side*29+22,0),fill=trim)
+      d.rounded_rectangle(box(side*29-22,-26,side*29+22,0),radius=round(9*s),fill=trim)
  if name=='granny':
     d.polygon([p(-44,-212),p(44,-212),p(64,-52),p(-66,-52)],fill=body)
  else:

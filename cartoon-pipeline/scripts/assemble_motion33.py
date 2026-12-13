@@ -44,7 +44,7 @@ def seg(k):
 
 def join():
  listing=B/'motion-segs.txt';listing.write_text(''.join(f"file '{B/f'animated-seg{k}.mp4'}'\n" for k in range(3)))
- dst=EP/'out'/'ep33_alshajaa_r6_1080x1920.mp4';temp=EP/'out'/'.m31-output.mp4'
+ dst=EP/'out'/'ep33_alshajaa_r7_1080x1920.mp4';temp=EP/'out'/'.m31-output.mp4'
  run(['-f','concat','-safe','0','-i',str(listing),'-i',str(B/'motion-audio.wav'),'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','160k','-t',str(TOTAL),'-movflags','+faststart',str(temp)]);temp.replace(dst)
  (B/'timing.json').write_text(json.dumps(dict(episode='ep33',total_sec=TOTAL,scenes=[dict(scene=c.get('sc',{}).get('n'),start=s,end=round(s+c['sec'],2),sec=c['sec'],kind=c['kind']) for c,s in zip(CL,ST)]),ensure_ascii=False,indent=1))
  print(dst,flush=True)
