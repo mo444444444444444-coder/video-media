@@ -110,7 +110,7 @@ def render(i,c,sig):
  cmd=['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-vf','scale=1080:1920:flags=lanczos,format=yuv420p','-c:v','libx264','-threads','3','-preset','veryfast','-crf','17',str(tmp)]
  raw=subprocess.Popen(cmd,stdin=subprocess.PIPE)
  selected=next((k for k,(name,v) in enumerate(actors) if name==speaker),-1)
- hand_range={k:[] for k in range(len(actors))}; blinks={k:[] for k in range(len(actors))}
+ hand_range={k:[] for k in range(len(actors))}; blinks={k:[] for k in range(len(actors))}; mm=[]
  for j,r in enumerate(rms):
   t=j/FPS; u=j/(n-1); frame=base.copy(); lay=Image.new('RGBA',(W,H)); hands=[]
   for k,(name,v) in enumerate(actors):
@@ -222,7 +222,8 @@ def render(i,c,sig):
    vlo=max(0,by-.72*H/z);vhi=min(H-rh,ay-.09*H/z)
    assert hlo<=hhi and vlo<=vhi,(i,j,actor_bounds,(hlo,hhi,vlo,vhi))
    xx=min(hhi,max(hlo,xx)); yy=min(vhi,max(vlo,yy))
-   av=((ax-xx)*z,(ay-yy)*z,(bx-xx)*z,(by-yy)*z); assert av[0]>=W*.05 and av[1]>=H*.05 and av[2]<=W*.95 and av[3]<807,(i,j,av)
+   av=((ax-xx)*z,(ay-yy)*z,(bx-xx)*z,(by-yy)*z); assert av[0]>=W*.05 and av[1]>=H*.05 and av[2]<=W*.95 and av[3]<807
+   mm.append(min(av[0],av[1],W-av[2],H-av[3])/W*100),(i,j,av)
   frame=frame.transform((W,H),Image.Transform.EXTENT,(xx,yy,xx+rw,yy+rh),Image.Resampling.BILINEAR)
   frame=frame.convert('RGB')
   BIRD_PROP={8:'perch',9:'perch',11:'perch',13:'perch',14:'fly',16:'perch',17:'basket'}
@@ -241,7 +242,7 @@ def render(i,c,sig):
  for k in hand_range: assert max(hand_range[k])-min(hand_range[k])>(10 if (i,k) in ((8,0),(25,0)) else 20) and min(blinks[k])<.1,(i,k)
  tmp.replace(out)
  (BUILD/f'.m31-{i:02}.ok').write_text(sig)
- print(i,c['kind'],speaker,c['motion'],n,'frames','arms',[(round(max(v)-min(v))) for v in hand_range.values()],flush=True)
+ print(i,c['kind'],speaker,c['motion'],n,'frames','arms',[(round(max(v)-min(v))) for v in hand_range.values()],'min_margin',round(min(mm),1) if mm else None,flush=True)
 
 if __name__=='__main__':
  m=json.loads((BUILD/'manifest.json').read_text()); sig=hashlib.sha256(b''.join(Path(n).read_bytes() for n in ['animate_ep33.py','motion_test.py','stage_ep33.py','speak_ep33.py','../episodes/ep33/build-motion/manifest.json',CAPTIONS_PATH])).hexdigest()
