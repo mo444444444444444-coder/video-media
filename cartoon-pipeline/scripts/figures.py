@@ -491,5 +491,6 @@ def man(cv, x, y, s=1.0, arm_l=14, arm_r=14, expr="happy", flip=False,
     _mouth(lay, x, hy + 40 * s, expr, talk=talk)
 
     lay.wobble(amp=1.2, seed=int(abs(x)) % 971 + 11)
+    _ground_shadow(cv, x, y + 12 * s, 68 * s, 30 * s, strength=1.35)
     cv.paste(lay, shadow=dict(dx=8, dy=14, blur=16, alpha=95) if shadow else None)
     return lay
