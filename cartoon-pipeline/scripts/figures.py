@@ -52,25 +52,52 @@ def _arm(lay, sx, sy, ang, side, L, w, skin, sleeve=None, sleeve_frac=0.6,
     lay.capsule((ex, ey), (hx_, hy_), w * 0.88, skin)
     lay.ell((ex - w / 2, ey - w / 2, ex + w / 2, ey + w / 2), skin)
     if sleeve:
-        mx = sx + (ex - sx) * sleeve_frac
-        my = sy + (ey - sy) * sleeve_frac
-        lay.capsule((sx, sy), (mx, my), w + 7, sleeve)
+        if sleeve_frac >= 0.99:          # long sleeve to the wrist
+            lay.capsule((sx, sy), (ex, ey), w + 8, sleeve)
+            fx = ex + (hx_ - ex) * 0.80
+            fy = ey + (hy_ - ey) * 0.80
+            lay.capsule((ex, ey), (fx, fy), w * 0.88 + 7, sleeve)
+            lay.capsule((fx, fy), (fx + (hx_ - fx) * 0.5, fy + (hy_ - fy) * 0.5),
+                        w * 0.88 + 10, sleeve)   # cuff
+        else:
+            mx = sx + (ex - sx) * sleeve_frac
+            my = sy + (ey - sy) * sleeve_frac
+            lay.capsule((sx, sy), (mx, my), w + 7, sleeve)
+    # hand: a palm plus four fingers and a thumb, so it reads as a hand, not a blob
     r = w / 2 + 1.5
-    lay.ell((hx_ - r, hy_ - r, hx_ + r, hy_ + r), skin)
+    lay.ell((hx_ - r * 1.05, hy_ - r * 0.92, hx_ + r * 1.05, hy_ + r * 0.92), skin)
+    fan = rad2
+    for k in range(3):
+        a = fan + math.radians(-13 + k * 13)
+        fx = hx_ + math.sin(a) * (r * 1.02) * side
+        fy = hy_ + math.cos(a) * (r * 1.02)
+        lay.capsule((hx_ + math.sin(a) * r * 0.5 * side, hy_ + math.cos(a) * r * 0.5),
+                    (fx, fy), max(2.5, w * 0.26), skin)
+    ta = fan + math.radians(62)
+    lay.capsule((hx_ - math.sin(ta) * r * 0.25 * side, hy_ + math.cos(ta) * r * 0.25),
+                (hx_ - math.sin(ta) * r * 0.95 * side, hy_ + math.cos(ta) * r * 0.95),
+                max(2.5, w * 0.24), skin)
     return hx_, hy_
 
 
-def _eyes(lay, cx, cy, dx, w, h, expr, pupil=9.0):
+def _eyes(lay, cx, cy, dx, w, h, expr, pupil=9.0, blink=False, look=0.0, skin=None):
+    SK = skin or SKIN
     for s in (-1, 1):
         x = cx + s * dx
+        if blink:
+            lay.arc((x - w * 0.52, cy - h * 0.30, x + w * 0.52, cy + h * 0.34), 200, 340, 5.0, (58, 40, 30))
+            continue
         if expr == "happy":
             lay.arc((x - w / 2, cy - h * 0.7, x + w / 2, cy + h * 0.7), 200, 340, 5.5, (58, 40, 30))
             continue
         lay.ell((x - w / 2, cy - h / 2, x + w / 2, cy + h / 2), (252, 249, 243))
-        pr = pupil
-        off = (0, 0)
         if expr in ("sad", "sorry"):
-            off = (0, 2)
+            # a heavy upper lid closes over the top of the eye (parent, 2026-12-13)
+            lay.chord((x - w / 2 - 1, cy - h / 2 - 1, x + w / 2 + 1, cy + h / 2 + 1), 180, 360, SK)
+        pr = pupil * (0.74 if expr in ("scared", "shock") else 1.0)
+        off = (look * 4.2, 0)
+        if expr in ("sad", "sorry"):
+            off = (look * 4.2, 2)
         lay.ell((x - pr + off[0], cy - pr + off[1], x + pr + off[0], cy + pr + off[1]), (48, 34, 26))
         lay.ell((x - pr * 0.7 + off[0], cy - pr * 0.75 + off[1],
                  x - pr * 0.2 + off[0], cy - pr * 0.25 + off[1]), (255, 255, 255))
@@ -89,7 +116,12 @@ def _brows(lay, cx, cy, dx, expr, colour=HAIR, w=5.5):
             lay.capsule((x - 11, cy), (x + 11, cy - 2), w, colour)
 
 
-def _mouth(lay, cx, cy, expr):
+def _mouth(lay, cx, cy, expr, talk=0.0):
+    if talk > 0.06:
+        o = min(1.0, talk)
+        lay.ell((cx - 13, cy - 6 - 6 * o, cx + 13, cy + 8 + 12 * o), (122, 58, 52))
+        lay.ell((cx - 8, cy + 2 + 4 * o, cx + 8, cy + 6 + 10 * o), (216, 124, 114))
+        return
     if expr == "happy":
         lay.arc((cx - 17, cy - 14, cx + 17, cy + 12), 15, 165, 6, (122, 58, 48))
     elif expr == "grin":
@@ -105,29 +137,58 @@ def _mouth(lay, cx, cy, expr):
         lay.capsule((cx - 10, cy), (cx + 10, cy), 5, (120, 58, 48))
 
 
-def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False, sit=None,
+def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
         shadow=True, head_tilt=0.0, crouch=0.0, dress=CREAM, vest=VEST,
-        hair=None, skin=None):
+        hair=None, skin=None, blink=False, look=0.0, talk=0.0, bob=0.0,
+        arm_l_bend=None, arm_r_bend=None, sit=0.0):
     """Salim. (x,y) = feet on the ground, s = scale (1.0 -> ~330 tall)."""
     f = -1 if flip else 1
     HAIR_ = hair or HAIR
     SKIN_ = skin or SKIN
     SKIN_D_ = shade(SKIN_, 0.84)
-    by = y + crouch * 52 * s          # hips/body drop when crouching
+    # sit: hips drop to the ground, knees fold, the galabeya spreads on the floor
+    # (parent, 2026-12-13). (x,y) stays the ground line; arms keep their pose.
+    by = y + crouch * 52 * s - bob * s + sit * 88 * s
     lay = Layer((x - 140 * s, y - 360 * s, x + 140 * s, y + 20 * s), cv.R, pad=30)
     cx = x + head_tilt * 0.6 * s * f
 
     # legs + feet
-    for sd in (-1, 1):
-        hx = x + sd * 24 * s
-        lay.capsule((hx, by - 78 * s), (hx + sd * 3 * s, y - 16 * s), 26 * s, SKIN_D_)
-        lay.ell((hx - 20 * s, y - 18 * s, hx + 22 * s, y + 4 * s), (120, 84, 58))
+    if sit <= 0.05:
+        for sd in (-1, 1):
+            hx = x + sd * 24 * s
+            lay.capsule((hx, by - 78 * s), (hx + sd * 3 * s, y - 16 * s), 26 * s, SKIN_D_)
+            lay.ell((hx - 20 * s, y - 18 * s, hx + 22 * s, y + 4 * s), (120, 84, 58))
 
-    # galabeya
-    lay.poly([(x - 46 * s, by - 200 * s), (x + 46 * s, by - 200 * s),
-              (x + 66 * s, by - 66 * s), (x - 66 * s, by - 66 * s)], dress)
-    lay.rr((x - 66 * s, by - 90 * s, x + 66 * s, by - 62 * s), 13 * s, dress)
-    lay.rr((x - 66 * s, by - 78 * s, x + 66 * s, by - 62 * s), 8 * s, shade(dress, 0.91))
+    if sit > 0.05:
+        # seated (parent, 2026-12-13): the skirt spreads on the sand, the knees come
+        # forward toward the camera as two mounds, the shins are short, and the two
+        # shoes are separate with a gap - one merged oval read as a single foot.
+        hem_w = 92 * s
+        lay.ell((x - 116 * s, y - 2 * s, x + 116 * s, y + 30 * s), (0, 0, 0, 62))
+        # the skirt spreads behind the knees and reaches the sand
+        lay.poly([(x - 46 * s, by - 200 * s), (x + 46 * s, by - 200 * s),
+                  (x + hem_w, y - 10 * s), (x - hem_w, y - 10 * s)], dress)
+        lay.rr((x - hem_w, y - 26 * s, x + hem_w, y + 1 * s), 10 * s, shade(dress, 0.90))
+        # knees in front of the cloth: two mounds, each with its own shadow
+        for sd in (-1, 1):
+            kx = x + sd * 30 * s
+            lay.ell((kx - 32 * s, y - 60 * s, kx + 32 * s, y - 6 * s), shade(dress, 0.93))
+            # a knee is round and leans a little outward, not a flat-topped plate
+            lay.ell((kx - 30 * s, y - 76 * s, kx + 30 * s, y - 14 * s), shade(dress, 1.07))
+            lay.ell((kx + sd * 5 * s - 23 * s, y - 92 * s,
+                     kx + sd * 5 * s + 23 * s, y - 44 * s), shade(dress, 1.07))
+        # shins, then two separate shoes with a gap between them
+        for sd in (-1, 1):
+            kx = x + sd * 30 * s
+            lay.capsule((kx, y - 32 * s), (kx + sd * 3 * s, y - 4 * s), 13 * s, SKIN_D_)
+            lay.rr((kx - 18 * s, y - 12 * s, kx + 18 * s, y + 12 * s), 8 * s, (120, 84, 58))
+            lay.rr((kx - 18 * s, y + 1 * s, kx + 18 * s, y + 12 * s), 6 * s, (98, 68, 48))
+    else:
+        lay.poly([(x - 46 * s, by - 200 * s), (x + 46 * s, by - 200 * s),
+                  (x + 66 * s, by - 66 * s), (x - 66 * s, by - 66 * s)], dress)
+        lay.rr((x - 66 * s, by - 90 * s, x + 66 * s, by - 62 * s), 13 * s, dress)
+        lay.rr((x - 66 * s, by - 78 * s, x + 66 * s, by - 62 * s), 8 * s, shade(dress, 0.91))
+
     # collar + vest panels
     lay.ell((cx - 20 * s, by - 206 * s, cx + 20 * s, by - 186 * s), shade(dress, 0.88))
     for sd in (-1, 1):
@@ -139,11 +200,16 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False, sit=None,
     seed = x * 0.37 + y * 0.61 + s * 11.0
     pl = _pose(arm_l, arm_r, -1, seed)
     pr = _pose(arm_r, arm_l, +1, seed)
-    _arm(lay, x - 44 * f * s, by - 190 * s, pl[0], -f, 84 * s, 24 * s, SKIN_, dress, bend=pl[1])
-    _arm(lay, x + 44 * f * s, by - 190 * s, pr[0], f, 84 * s, 24 * s, SKIN_, dress, bend=pr[1])
+    _al = 84 * s * (1.0 - 0.22 * sit)
+    _arm(lay, x - 44 * f * s, by - 190 * s, pl[0] if arm_l_bend is None else pl[0],
+         -f, _al, 24 * s, SKIN_, dress, bend=pl[1] if arm_l_bend is None else arm_l_bend)
+    _arm(lay, x + 44 * f * s, by - 190 * s, pr[0], f, _al, 24 * s, SKIN_, dress,
+         bend=pr[1] if arm_r_bend is None else arm_r_bend)
 
     # hair back + head
     hy = by - 250 * s + head_tilt * 0.4 * s
+    # solid cap first so no background shows through between the tufts
+    lay.ell((cx - 57 * s, hy - 63 * s, cx + 57 * s, hy + 22 * s), HAIR_)
     for i in range(8):
         a = math.radians(-192 + i * 27)
         hxp = cx + math.cos(a) * 45 * s
@@ -151,8 +217,8 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False, sit=None,
         r = (30 - abs(i - 3.5) * 2.2) * s
         lay.ell((hxp - r, hyp - r, hxp + r, hyp + r), HAIR_)
     lay.ell((cx - 60 * s, hy - 60 * s, cx + 60 * s, hy + 60 * s), SKIN_)
-    for sd in (-1, 1):
-        lay.ell((cx + sd * 56 * s - 11 * s, hy - 6 * s, cx + sd * 56 * s + 11 * s, hy + 16 * s), SKIN_D_)
+    # no ears: the one under the hair is hidden and the other reads as a blotch
+    # (parent, 2026-12-13) - symmetric faces, no stray marks
     for (fx, fy, r) in [(-30, -44, 20), (-6, -53, 22), (20, -49, 20), (39, -34, 16)]:
         lay.ell((cx + fx * s - r * s, hy + fy * s - r * s,
                  cx + fx * s + r * s, hy + fy * s + r * s), HAIR_)
@@ -160,32 +226,54 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False, sit=None,
     # face
     ew, eh = (26 * s, 30 * s) if expr in ("shock", "scared") else (22 * s, 25 * s)
     _eyes(lay, cx, hy + 8 * s, 23 * s, ew, eh, expr,
-          pupil=(6.0 if expr in ("shock", "scared") else 9.0) * s)
+          pupil=(6.0 if expr in ("shock", "scared") else 9.0) * s, blink=blink, look=look, skin=SKIN_)
     _brows(lay, cx, hy - 23 * s, 23 * s, expr, colour=HAIR_)
-    _mouth(lay, cx, hy + 34 * s, expr)
+    _mouth(lay, cx, hy + 34 * s, expr, talk=talk)
     for sd in (-1, 1):
         lay.ell((cx + sd * 41 * s - 13 * s, hy + 25 * s, cx + sd * 41 * s + 13 * s, hy + 37 * s),
                 (214, 148, 118))
     if expr in ("sorry", "sad"):
-        lay.ell((cx - 15 * s, hy + 20 * s, cx - 4 * s, hy + 34 * s), (156, 208, 232))
+        # the tear starts right under the lower lid of the left eye
+        lay.ell((cx - 28 * s, hy + 17 * s, cx - 18 * s, hy + 31 * s), (156, 208, 232))
+        lay.poly([(cx - 26 * s, hy + 27 * s), (cx - 20 * s, hy + 27 * s),
+                  (cx - 23 * s, hy + 38 * s)], (156, 208, 232))
 
     lay.wobble(amp=1.3, seed=int(abs(x)) % 999)
     cv.paste(lay, shadow=dict(dx=8, dy=14, blur=16, alpha=95) if shadow else None)
     return lay
 
 
-def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False, sit=None,
-           shadow=True, dress=NAVY, head_tilt=0.0, arm_top=True):
-    """Grandmother. (x,y) = feet on the ground, s = 1.0 -> ~330 tall."""
+def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False,
+           shadow=True, dress=NAVY, head_tilt=0.0, arm_top=True,
+           blink=False, look=0.0, talk=0.0, bob=0.0, hair=None, skin=None,
+           age="elder", sit=0.0):
+    """Woman. (x,y) = feet on the ground, s = 1.0 -> ~330 tall.
+    age: "elder" (default, grandmother), "mother", "girl". Only the grandmother
+    carries the age lines - a mother drawn with granny's face reads as a
+    grandmother (parent rule, 2026-12-13)."""
     f = -1 if flip else 1
-    lay = Layer((x - 150 * s, y - 370 * s, x + 150 * s, y + 20 * s), cv.R, pad=30)
+    y0 = y
+    y = y - bob * s + sit * 88 * s
+    lay = Layer((x - 150 * s, y0 - 370 * s, x + 150 * s, y0 + 24 * s), cv.R, pad=30)
 
     # dress
-    lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
-              (x + 88 * s, y - 40 * s), (x - 88 * s, y - 40 * s)], dress)
-    lay.rr((x - 88 * s, y - 60 * s, x + 88 * s, y - 38 * s), 11 * s, shade(dress, 0.88))
-    lay.poly([(x - 22 * s, y - 198 * s), (x + 22 * s, y - 198 * s),
-              (x + 36 * s, y - 58 * s), (x - 36 * s, y - 58 * s)], shade(dress, 1.14))
+    if sit > 0.05:
+        # seated: the dress spreads on the ground, two separate feet in front
+        lay.ell((x - 120 * s, y0 - 4 * s, x + 120 * s, y0 + 30 * s), (0, 0, 0, 66))
+        lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
+                  (x + 92 * s, y0 - 2 * s), (x - 92 * s, y0 - 2 * s)], dress)
+        lay.rr((x - 92 * s, y0 - 16 * s, x + 92 * s, y0 + 2 * s), 9 * s, shade(dress, 0.88))
+        lay.poly([(x - 22 * s, y - 198 * s), (x + 22 * s, y - 198 * s),
+                  (x + 40 * s, y0 - 60 * s), (x - 40 * s, y0 - 60 * s)], shade(dress, 1.14))
+        for sd in (-1, 1):
+            lay.ell((x + sd * 26 * s - 19 * s, y0 - 16 * s,
+                     x + sd * 26 * s + 19 * s, y0 + 6 * s), (110, 84, 62))
+    else:
+        lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
+                  (x + 88 * s, y - 40 * s), (x - 88 * s, y - 40 * s)], dress)
+        lay.rr((x - 88 * s, y - 60 * s, x + 88 * s, y - 38 * s), 11 * s, shade(dress, 0.88))
+        lay.poly([(x - 22 * s, y - 198 * s), (x + 22 * s, y - 198 * s),
+                  (x + 36 * s, y - 58 * s), (x - 36 * s, y - 58 * s)], shade(dress, 1.14))
     lay.rr((x - 58 * s, y - 216 * s, x + 58 * s, y - 174 * s), 20 * s, shade(dress, 1.05))
 
     hy = y - 258 * s + head_tilt * 0.4 * s
@@ -194,30 +282,189 @@ def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False, sit=No
     lay.poly([(x - 76 * s, hy + 4 * s), (x + 76 * s, hy + 4 * s),
               (x + 60 * s, y - 184 * s), (x - 60 * s, y - 184 * s)], SCARF)
     lay.ell((x - 60 * s, y - 200 * s, x + 60 * s, y - 170 * s), shade(SCARF, 0.95))
-    # face
-    lay.ell((x - 50 * s, hy - 54 * s, x + 50 * s, hy + 56 * s), SKIN)
-    # scarf band across the forehead
-    lay.ell((x - 70 * s, hy - 88 * s, x + 70 * s, hy - 18 * s), SCARF)
-    lay.rr((x - 70 * s, hy - 30 * s, x + 70 * s, hy - 16 * s), 7 * s, shade(SCARF, 0.94))
+    # face (a girl's chin is narrower than a grandmother's)
+    fw = 44 if age == "girl" else 50
+    lay.ell((x - fw * s, hy - 54 * s, x + fw * s, hy + (50 if age == "girl" else 56) * s), SKIN)
+    # scarf band across the forehead, kept high so the face stays open at any zoom
+    lay.ell((x - 70 * s, hy - 96 * s, x + 70 * s, hy - 34 * s), SCARF)
+    lay.rr((x - 70 * s, hy - 46 * s, x + 70 * s, hy - 32 * s), 7 * s, shade(SCARF, 0.94))
     for i in range(-3, 4):
-        lay.ell((x + i * 19 * s - 3 * s, hy - 25 * s, x + i * 19 * s + 3 * s, hy - 19 * s),
+        lay.ell((x + i * 19 * s - 3 * s, hy - 41 * s, x + i * 19 * s + 3 * s, hy - 35 * s),
                 (198, 132, 86))
 
-    _eyes(lay, x, hy + 8 * s, 20 * s, 20 * s, 19 * s, expr, pupil=8.0 * s)
-    _brows(lay, x, hy - 6 * s, 20 * s, "calm", colour=(104, 84, 70), w=4.5)
-    _mouth(lay, x, hy + 34 * s, "happy" if expr in ("happy", "grin") else expr)
-    for sd in (-1, 1):
-        lay.arc((x + sd * 33 * s - 15 * s, hy + 18 * s, x + sd * 33 * s + 15 * s, hy + 42 * s),
-                200, 340, 3, (150, 100, 72))
-    lay.ell((x - 9 * s, hy + 21 * s, x + 9 * s, hy + 25 * s), (206, 150, 120))
+    EYEW = {"elder": 20.0, "mother": 23.0, "girl": 26.0}.get(age, 20.0)
+    _eyes(lay, x, hy + 8 * s, EYEW * s, EYEW * s, 19 * s, expr,
+          pupil=(7.0 if age == "elder" else 9.0) * s, blink=blink, look=look)
+    _brows(lay, x, hy - 6 * s, 20 * s, "calm", colour=(104, 84, 70),
+           w=4.5 if age == "elder" else 3.4)
+    _mouth(lay, x, hy + 34 * s, "happy" if expr in ("happy", "grin") else expr, talk=talk)
+    if age == "elder":
+        for sd in (-1, 1):
+            lay.arc((x + sd * 33 * s - 15 * s, hy + 18 * s, x + sd * 33 * s + 15 * s, hy + 42 * s),
+                    200, 340, 3, (150, 100, 72))
+        lay.ell((x - 9 * s, hy + 21 * s, x + 9 * s, hy + 25 * s), (206, 150, 120))
+    else:
+        # soft cheek blush instead of age lines
+        for sd in (-1, 1):
+            lay.ell((x + sd * 26 * s - 12 * s, hy + 20 * s, x + sd * 26 * s + 12 * s, hy + 34 * s),
+                    (222, 148, 132))
 
     if arm_top:
         seed = x * 0.37 + y * 0.61 + s * 11.0
         pl = _pose(arm_l, arm_r, -1, seed)
         pr = _pose(arm_r, arm_l, +1, seed)
-        _arm(lay, x - 50 * f * s, y - 196 * s, pl[0], -f, 80 * s, 22 * s, SKIN, shade(dress, 1.05), bend=pl[1])
-        _arm(lay, x + 50 * f * s, y - 196 * s, pr[0], f, 80 * s, 22 * s, SKIN, shade(dress, 1.05), bend=pr[1])
+        _gl = 80 * s * (1.0 - 0.22 * sit)
+        _arm(lay, x - 50 * f * s, y - 196 * s, pl[0], -f, _gl, 22 * s, SKIN, shade(dress, 1.05), bend=pl[1])
+        _arm(lay, x + 50 * f * s, y - 196 * s, pr[0], f, _gl, 22 * s, SKIN, shade(dress, 1.05), bend=pr[1])
 
     lay.wobble(amp=1.3, seed=int(abs(x)) % 977 + 5)
+    cv.paste(lay, shadow=dict(dx=8, dy=14, blur=16, alpha=95) if shadow else None)
+    return lay
+
+
+MAN_ROBE = (58, 74, 100)
+MAN_VEST = (36, 46, 64)
+MAN_CAP = (96, 70, 48)
+MAN_BEARD = (188, 184, 174)
+
+
+def man(cv, x, y, s=1.0, arm_l=14, arm_r=14, expr="happy", flip=False,
+        shadow=True, robe=MAN_ROBE, vest=MAN_VEST, cap=MAN_CAP, beard=MAN_BEARD,
+        head_tilt=0.0, blink=False, look=0.0, talk=0.0, bob=0.0, skin=None,
+        age="elder", head=None, beard_len="long", scarf=None):
+    """head: None|"cap"|"turban"|"sailor"|"hair". A character must be told apart by
+    SILHOUETTE, not colour (parent rule, 2026-12-13): the headgear and the beard
+    length carry the identity, the palette only supports it."""
+    """A man: straight galabeya, shoulders wider than the waist, long sleeves to the
+    wrist, a dark cap or a banded turban, and (for the elder) one continuous beard."""
+    f = -1 if flip else 1
+    y = y - bob * s
+    SKIN_ = skin or SKIN
+    SKIN_D_ = shade(SKIN_, 0.84)
+    lay = Layer((x - 160 * s, y - 400 * s, x + 160 * s, y + 24 * s), cv.R, pad=34)
+
+    # legs / sandals
+    for sd in (-1, 1):
+        hx = x + sd * 24 * s
+        lay.capsule((hx, y - 92 * s), (hx + sd * 3 * s, y - 14 * s), 25 * s, SKIN_D_)
+        lay.ell((hx - 23 * s, y - 15 * s, hx + 25 * s, y + 6 * s), (78, 50, 33))
+
+    # galabeya: a rectangle from the shoulder down, shoulders wider than the waist
+    hem = y - (34 if age != "young" else 100) * s
+    SH, WA, HM = 54, 43, 48          # shoulder / waist / hem half-widths
+    lay.poly([(x - SH * s, y - 224 * s), (x + SH * s, y - 224 * s),
+              (x + HM * s, hem), (x - HM * s, hem)], robe)
+    lay.poly([(x - WA * s, y - 150 * s), (x + WA * s, y - 150 * s),
+              (x + HM * s, hem), (x - HM * s, hem)], shade(robe, 1.03))
+    lay.rr((x - HM * s, hem - 16 * s, x + HM * s, hem + 2 * s), 7 * s, shade(robe, 0.86))
+    # small dark V collar, never a big pale one
+    lay.poly([(x - 17 * s, y - 226 * s), (x + 17 * s, y - 226 * s),
+              (x, y - 188 * s)], shade(robe, 0.52))
+    lay.poly([(x - 17 * s, y - 226 * s), (x + 17 * s, y - 226 * s),
+              (x + 15 * s, y - 218 * s), (x - 15 * s, y - 218 * s)], shade(robe, 0.62))
+    _plk = min(y - 60 * s, hem - 4 * s)
+    lay.rr((x - 2 * s, y - 190 * s, x + 2 * s, _plk), 2 * s, shade(robe, 0.72))
+    if age != "young":
+        for sd in (-1, 1):
+            lay.poly([(x + sd * 26 * s, y - 224 * s), (x + sd * SH * s, y - 220 * s),
+                      (x + sd * (SH - 4) * s, y - 92 * s), (x + sd * 24 * s, y - 96 * s)], vest)
+    else:
+        for sd in (-1, 1):
+            lay.poly([(x + sd * 4 * s, y - 224 * s), (x + sd * 22 * s, y - 214 * s),
+                      (x + sd * 12 * s, y - 186 * s), (x + sd * 2 * s, y - 196 * s)],
+                     shade(robe, 0.82))
+
+    # arms: long sleeves to the wrist, then the hand
+    seed = x * 0.37 + y * 0.61 + s * 13.0
+    pl = _pose(arm_l, arm_r, -1, seed)
+    pr = _pose(arm_r, arm_l, +1, seed)
+    slv = shade(robe, 0.94)
+    _arm(lay, x - SH * f * s + 2 * s, y - 210 * s, pl[0], -f, 88 * s, 24 * s, SKIN_, slv,
+         sleeve_frac=0.99, bend=pl[1])
+    _arm(lay, x + SH * f * s - 2 * s, y - 210 * s, pr[0], f, 88 * s, 24 * s, SKIN_, slv,
+         sleeve_frac=0.99, bend=pr[1])
+
+    hy = y - 268 * s + head_tilt * 0.4 * s
+    # neck (a little wider than the woman's) + head
+    lay.rr((x - 19 * s, hy + 30 * s, x + 19 * s, y - 200 * s), 9 * s, SKIN_D_)
+    lay.ell((x - 52 * s, hy - 54 * s, x + 52 * s, hy + 56 * s), SKIN_)
+
+    head = head or ("cap" if age == "mid" else "hair")
+    if head == "turban":
+        # a wrapped turban must READ as wrapped (parent, 2026-12-13): crossing
+        # bands, a folded front edge and a tail down the back, not a striped cap.
+        lay.ell((x - 64 * s, hy - 100 * s, x + 64 * s, hy - 2 * s), (246, 243, 234))
+        lay.poly([(x - 66 * s, hy - 40 * s), (x - 58 * s, hy - 66 * s),
+                  (x + 60 * s, hy - 88 * s), (x + 64 * s, hy - 68 * s)],
+                 (228, 222, 208))
+        lay.poly([(x - 58 * s, hy - 84 * s), (x - 52 * s, hy - 92 * s),
+                  (x + 62 * s, hy - 52 * s), (x + 60 * s, hy - 44 * s)],
+                 (214, 208, 193))
+        lay.poly([(x - 44 * s, hy - 98 * s), (x - 40 * s, hy - 106 * s),
+                  (x + 18 * s, hy - 92 * s), (x + 16 * s, hy - 86 * s)],
+                 (222, 216, 202))
+        lay.rr((x - 58 * s, hy - 38 * s, x + 56 * s, hy - 18 * s), 9 * s, (233, 228, 215))
+        lay.poly([(x - 40 * s, hy - 34 * s), (x - 8 * s, hy - 34 * s),
+                  (x - 20 * s, hy - 12 * s), (x - 46 * s, hy - 16 * s)],
+                 (206, 199, 184))
+        lay.poly([(x + 46 * s, hy - 44 * s), (x + 66 * s, hy - 28 * s),
+                  (x + 58 * s, hy + 16 * s), (x + 42 * s, hy + 10 * s)],
+                 (238, 233, 221))
+    elif head == "sailor":
+        # sailor's flat cap: white crown with a dark band and a short peak
+        lay.ell((x - 56 * s, hy - 84 * s, x + 56 * s, hy - 18 * s), (240, 238, 230))
+        lay.rr((x - 58 * s, hy - 34 * s, x + 58 * s, hy - 18 * s), 8 * s, (44, 56, 78))
+        lay.ell((x - 62 * s, hy - 22 * s, x + 62 * s, hy - 10 * s), (32, 42, 60))
+    elif head == "cap":
+        # grey hair plus a dark cap over it (the shopkeeper)
+        lay.ell((x - 55 * s, hy - 58 * s, x + 55 * s, hy + 34 * s), shade(beard, 0.93))
+        lay.ell((x - 50 * s, hy - 38 * s, x + 50 * s, hy + 56 * s), SKIN_)
+        lay.ell((x - 44 * s, hy - 92 * s, x + 44 * s, hy - 30 * s), cap)
+        lay.rr((x - 48 * s, hy - 44 * s, x + 48 * s, hy - 28 * s), 8 * s, shade(cap, 0.84))
+    elif age == "elder":
+        # short grey hair hugging the skull, no hat at all
+        lay.ell((x - 55 * s, hy - 58 * s, x + 55 * s, hy + 34 * s), shade(beard, 0.93))
+        lay.ell((x - 50 * s, hy - 38 * s, x + 50 * s, hy + 56 * s), SKIN_)
+        lay.ell((x - 13 * s, hy - 46 * s, x + 13 * s, hy - 30 * s), shade(beard, 0.93))  # peak
+    elif age == "mid":
+        # small dark cap with a flat brim
+        lay.ell((x - 40 * s, hy - 78 * s, x + 40 * s, hy - 20 * s), cap)
+        lay.rr((x - 44 * s, hy - 34 * s, x + 44 * s, hy - 18 * s), 8 * s, shade(cap, 0.86))
+    else:
+        for i in range(7):
+            a = math.radians(-196 + i * 26)
+            hxp = x + math.cos(a) * 42 * s
+            hyp = hy + math.sin(a) * 42 * s - 8 * s
+            r = (24 - abs(i - 3) * 1.6) * s
+            lay.ell((hxp - r, hyp - r, hxp + r, hyp + r), (44, 33, 27))
+
+    if scarf:
+        lay.rr((x - 30 * s, y - 214 * s, x + 30 * s, y - 186 * s), 12 * s, scarf)
+        lay.poly([(x - 22 * s, y - 196 * s), (x - 6 * s, y - 196 * s),
+                  (x - 4 * s, y - 150 * s), (x - 18 * s, y - 152 * s)], shade(scarf, 0.86))
+
+    # beard: one continuous mass from ear to ear along the jaw (elder only)
+    if age == "elder" and beard_len == "short":
+        lay.poly([(x - 34 * s, hy + 16 * s), (x, hy + 24 * s), (x + 34 * s, hy + 16 * s),
+                  (x + 36 * s, hy + 34 * s), (x + 18 * s, hy + 44 * s), (x, hy + 47 * s),
+                  (x - 18 * s, hy + 44 * s), (x - 36 * s, hy + 34 * s)], beard)
+    elif age == "elder":
+        # one continuous grey beard hugging the jaw, ear to ear, mouth on the beard
+        lay.poly([(x - 36 * s, hy + 18 * s), (x - 20 * s, hy + 25 * s), (x, hy + 27 * s),
+                  (x + 20 * s, hy + 25 * s), (x + 36 * s, hy + 18 * s), (x + 40 * s, hy + 42 * s),
+                  (x + 24 * s, hy + 56 * s), (x, hy + 62 * s), (x - 24 * s, hy + 56 * s),
+                  (x - 40 * s, hy + 42 * s)], beard)
+
+    # face
+    _eyes(lay, x, hy + 4 * s, 21 * s, 20 * s, 21 * s, expr, pupil=8.0 * s, blink=blink, look=look, skin=SKIN_)
+    _brows(lay, x, hy - 14 * s, 21 * s, "calm",
+           colour=(96, 92, 86) if age == "elder" else (60, 48, 38), w=7)
+    if age == "elder":
+        for sd in (-1, 1):   # moustache: two lobes just above the lip
+            lay.ell((x + sd * 8 * s - 9 * s, hy + 23 * s, x + sd * 8 * s + 9 * s, hy + 33 * s),
+                    shade(beard, 0.84))
+    _mouth(lay, x, hy + 40 * s, expr, talk=talk)
+
+    lay.wobble(amp=1.2, seed=int(abs(x)) % 971 + 11)
     cv.paste(lay, shadow=dict(dx=8, dy=14, blur=16, alpha=95) if shadow else None)
     return lay
