@@ -163,8 +163,14 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
         # seated (parent, 2026-12-13): the skirt spreads on the sand, the knees come
         # forward toward the camera as two mounds, the shins are short, and the two
         # shoes are separate with a gap - one merged oval read as a single foot.
-        hem_w = 92 * s
-        lay.ell((x - 116 * s, y - 2 * s, x + 116 * s, y + 30 * s), (0, 0, 0, 62))
+        hem_w = 78 * s
+        # soft oval shadow: concentric rings so the edge fades out (parent, 2026-12-13)
+        sw, shh = 104 * s, 24 * s
+        shl = cv.layer((x - sw - 10, y - shh - 10, x + sw + 10, y + shh + 10))
+        for k, al in enumerate((24, 18, 14, 10, 7, 5)):
+            f = 1.0 - k * 0.11
+            shl.ell((x - sw * f, y - shh * f, x + sw * f, y + shh * f), (30, 21, 15, al))
+        cv.paste(shl)
         # the skirt spreads behind the knees and reaches the sand
         lay.poly([(x - 46 * s, by - 200 * s), (x + 46 * s, by - 200 * s),
                   (x + hem_w, y - 10 * s), (x - hem_w, y - 10 * s)], dress)
@@ -259,15 +265,23 @@ def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False,
     # dress
     if sit > 0.05:
         # seated: the dress spreads on the ground, two separate feet in front
-        lay.ell((x - 120 * s, y0 - 4 * s, x + 120 * s, y0 + 30 * s), (0, 0, 0, 66))
+        sw, shh = 108 * s, 24 * s
+        shl = cv.layer((x - sw - 10, y0 - shh - 10, x + sw + 10, y0 + shh + 10))
+        for k, al in enumerate((24, 18, 14, 10, 7, 5)):
+            f = 1.0 - k * 0.11
+            shl.ell((x - sw * f, y0 - shh * f, x + sw * f, y0 + shh * f), (30, 21, 15, al))
+        cv.paste(shl)
         lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
-                  (x + 92 * s, y0 - 2 * s), (x - 92 * s, y0 - 2 * s)], dress)
-        lay.rr((x - 92 * s, y0 - 16 * s, x + 92 * s, y0 + 2 * s), 9 * s, shade(dress, 0.88))
+                  (x + 86 * s, y0 - 34 * s), (x - 86 * s, y0 - 34 * s)], dress)
+        # the hem pools on the ground in a curve, like the boy's robe
+        lay.ell((x - 96 * s, y0 - 54 * s, x + 96 * s, y0 - 8 * s), dress)
+        lay.ell((x - 88 * s, y0 - 40 * s, x + 88 * s, y0 - 4 * s), shade(dress, 0.88))
         lay.poly([(x - 22 * s, y - 198 * s), (x + 22 * s, y - 198 * s),
                   (x + 40 * s, y0 - 60 * s), (x - 40 * s, y0 - 60 * s)], shade(dress, 1.14))
         for sd in (-1, 1):
-            lay.ell((x + sd * 26 * s - 19 * s, y0 - 16 * s,
-                     x + sd * 26 * s + 19 * s, y0 + 6 * s), (110, 84, 62))
+            kx = x + sd * 26 * s
+            lay.rr((kx - 18 * s, y0 - 2 * s, kx + 18 * s, y0 + 20 * s), 8 * s, (110, 84, 62))
+            lay.rr((kx - 18 * s, y0 + 11 * s, kx + 18 * s, y0 + 20 * s), 6 * s, (92, 68, 50))
     else:
         lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
                   (x + 88 * s, y - 40 * s), (x - 88 * s, y - 40 * s)], dress)
