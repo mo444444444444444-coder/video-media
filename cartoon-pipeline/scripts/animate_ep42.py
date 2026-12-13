@@ -16,6 +16,7 @@ R.pal=lambda name: ('#A1BDCF','#4B637C','#30252C') if name=='yusuf' else _base_p
 
 EP=Path('../episodes/ep42'); BUILD=EP/'build'
 CAPTIONS_PATH=EP/'captions.json'
+SIT_SCENES={1}  # caption says a character sits here; pose comes from the shared rig
 CAPTIONS=json.loads(CAPTIONS_PATH.read_text(encoding='utf-8'))
 assert len(CAPTIONS)==30 and all(len(CAPTIONS[f'{i:02}'])==2 for i in range(1,28))
 W,H,FPS=R.W,R.H,R.FPS
