@@ -117,7 +117,7 @@ def render(i,c,sig):
    name={'hagg':'vendor','umm':'maryam'}.get(name,name); x=v['x']*.53333; y=v['y']*.53333 - (16 if i in (16,18,20,24) else 0); s=v['s']*(.57 if len(actors)==1 else .51)*{'salim':1.0,'yusuf':0.95,'karim':0.90}.get(name,1.0)
    side=-1 if v.get('flip') else 1
    if len(actors)==2: side=1 if k==0 else -1
-   if i==8 and k==1: x+=4
+   if i==8 and k==1: x+=9
    if i in (1,12,14,15,16,18) and len(names)<3: x=min(399,max(191,x))
    x=min(451,max(125,x)); close=distance=='close' and k==0
    if close:s*=1.06
