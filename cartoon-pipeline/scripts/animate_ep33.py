@@ -117,13 +117,13 @@ def render(i,c,sig):
    name={'hagg':'vendor','umm':'maryam'}.get(name,name); x=v['x']*.53333; y=v['y']*.53333 - (16 if i in (16,18,20,24) else 0); s=v['s']*(.57 if len(actors)==1 else .51)*{'salim':1.0,'yusuf':0.95,'karim':0.90}.get(name,1.0)
    side=-1 if v.get('flip') else 1
    if len(actors)==2: side=1 if k==0 else -1
-   if i==8 and k==1: x+=14
+   if i==8 and k==1: x+=4
    if i in (1,12,14,15,16,18) and len(names)<3: x=min(399,max(191,x))
    x=min(451,max(125,x)); close=distance=='close' and k==0
    if close:s*=1.06
    sh=s
    if name=='granny':
-    s*=(1.10 if distance=='close' else 1.30); sh=s*(0.83 if distance=='close' else 0.70)
+    s*=(1.10 if distance=='close' else 1.55); sh=s*(0.83 if distance=='close' else 0.70)
    pv=POSES[(i*2+k*3)%len(POSES)]; start,first,peak,settle=pv
    if i in (7,8,20,22,23,27) and k==0:start+=36; first+=21; peak=min(146,peak+32)
    if i in (9,11,17) and k==0:peak+=26
@@ -203,20 +203,20 @@ def render(i,c,sig):
   if actor_bounds:
    ax,ay,bx,by=actor_bounds
    if holder is not None: ax=min(ax,x-27);bx=max(bx,x+(61 if i in (24,25) else 31));by=max(by,y+35)
-   hlo=max(0,bx-.935*W/z);hhi=min(W-rw,ax-.065*W/z)
-   vlo=max(0,by-.72*H/z);vhi=min(H-rh,ay-.10*H/z)
+   hlo=max(0,bx-.945*W/z);hhi=min(W-rw,ax-.055*W/z)
+   vlo=max(0,by-.72*H/z);vhi=min(H-rh,ay-.09*H/z)
    assert hlo<=hhi and vlo<=vhi,(i,j,actor_bounds,(hlo,hhi,vlo,vhi))
    xx=min(hhi,max(hlo,xx)); yy=min(vhi,max(vlo,yy))
-   av=((ax-xx)*z,(ay-yy)*z,(bx-xx)*z,(by-yy)*z); assert av[0]>=W*.06 and av[1]>=H*.06 and av[2]<=W*.94 and av[3]<807,(i,j,av)
+   av=((ax-xx)*z,(ay-yy)*z,(bx-xx)*z,(by-yy)*z); assert av[0]>=W*.05 and av[1]>=H*.05 and av[2]<=W*.95 and av[3]<807,(i,j,av)
   frame=frame.transform((W,H),Image.Transform.EXTENT,(xx,yy,xx+rw,yy+rh),Image.Resampling.BILINEAR)
   frame=frame.convert('RGB')
   BIRD_PROP={8:'perch',9:'perch',11:'perch',13:'perch',14:'fly',16:'perch',17:'basket'}
   if i in BIRD_PROP:
    bd=ImageDraw.Draw(frame); mode=BIRD_PROP[i]
    if mode=='basket':
-    BP.bird(bd,418,672,2.0,'basket'); BP.basket(bd,418,706,200,66)
+    BP.bird(bd,404,682,1.55,'basket'); BP.basket(bd,404,714,180,60)
    elif mode=='fly':
-    BP.bird(bd,330,412+11*math.sin(t*2.4),2.4,'fly')
+    BP.bird(bd,352,336+9*math.sin(t*2.4),1.2,'fly')
    else:
     bd.line((26,410,268,352),fill='#5B3E2A',width=11)
     bd.ellipse((60,372,116,404),fill='#5E7C4A')
