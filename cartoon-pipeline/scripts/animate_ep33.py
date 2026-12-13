@@ -17,7 +17,7 @@ R.pal=lambda name: {'yusuf':('#C6D2DC','#5E6C7A','#34281E'),'salim':('#FFE8C9','
 
 EP=Path('../episodes/ep33'); BUILD=EP/'build-motion'
 CAPTIONS_PATH=EP/'captions.json'
-HIDE_SCENES={1}  # «فَخافَ واختَبَأ تَحتَ الغِطاء»: needs the blanket prop drawn, not a sitting pose
+BLANKET_SCENES={1}  # scene 02 «فَخافَ واختَبَأ تَحتَ الغِطاء»: the blanket must be drawn over him; nothing is removed
 CAPTIONS=json.loads(CAPTIONS_PATH.read_text(encoding='utf-8'))
 assert len(CAPTIONS)==30 and all(1<=len(CAPTIONS[f'{i:02}'])<=2 for i in range(1,28))
 W,H,FPS=R.W,R.H,R.FPS
