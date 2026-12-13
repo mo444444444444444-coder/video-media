@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep23",
+  "slug": "al_amana",
+  "title": "الأَمانَةُ كَنزٌ لا يَصدَأ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الأَمانَة",
+  "moral": "الأَمانَةُ كَنزٌ لا يَصدَأ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في سوقِ القَريَة، كانَ سَليمٌ يَمشي مَعَ جَدَّتِه.",
+   "caption": "في سوقِ القَريَة،\\Nكانَ سَليمٌ يَمشي مَعَ جَدَّتِه.",
+   "cap_short": "في سوقِ القَريَة"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَوَجَدَ سَليمٌ عَلى الأَرضِ كيسًا صَغيرًا.",
+   "caption": "فَوَجَدَ سَليمٌ عَلى الأَرضِ كيسًا صَغيرًا.",
+   "cap_short": "فَوَجَدَ سَليمٌ عَلى\\Nالأَرضِ كيسًا"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَتَحَ الكيسَ، فَوَجَدَ فيهِ دَنانيرَ كَثيرَة.",
+   "caption": "فَتَحَ الكيسَ،\\Nفَوَجَدَ فيهِ دَنانيرَ كَثيرَة.",
+   "cap_short": "فَتَحَ الكيسَ"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: سَأَشتَري بِها كُرَةً وَحَلوَى.",
+   "caption": "فَقالَ: سَأَشتَري بِها كُرَةً وَحَلوَى.",
+   "cap_short": "فَقالَ"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: الكيسُ لِغَيرِنا، والأَمانَةُ أَولى.",
+   "caption": "فَقالَتِ الجَدَّة: الكيسُ لِغَيرِنا،\\Nوالأَمانَةُ أَولى.",
+   "cap_short": "فَقالَتِ الجَدَّة:\\Nالكيسُ لِغَيرِنا"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: لَكِن أَحَدًا لَم يَرَنا.",
+   "caption": "فَقالَ سَليم: لَكِن أَحَدًا لَم يَرَنا.",
+   "cap_short": "فَقالَ سَليم"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَت: اللهُ يَرى، والأَمانَةُ لا تَحتاجُ شُهودًا.",
+   "caption": "فَقالَت: اللهُ يَرى،\\Nوالأَمانَةُ لا تَحتاجُ شُهودًا.",
+   "cap_short": "فَقالَت: اللهُ يَرى"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَسَكَتَ سَليمٌ، ونَظَرَ إِلى الكيسِ في يَدِه.",
+   "caption": "فَسَكَتَ سَليمٌ،\\Nونَظَرَ إِلى الكيسِ في يَدِه.",
+   "cap_short": "فَسَكَتَ سَليمٌ"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ قال: وماذا نَفعَل؟",
+   "caption": "ثُمَّ قال: وماذا نَفعَل؟",
+   "cap_short": "ثُمَّ قال"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت: نَبحَثُ عَن صاحِبِه في السوق.",
+   "caption": "فَقالَت: نَبحَثُ عَن صاحِبِه في السوق.",
+   "cap_short": "فَقالَت"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَطافا عَلى البَائِعِينَ يَسأَلان.",
+   "caption": "فَطافا عَلى البَائِعِينَ يَسأَلان.",
+   "cap_short": "فَطافا عَلى\\Nالبَائِعِينَ"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ بَائِعُ الفاكِهَة: رَأَيتُ رَجُلًا يَبحَثُ عَن كيس.",
+   "caption": "فَقالَ بَائِعُ الفاكِهَة: رَأَيتُ رَجُلًا يَبحَثُ عَن كيس.",
+   "cap_short": "فَقالَ بَائِعُ\\Nالفاكِهَة"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَجَدا رَجُلًا قَلِقًا عِندَ دُكّانِ القُماش.",
+   "caption": "فَوَجَدا رَجُلًا قَلِقًا عِندَ دُكّانِ القُماش.",
+   "cap_short": "فَوَجَدا رَجُلًا\\Nقَلِقًا عِندَ"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: يا عَمّ، أَهذا كيسُك؟",
+   "caption": "فَقالَ سَليم: يا عَمّ،\\Nأَهذا كيسُك؟",
+   "cap_short": "فَقالَ سَليم: يا\\Nعَمّ"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَنَظَرَ الرَّجُلُ فيهِ، وقالَ: هو هو، فيهِ دَنانيرُ يَومِ العَمَل.",
+   "caption": "فَنَظَرَ الرَّجُلُ فيهِ، وقالَ: هو هو،\\Nفيهِ دَنانيرُ يَومِ العَمَل.",
+   "cap_short": "فَنَظَرَ الرَّجُلُ\\Nفيهِ"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: بارَكَ اللهُ فيك، كُنتُ خائِفًا جِدًّا.",
+   "caption": "فَقالَ: بارَكَ اللهُ فيك،\\Nكُنتُ خائِفًا جِدًّا.",
+   "cap_short": "فَقالَ: بارَكَ اللهُ\\Nفيك"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: وَجَدتُه عَلى الأَرض.",
+   "caption": "فَقالَ سَليم: وَجَدتُه عَلى الأَرض.",
+   "cap_short": "فَقالَ سَليم"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَأَعطاهُ الرَّجُلُ دينارًا، فَرَدَّهُ سَليمٌ بِأَدَب.",
+   "caption": "فَأَعطاهُ الرَّجُلُ دينارًا،\\Nفَرَدَّهُ سَليمٌ بِأَدَب.",
+   "cap_short": "فَأَعطاهُ الرَّجُلُ\\Nدينارًا"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الرَّجُل: خُذهُ، أَنتَ تَستَحِقُّه.",
+   "caption": "فَقالَ الرَّجُل: خُذهُ،\\Nأَنتَ تَستَحِقُّه.",
+   "cap_short": "فَقالَ الرَّجُل:\\Nخُذهُ"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: الأَمانَةُ أَغنَى مِن كُلِّ دينار.",
+   "caption": "فَقالَتِ الجَدَّة: الأَمانَةُ أَغنَى مِن كُلِّ دينار.",
+   "cap_short": "فَقالَتِ الجَدَّة"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَشَكَرَ الرَّجُلُ الجَدَّةَ أَمامَ النّاس.",
+   "caption": "فَشَكَرَ الرَّجُلُ الجَدَّةَ أَمامَ النّاس.",
+   "cap_short": "فَشَكَرَ الرَّجُلُ\\Nالجَدَّةَ أَمامَ"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الكُتّاب، حَكى سَليمٌ الحِكايَةَ لِأَصدِقائِه.",
+   "caption": "في الكُتّاب،\\Nحَكى سَليمٌ الحِكايَةَ لِأَصدِقائِه.",
+   "cap_short": "في الكُتّاب"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ يوسُف: لَو أَخَذتُ الكيسَ لَاشتَرَيتُ كُرَة.",
+   "caption": "فَقالَ يوسُف: لَو أَخَذتُ الكيسَ لَاشتَرَيتُ كُرَة.",
+   "cap_short": "فَقالَ يوسُف"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: ولَكِنَّكَ كُنتَ سَتَخافُ كُلَّ يَوم.",
+   "caption": "فَقالَ سَليم: ولَكِنَّكَ كُنتَ سَتَخافُ كُلَّ يَوم.",
+   "cap_short": "فَقالَ سَليم"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَضَحِكَ الأَولاد، وقالَ كَريم: الأَمانَةُ راحَةٌ لِلقَلب.",
+   "caption": "فَضَحِكَ الأَولاد،\\Nوقالَ كَريم: الأَمانَةُ راحَةٌ لِلقَلب.",
+   "cap_short": "فَضَحِكَ الأَولاد"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وفي المَساء، نامَ سَليمٌ قَريرَ العَين.",
+   "caption": "وفي المَساء،\\Nنامَ سَليمٌ قَريرَ العَين.",
+   "cap_short": "وفي المَساء"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ لِجَدَّتِه: الأَمانَةُ كَنزٌ لا يَصدَأ.",
+   "caption": "وقالَ لِجَدَّتِه: الأَمانَةُ كَنزٌ لا يَصدَأ.",
+   "cap_short": "وقالَ لِجَدَّتِه"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep23_s01.mp3",
+   "audio/ep23_s02.mp3",
+   "audio/ep23_s03.mp3",
+   "audio/ep23_s04.mp3",
+   "audio/ep23_s05.mp3",
+   "audio/ep23_s06.mp3",
+   "audio/ep23_s07.mp3",
+   "audio/ep23_s08.mp3",
+   "audio/ep23_s09.mp3",
+   "audio/ep23_s10.mp3",
+   "audio/ep23_s11.mp3",
+   "audio/ep23_s12.mp3",
+   "audio/ep23_s13.mp3",
+   "audio/ep23_s14.mp3",
+   "audio/ep23_s15.mp3",
+   "audio/ep23_s16.mp3",
+   "audio/ep23_s17.mp3",
+   "audio/ep23_s18.mp3",
+   "audio/ep23_s19.mp3",
+   "audio/ep23_s20.mp3",
+   "audio/ep23_s21.mp3",
+   "audio/ep23_s22.mp3",
+   "audio/ep23_s23.mp3",
+   "audio/ep23_s24.mp3",
+   "audio/ep23_s25.mp3",
+   "audio/ep23_s26.mp3",
+   "audio/ep23_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

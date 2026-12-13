@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep36",
+  "slug": "al_hudou",
+  "title": "الهُدوءُ أَقوى مِنَ الغَضَب",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الغَضَب",
+  "moral": "الهُدوءُ أَقوى مِنَ الغَضَب",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "بَنى سَليمٌ بُرجًا مِنَ الخَشَب.",
+   "caption": "بَنى سَليمٌ بُرجًا مِنَ الخَشَب.",
+   "cap_short": "بُرجٌ مِنَ الخَشَب"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "فَجاءَ كَريمٌ يَجري فَوَقَعَ البُرج.",
+   "caption": "فَجاءَ كَريمٌ يَجري فَوَقَعَ البُرج.",
+   "cap_short": "وَقَعَ البُرج"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "فَغَضِبَ سَليمٌ وصاحَ.",
+   "caption": "فَغَضِبَ سَليمٌ وصاحَ.",
+   "cap_short": "غَضِبَ وصاح"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "فَقالَ كَريم: لَم أَقصِد.",
+   "caption": "فَقالَ كَريم: لَم أَقصِد.",
+   "cap_short": "لَم أَقصِد"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "فَقالَ سَليم: اِذهَب مِن هُنا!",
+   "caption": "فَقالَ سَليم: اِذهَب مِن هُنا!",
+   "cap_short": "اِذهَب مِن هُنا!"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "فَجَلَسَ كَريمٌ حَزينًا.",
+   "caption": "فَجَلَسَ كَريمٌ حَزينًا.",
+   "cap_short": "جَلَسَ حَزينًا"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "فَجاءَتِ الجَدَّةُ وسَأَلَت.",
+   "caption": "فَجاءَتِ الجَدَّةُ وسَأَلَت.",
+   "cap_short": "جاءَتِ الجَدَّة"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "فَقالَت: الغَضَبُ يَكسِرُ أَكثَرَ مِنَ البُرج.",
+   "caption": "فَقالَت: الغَضَبُ يَكسِرُ أَكثَرَ مِنَ البُرج.",
+   "cap_short": "الغَضَبُ يَكسِر"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: هُوَ الَّذي كَسَرَ بُرجي.",
+   "caption": "فَقالَ سَليم: هُوَ الَّذي كَسَرَ بُرجي.",
+   "cap_short": "هُوَ كَسَرَ بُرجي"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "فَقالَت: خُذ نَفَسًا واحِدًا.",
+   "caption": "فَقالَت: خُذ نَفَسًا واحِدًا.",
+   "cap_short": "خُذ نَفَسًا واحِدًا"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "فَأَخَذَ سَليمٌ نَفَسًا.",
+   "caption": "فَأَخَذَ سَليمٌ نَفَسًا.",
+   "cap_short": "أَخَذَ نَفَسًا"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "ثُمَّ قالَ: أَنا آسِف، صَحتُ عَلَيك.",
+   "caption": "ثُمَّ قالَ: أَنا آسِف،\\Nصَحتُ عَلَيك.",
+   "cap_short": "أَنا آسِف"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "فَقالَ كَريم: وأَنا آسِف، سَأُساعِدُك.",
+   "caption": "فَقالَ كَريم: وأَنا آسِف،\\Nسَأُساعِدُك.",
+   "cap_short": "وأَنا آسِف"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "فَبَنَيا البُرجَ مَعًا.",
+   "caption": "فَبَنَيا البُرجَ مَعًا.",
+   "cap_short": "بَنَيا البُرجَ مَعًا"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "فَصارَ أَعلَى مِنَ الأَوَّل.",
+   "caption": "فَصارَ أَعلَى مِنَ الأَوَّل.",
+   "cap_short": "أَعلَى مِنَ الأَوَّل"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "في الكُتّاب، حَكى سَليمٌ ما حَدَث.",
+   "caption": "في الكُتّاب،\\Nحَكى سَليمٌ ما حَدَث.",
+   "cap_short": "حَكى ما حَدَث"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "فَقالَ المُعَلِّم: الغَضَبُ نارٌ صَغيرَة.",
+   "caption": "فَقالَ المُعَلِّم: الغَضَبُ نارٌ صَغيرَة.",
+   "cap_short": "الغَضَبُ نارٌ صَغيرَة"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "فَقالَ يوسُف: وأَنا أَغضَبُ سَريعًا.",
+   "caption": "فَقالَ يوسُف: وأَنا أَغضَبُ سَريعًا.",
+   "cap_short": "أَغضَبُ سَريعًا"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "فَقالَ المُعَلِّم: عُدَّ إِلى ثَلاثَة.",
+   "caption": "فَقالَ المُعَلِّم: عُدَّ إِلى ثَلاثَة.",
+   "cap_short": "عُدَّ إِلى ثَلاثَة"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "فَعَدَّ الأَولادُ مَعًا: واحِد، اِثنان، ثَلاثَة.",
+   "caption": "فَعَدَّ الأَولادُ مَعًا: واحِد،\\Nاِثنان، ثَلاثَة.",
+   "cap_short": "واحِد، اِثنان، ثَلاثَة"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "وفي السوق، رَأى سَليمٌ رَجُلًا يَصيح.",
+   "caption": "وفي السوق،\\Nرَأى سَليمٌ رَجُلًا يَصيح.",
+   "cap_short": "رَجُلٌ يَصيح"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "فَقالَ لَهُ بِهُدوء: اِهدَأ يا عَمّ.",
+   "caption": "فَقالَ لَهُ بِهُدوء: اِهدَأ يا عَمّ.",
+   "cap_short": "اِهدَأ يا عَمّ"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "فَسَكَتَ الرَّجُلُ ونَظَرَ إِلَيه.",
+   "caption": "فَسَكَتَ الرَّجُلُ ونَظَرَ إِلَيه.",
+   "cap_short": "سَكَتَ ونَظَر"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "فَقالَ: كَلامُكَ صَحيح.",
+   "caption": "فَقالَ: كَلامُكَ صَحيح.",
+   "cap_short": "كَلامُكَ صَحيح"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "فَضَحِكَ النّاسُ وساعَدوه.",
+   "caption": "فَضَحِكَ النّاسُ وساعَدوه.",
+   "cap_short": "ساعَدَهُ النّاس"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "وفي المَساء، قالَتِ الجَدَّة: الهُدوءُ أَقوى.",
+   "caption": "وفي المَساء،\\Nقالَتِ الجَدَّة: الهُدوءُ أَقوى.",
+   "cap_short": "الهُدوءُ أَقوى"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "وقالَ سَليم: مَن ضَبَطَ نَفسَه رَبِح.",
+   "caption": "وقالَ سَليم: مَن ضَبَطَ نَفسَه رَبِح.",
+   "cap_short": "مَن ضَبَطَ نَفسَه\\Nرَبِح"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep36_s01.mp3",
+   "audio/ep36_s02.mp3",
+   "audio/ep36_s03.mp3",
+   "audio/ep36_s04.mp3",
+   "audio/ep36_s05.mp3",
+   "audio/ep36_s06.mp3",
+   "audio/ep36_s07.mp3",
+   "audio/ep36_s08.mp3",
+   "audio/ep36_s09.mp3",
+   "audio/ep36_s10.mp3",
+   "audio/ep36_s11.mp3",
+   "audio/ep36_s12.mp3",
+   "audio/ep36_s13.mp3",
+   "audio/ep36_s14.mp3",
+   "audio/ep36_s15.mp3",
+   "audio/ep36_s16.mp3",
+   "audio/ep36_s17.mp3",
+   "audio/ep36_s18.mp3",
+   "audio/ep36_s19.mp3",
+   "audio/ep36_s20.mp3",
+   "audio/ep36_s21.mp3",
+   "audio/ep36_s22.mp3",
+   "audio/ep36_s23.mp3",
+   "audio/ep36_s24.mp3",
+   "audio/ep36_s25.mp3",
+   "audio/ep36_s26.mp3",
+   "audio/ep36_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

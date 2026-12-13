@@ -1,0 +1,299 @@
+{
+ "episode": {
+  "id": "ep42",
+  "slug": "sawt_almatar",
+  "title": "صَوْتُ الْمَطَرِ",
+  "series": "حكايات القرية",
+  "subtitle": "حِكَايَةٌ عَنِ التَّعَاوُنِ",
+  "moral": "لِكُلِّ قَطْرَةٍ طَرِيقٌ وَلِكُلِّ يَدٍ دَوْرٌ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "rain_amber",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "تَجَمَّعَتِ الْغُيُومُ فَوْقَ الْحُقُولِ.",
+   "caption": "تَجَمَّعَتِ الْغُيُومُ فَوْقَ الْحُقُولِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "جَلَسَ يُوسُفُ تَحْتَ سَقْفِ الْمَخْزَنِ.",
+   "caption": "جَلَسَ يُوسُفُ تَحْتَ سَقْفِ الْمَخْزَنِ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "سَمِعَتْ مَرْيَمُ صَوْتَ الْمَطَرِ.",
+   "caption": "سَمِعَتْ مَرْيَمُ صَوْتَ الْمَطَرِ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "تَسَاقَطَتْ قَطَرَاتُ الْمَاءِ مِنَ السَّقْفِ.",
+   "caption": "تَسَاقَطَتْ قَطَرَاتُ الْمَاءِ مِنَ السَّقْفِ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "قَالَتْ مَرْيَمُ: هَلْ نَجْمَعُ هَذَا الْمَاءَ؟",
+   "caption": "قَالَتْ مَرْيَمُ: هَلْ نَجْمَعُ هَذَا الْمَاءَ؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "جَاءَ يُوسُفُ بِإِنَاءٍ صَغِيرٍ.",
+   "caption": "جَاءَ يُوسُفُ بِإِنَاءٍ صَغِيرٍ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "وَضَعَهُ تَحْتَ الْقَطَرَاتِ.",
+   "caption": "وَضَعَهُ تَحْتَ الْقَطَرَاتِ."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "امْتَلَأَ الْإِنَاءُ وَفَاضَ.",
+   "caption": "امْتَلَأَ الْإِنَاءُ وَفَاضَ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "قَالَ يُوسُفُ: نَحْتَاجُ إِلَى إِنَاءٍ أَكْبَرَ.",
+   "caption": "قَالَ يُوسُفُ: نَحْتَاجُ إِلَى إِنَاءٍ أَكْبَرَ."
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "أَحْضَرَتِ الْجَدَّةُ جَرَّةً فَارِغَةً.",
+   "caption": "أَحْضَرَتِ الْجَدَّةُ جَرَّةً فَارِغَةً."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "وَضَعُوهَا قُرْبَ الْجِدَارِ.",
+   "caption": "وَضَعُوهَا قُرْبَ الْجِدَارِ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "لَكِنَّ الْقَطَرَاتِ سَقَطَتْ بَعِيدًا عَنْهَا.",
+   "caption": "لَكِنَّ الْقَطَرَاتِ سَقَطَتْ بَعِيدًا عَنْهَا."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "لَاحَظَتْ مَرْيَمُ لَوْحًا مَائِلًا.",
+   "caption": "لَاحَظَتْ مَرْيَمُ لَوْحًا مَائِلًا."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "قَالَتْ: لِنَضَعِ اللَّوْحَ فَوْقَ الْجَرَّةِ.",
+   "caption": "قَالَتْ: لِنَضَعِ اللَّوْحَ فَوْقَ الْجَرَّةِ."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "أَمْسَكَ يُوسُفُ بِطَرَفِ اللَّوْحِ.",
+   "caption": "أَمْسَكَ يُوسُفُ بِطَرَفِ اللَّوْحِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "رَفَعَتْ مَرْيَمُ طَرَفَهُ الْآخَرَ.",
+   "caption": "رَفَعَتْ مَرْيَمُ طَرَفَهُ الْآخَرَ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "جَرَى الْمَاءُ فَوْقَ اللَّوْحِ إِلَى الْجَرَّةِ.",
+   "caption": "جَرَى الْمَاءُ فَوْقَ اللَّوْحِ إِلَى الْجَرَّةِ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "قَالَتِ الْجَدَّةُ: هَكَذَا وَجَدَ الْمَاءُ طَرِيقَهُ.",
+   "caption": "قَالَتِ الْجَدَّةُ: هَكَذَا وَجَدَ الْمَاءُ طَرِيقَهُ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "هَدَأَ الْمَطَرُ وَظَهَرَ ضَوْءُ الشَّمْسِ.",
+   "caption": "هَدَأَ الْمَطَرُ وَظَهَرَ ضَوْءُ الشَّمْسِ."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "حَمَلَتِ الْجَدَّةُ الْجَرَّةَ إِلَى الْبُسْتَانِ.",
+   "caption": "حَمَلَتِ الْجَدَّةُ الْجَرَّةَ إِلَى الْبُسْتَانِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "مَلَأَ يُوسُفُ إِنَاءَهُ مِنَ الْجَرَّةِ.",
+   "caption": "مَلَأَ يُوسُفُ إِنَاءَهُ مِنَ الْجَرَّةِ."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "سَقَتْ مَرْيَمُ شَتْلَةً صَغِيرَةً.",
+   "caption": "سَقَتْ مَرْيَمُ شَتْلَةً صَغِيرَةً."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "سَقَى يُوسُفُ شَتْلَةً أُخْرَى.",
+   "caption": "سَقَى يُوسُفُ شَتْلَةً أُخْرَى."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "رَأَوْا قَطْرَةً تَلْمَعُ فَوْقَ وَرَقَةٍ.",
+   "caption": "رَأَوْا قَطْرَةً تَلْمَعُ فَوْقَ وَرَقَةٍ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "قَالَ يُوسُفُ: الْمَاءُ الْقَلِيلُ يَكْفِي شَتْلَتَيْنِ.",
+   "caption": "قَالَ يُوسُفُ: الْمَاءُ الْقَلِيلُ يَكْفِي شَتْلَتَيْنِ."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "غَطَّتِ الْجَدَّةُ الْجَرَّةَ لِلْغَدِ.",
+   "caption": "غَطَّتِ الْجَدَّةُ الْجَرَّةَ لِلْغَدِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "عَادُوا وَهُمْ يَسْتَمِعُونَ إِلَى آخِرِ قَطْرَةٍ.",
+   "caption": "عَادُوا وَهُمْ يَسْتَمِعُونَ إِلَى آخِرِ قَطْرَةٍ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep42_s01.mp3",
+   "audio/ep42_s02.mp3",
+   "audio/ep42_s03.mp3",
+   "audio/ep42_s04.mp3",
+   "audio/ep42_s05.mp3",
+   "audio/ep42_s06.mp3",
+   "audio/ep42_s07.mp3",
+   "audio/ep42_s08.mp3",
+   "audio/ep42_s09.mp3",
+   "audio/ep42_s10.mp3",
+   "audio/ep42_s11.mp3",
+   "audio/ep42_s12.mp3",
+   "audio/ep42_s13.mp3",
+   "audio/ep42_s14.mp3",
+   "audio/ep42_s15.mp3",
+   "audio/ep42_s16.mp3",
+   "audio/ep42_s17.mp3",
+   "audio/ep42_s18.mp3",
+   "audio/ep42_s19.mp3",
+   "audio/ep42_s20.mp3",
+   "audio/ep42_s21.mp3",
+   "audio/ep42_s22.mp3",
+   "audio/ep42_s23.mp3",
+   "audio/ep42_s24.mp3",
+   "audio/ep42_s25.mp3",
+   "audio/ep42_s26.mp3",
+   "audio/ep42_s27.mp3"
+  ]
+ }
+}

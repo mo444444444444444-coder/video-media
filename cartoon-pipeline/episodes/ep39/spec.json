@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep39",
+  "slug": "saaid_nafsak",
+  "title": "ساعِد نَفسَك",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الاعتماد",
+  "moral": "ساعِد نَفسَك",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "نادى سَليمٌ جَدَّتَه مِنَ الغُرفَة.",
+   "caption": "نادى سَليمٌ جَدَّتَه مِنَ الغُرفَة.",
+   "cap_short": "نادى سَليمٌ\\Nجَدَّتَهُ"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "فَقالَ: أَحضِري لي الماء.",
+   "caption": "فَقالَ: أَحضِري لي الماء.",
+   "cap_short": "أَحضِري لي\\Nكوبَ ماءٍ"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "فَجاءَتِ الجَدَّةُ بِالكوب.",
+   "caption": "فَجاءَتِ الجَدَّةُ بِالكوب.",
+   "cap_short": "جاءَتِ الجَدَّةُ\\Nبِالكوبِ"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "في الغَد، نادى: أَحضِري حِذائي.",
+   "caption": "في الغَد،\\Nنادى: أَحضِري حِذائي.",
+   "cap_short": "يا جَدَّتي،\\Nأَحضِري حِذائي"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "فَجاءَت بِه الجَدَّة.",
+   "caption": "فَجاءَت بِه الجَدَّة.",
+   "cap_short": "أَحضَرَتِ الجَدَّةُ\\Nالحِذاءَ"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "ثُمَّ نادى: أَغلِقي الشُّبّاك.",
+   "caption": "ثُمَّ نادى: أَغلِقي الشُّبّاك.",
+   "cap_short": "يا جَدَّتي،\\Nأَغلِقي الشُّبّاكَ"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "فَتَوَقَّفَتِ الجَدَّةُ وسَأَلَت.",
+   "caption": "فَتَوَقَّفَتِ الجَدَّةُ وسَأَلَت.",
+   "cap_short": "تَوَقَّفَتِ الجَدَّةُ\\Nوَسَأَلَتْ"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "فَقالَت: أَنتَ تَستَطيع.",
+   "caption": "فَقالَت: أَنتَ تَستَطيع.",
+   "cap_short": "يا سَليمُ،\\Nأَنتَ تَستَطيعُ"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "فَقالَ سَليم: لَكِنَّكِ أَسرَع.",
+   "caption": "فَقالَ سَليم: لَكِنَّكِ أَسرَع.",
+   "cap_short": "لَكِنَّكِ يا جَدَّتي\\Nتَفعَلينَها أَسرَعَ"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "فَقالَت: سَأُعَلِّمُك.",
+   "caption": "فَقالَت: سَأُعَلِّمُك.",
+   "cap_short": "تَعالَ يا سَليمُ\\Nسَأُعَلِّمُكَ"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "فَأَخَذَ سَليمٌ الكوبَ بِنَفسِه.",
+   "caption": "فَأَخَذَ سَليمٌ الكوبَ بِنَفسِه.",
+   "cap_short": "أَخَذَ الكوبَ\\Nبِنَفسِهِ"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "وَمَلأَهُ مِنَ الجَرَّة.",
+   "caption": "وَمَلأَهُ مِنَ الجَرَّة.",
+   "cap_short": "مَلأَ الكوبَ\\Nمِنَ الجَرَّةِ"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "فَوَقَعَ قَليلٌ عَلى الأَرض.",
+   "caption": "فَوَقَعَ قَليلٌ عَلى الأَرض.",
+   "cap_short": "اِنسَكَبَ الماءُ\\Nعَلى الأَرضِ"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "فَقالَ: أَنا لا أَعرِف.",
+   "caption": "فَقالَ: أَنا لا أَعرِف.",
+   "cap_short": "يا جَدَّتي،\\Nأَنا لا أَعرِفُ"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "فَقالَت: جَرِّب مَرَّةً أُخرى.",
+   "caption": "فَقالَت: جَرِّب مَرَّةً أُخرى.",
+   "cap_short": "لا بَأسَ\\Nجَرِّبْ مَرَّةً أُخرى"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "فَجَرَّبَ، وَلَم يَقَع شَيء.",
+   "caption": "فَجَرَّبَ،\\Nوَلَم يَقَع شَيء.",
+   "cap_short": "جَرَّبَ ثانِيَةً\\Nوَلَم يَنسَكِبْ شَيءٌ"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "فَفَرِحَ فَرَحًا كَبيرًا.",
+   "caption": "فَفَرِحَ فَرَحًا كَبيرًا.",
+   "cap_short": "فَرِحَ سَليمٌ\\Nفَرَحًا كَبيرًا"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "في الغَد، لَبِسَ حِذاءَه وَحدَه.",
+   "caption": "في الغَد،\\Nلَبِسَ حِذاءَه وَحدَه.",
+   "cap_short": "لَبِسَ حِذاءَهُ\\Nبِنَفسِهِ"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "وَرَتَّبَ فِراشَه.",
+   "caption": "وَرَتَّبَ فِراشَه.",
+   "cap_short": "رَتَّبَ فِراشَهُ\\Nبِنَفسِهِ"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "فَقالَتِ الجَدَّة: أَحسَنتَ.",
+   "caption": "فَقالَتِ الجَدَّة: أَحسَنتَ.",
+   "cap_short": "أَحسَنتَ\\Nيا سَليمُ"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "في الكُتّاب، نَسِيَ يوسُفُ كِتابَه.",
+   "caption": "في الكُتّاب،\\Nنَسِيَ يوسُفُ كِتابَه.",
+   "cap_short": "نَسِيَ يوسُفُ\\Nكِتابَهُ"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: أَنا أُساعِدُك.",
+   "caption": "فَقالَ سَليم: أَنا أُساعِدُك.",
+   "cap_short": "يا يوسُفُ،\\Nأَنا أُساعِدُكَ"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "فَأَحضَرَ لَهُ كِتابًا.",
+   "caption": "فَأَحضَرَ لَهُ كِتابًا.",
+   "cap_short": "أَحضَرَ سَليمٌ\\Nكِتابًا لِيوسُفَ"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "فَقالَ المُعَلِّم: مَن ساعَدَ نَفسَه ساعَدَ غَيرَه.",
+   "caption": "فَقالَ المُعَلِّم: مَن ساعَدَ نَفسَه ساعَدَ غَيرَه.",
+   "cap_short": "مَن ساعَدَ نَفسَهُ\\Nساعَدَ غَيرَهُ"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "وفي المَساء، تَحَدَّثَ سَليمٌ مَعَ الجَدَّة.",
+   "caption": "وفي المَساء، تَحَدَّثَ سَليمٌ مَعَ الجَدَّة.",
+   "cap_short": "جَلَسَ سَليمٌ\\Nمَعَ جَدَّتِهِ"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "فَقالَت: صِرتَ كَبيرًا يا سَليم.",
+   "caption": "فَقالَت: صِرتَ كَبيرًا يا سَليم.",
+   "cap_short": "صِرتَ كَبيرًا\\Nيا سَليمُ"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "وقالَ سَليم: ساعِد نَفسَك.",
+   "caption": "وقالَ سَليم: ساعِد نَفسَك.",
+   "cap_short": "ساعِدْ نَفسَكَ\\Nتُساعِدْ غَيرَكَ"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep39_s01.mp3",
+   "audio/ep39_s02.mp3",
+   "audio/ep39_s03.mp3",
+   "audio/ep39_s04.mp3",
+   "audio/ep39_s05.mp3",
+   "audio/ep39_s06.mp3",
+   "audio/ep39_s07.mp3",
+   "audio/ep39_s08.mp3",
+   "audio/ep39_s09.mp3",
+   "audio/ep39_s10.mp3",
+   "audio/ep39_s11.mp3",
+   "audio/ep39_s12.mp3",
+   "audio/ep39_s13.mp3",
+   "audio/ep39_s14.mp3",
+   "audio/ep39_s15.mp3",
+   "audio/ep39_s16.mp3",
+   "audio/ep39_s17.mp3",
+   "audio/ep39_s18.mp3",
+   "audio/ep39_s19.mp3",
+   "audio/ep39_s20.mp3",
+   "audio/ep39_s21.mp3",
+   "audio/ep39_s22.mp3",
+   "audio/ep39_s23.mp3",
+   "audio/ep39_s24.mp3",
+   "audio/ep39_s25.mp3",
+   "audio/ep39_s26.mp3",
+   "audio/ep39_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep27",
+  "slug": "al_ataa",
+  "title": "العَطاءُ يَزيدُ الخَير",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن العَطاء",
+  "moral": "العَطاءُ يَزيدُ الخَير",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الفِناء، كانَ سَليمٌ يَأكُلُ خُبزًا سُخنًا.",
+   "caption": "في الفِناء،\\Nكانَ سَليمٌ يَأكُلُ خُبزًا سُخنًا.",
+   "cap_short": "يَأكُلُ خُبزًا سُخنًا"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَأى رَجُلًا غَريبًا عَلى بابِ الدّار.",
+   "caption": "فَرَأى رَجُلًا غَريبًا عَلى بابِ الدّار.",
+   "cap_short": "رَجُلٌ غَريبٌ\\Nعَلى الباب"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "كانَ الرَّجُلُ مُت عَبًا وثَوبُه مُغبَرّ.",
+   "caption": "كانَ الرَّجُلُ مُت عَبًا وثَوبُه مُغبَرّ.",
+   "cap_short": "ثَوبُه مُغبَرّ"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ الرَّجُل: أَنا مُسافِر، وأَنتَظِرُ القافِلَة.",
+   "caption": "فَقالَ الرَّجُل: أَنا مُسافِر،\\Nوأَنتَظِرُ القافِلَة.",
+   "cap_short": "أَنا مُسافِر"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: تَفَضَّل، اِجلِس.",
+   "caption": "فَقالَ سَليم: تَفَضَّل،\\Nاِجلِس.",
+   "cap_short": "تَفَضَّل، اِجلِس"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقَدَّمَ لَهُ نِصفَ خُبزِه.",
+   "caption": "فَقَدَّمَ لَهُ نِصفَ خُبزِه.",
+   "cap_short": "قَدَّمَ لَهُ\\Nنِصفَ خُبزِه"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الرَّجُل: وهَل عِندَكَ ماء؟",
+   "caption": "فَقالَ الرَّجُل: وهَل عِندَكَ ماء؟",
+   "cap_short": "وهَل عِندَكَ ماء؟"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجاءَ سَليمٌ بِكوزِ ماء.",
+   "caption": "فَجاءَ سَليمٌ بِكوزِ ماء.",
+   "cap_short": "جاءَ بِكوزِ ماء"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَشَرِبَ الرَّجُلُ وقال: بارَكَ اللهُ فيك.",
+   "caption": "فَشَرِبَ الرَّجُلُ وقال: بارَكَ اللهُ فيك.",
+   "cap_short": "بارَكَ اللهُ فيك"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: الغُريبُ ضَيف، والضَّيفُ أَمانَة.",
+   "caption": "فَقالَتِ الجَدَّة: الغُريبُ ضَيف،\\Nوالضَّيفُ أَمانَة.",
+   "cap_short": "الضَّيفُ أَمانَة"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الرَّجُل: عِندي صُنعَةٌ صَغيرَة.",
+   "caption": "فَقالَ الرَّجُل: عِندي صُنعَةٌ صَغيرَة.",
+   "cap_short": "عِندي صُنعَةٌ صَغيرَة"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَأَصلَحَ بابَ الفِناءِ المَكسور.",
+   "caption": "فَأَصلَحَ بابَ الفِناءِ المَكسور.",
+   "cap_short": "أَصلَحَ بابَ الفِناء"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: لِماذا فَعَلتَ؟",
+   "caption": "فَقالَ سَليم: لِماذا فَعَلتَ؟",
+   "cap_short": "لِماذا فَعَلتَ؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ: الخُبزُ يُقابَلُ بِالعَمَل.",
+   "caption": "فَقالَ: الخُبزُ يُقابَلُ بِالعَمَل.",
+   "cap_short": "الخُبزُ يُقابَلُ\\Nبِالعَمَل"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَضَحِكَ سَليمٌ وأَعجَبَه الكَلام.",
+   "caption": "فَضَحِكَ سَليمٌ وأَعجَبَه الكَلام.",
+   "cap_short": "أَعجَبَه الكَلام"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَد، جاءَ أَولادُ الحارَةِ إِلى سَليم.",
+   "caption": "في الغَد،\\Nجاءَ أَولادُ الحارَةِ إِلى سَليم.",
+   "cap_short": "أَولادُ الحارَةِ\\Nجاؤوا"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ يوسُف: نُريدُ أَن نَلعَبَ الكُرَة.",
+   "caption": "فَقالَ يوسُف: نُريدُ أَن نَلعَبَ الكُرَة.",
+   "cap_short": "نُلعَبُ الكُرَة؟"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: هاتوها، ونُنَظِّفِ المَلعَب.",
+   "caption": "فَقالَ سَليم: هاتوها،\\Nونُنَظِّفِ المَلعَب.",
+   "cap_short": "نُنَظِّفِ المَلعَب"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجَمَعوا الحَصى ونَظَّفوا الأَرض.",
+   "caption": "فَجَمَعوا الحَصى ونَظَّفوا الأَرض.",
+   "cap_short": "جَمَعوا الحَصى"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَساعَدَهُم رَجُلٌ آخَرُ مِنَ الحارَة.",
+   "caption": "فَساعَدَهُم رَجُلٌ آخَرُ مِنَ الحارَة.",
+   "cap_short": "ساعَدَهُم رَجُلٌ\\Nمِنَ الحارَة"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: كُلُّ واحِدٍ ساعَدَ بِشَيء.",
+   "caption": "فَقالَ كَريم: كُلُّ واحِدٍ ساعَدَ بِشَيء.",
+   "cap_short": "كُلُّ واحِدٍ ساعَد"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: العَطاءُ يَرجِعُ لِصاحِبِه.",
+   "caption": "فَقالَ سَليم: العَطاءُ يَرجِعُ لِصاحِبِه.",
+   "cap_short": "العَطاءُ يَرجِعُ\\Nلِصاحِبِه"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي المَساء، جاءَ المُسافِرُ لِيُوَدِّع.",
+   "caption": "وفي المَساء،\\Nجاءَ المُسافِرُ لِيُوَدِّع.",
+   "cap_short": "جاءَ لِيُوَدِّع"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: القافِلَةُ راحِلَةٌ في الصَّباح.",
+   "caption": "فَقالَ: القافِلَةُ راحِلَةٌ في الصَّباح.",
+   "cap_short": "القافِلَةُ راحِلَة"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: الطَّريقُ طَويل، خُذ مَعَكَ خُبزًا.",
+   "caption": "فَقالَ سَليم: الطَّريقُ طَويل،\\Nخُذ مَعَكَ خُبزًا.",
+   "cap_short": "خُذ مَعَكَ خُبزًا"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَشَكَرَهُ الرَّجُلُ ودَعا لَهُ.",
+   "caption": "فَشَكَرَهُ الرَّجُلُ ودَعا لَهُ.",
+   "cap_short": "شَكَرَهُ ودَعا لَهُ"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ سَليم: العَطاءُ يَزيدُ الخَير.",
+   "caption": "وقالَ سَليم: العَطاءُ يَزيدُ الخَير.",
+   "cap_short": "العَطاءُ يَزيدُ\\Nالخَير"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep27_s01.mp3",
+   "audio/ep27_s02.mp3",
+   "audio/ep27_s03.mp3",
+   "audio/ep27_s04.mp3",
+   "audio/ep27_s05.mp3",
+   "audio/ep27_s06.mp3",
+   "audio/ep27_s07.mp3",
+   "audio/ep27_s08.mp3",
+   "audio/ep27_s09.mp3",
+   "audio/ep27_s10.mp3",
+   "audio/ep27_s11.mp3",
+   "audio/ep27_s12.mp3",
+   "audio/ep27_s13.mp3",
+   "audio/ep27_s14.mp3",
+   "audio/ep27_s15.mp3",
+   "audio/ep27_s16.mp3",
+   "audio/ep27_s17.mp3",
+   "audio/ep27_s18.mp3",
+   "audio/ep27_s19.mp3",
+   "audio/ep27_s20.mp3",
+   "audio/ep27_s21.mp3",
+   "audio/ep27_s22.mp3",
+   "audio/ep27_s23.mp3",
+   "audio/ep27_s24.mp3",
+   "audio/ep27_s25.mp3",
+   "audio/ep27_s26.mp3",
+   "audio/ep27_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep24",
+  "slug": "al_sidq",
+  "title": "الصِّدقُ نَجاةٌ وَلَو كانَ مُرًّا",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصِّدق",
+  "moral": "الصِّدقُ نَجاةٌ وَلَو كانَ مُرًّا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في المَطبَخ، كانَ سَليمٌ يُساعِدُ جَدَّتَه.",
+   "caption": "في المَطبَخ،\\Nكانَ سَليمٌ يُساعِدُ جَدَّتَه.",
+   "cap_short": "في المَطبَخ"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَوَضَعَ الجَرَّةَ عَلى الرَّفِّ بِعَجَلَة.",
+   "caption": "فَوَضَعَ الجَرَّةَ عَلى الرَّفِّ بِعَجَلَة.",
+   "cap_short": "فَوَضَعَ الجَرَّةَ\\Nعَلى الرَّفِّ"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسَقَطَتِ الجَرَّةُ وَتَكَسَّرَت.",
+   "caption": "فَسَقَطَتِ الجَرَّةُ وَتَكَسَّرَت.",
+   "cap_short": "فَسَقَطَتِ الجَرَّةُ\\Nوَتَكَسَّرَت"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَخافَ سَليمٌ وقالَ: ماذا أَقول؟",
+   "caption": "فَخافَ سَليمٌ وقالَ: ماذا أَقول؟",
+   "cap_short": "فَخافَ سَليمٌ وقالَ"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَدَخَلَتِ الجَدَّةُ فَجأَةً.",
+   "caption": "فَدَخَلَتِ الجَدَّةُ فَجأَةً.",
+   "cap_short": "فَدَخَلَتِ الجَدَّةُ\\Nفَجأَةً"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت: مَن كَسَرَ الجَرَّة؟",
+   "caption": "فَقالَت: مَن كَسَرَ الجَرَّة؟",
+   "cap_short": "فَقالَت"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: القِطُّ! القِطُّ هُوَ الَّذي كَسَرَها.",
+   "caption": "فَقالَ سَليم: القِطُّ!\\Nالقِطُّ هُوَ الَّذي كَسَرَها.",
+   "cap_short": "فَقالَ سَليم"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَنَظَرَتِ الجَدَّةُ إِلى الشَّظايا، وسَكَتَت.",
+   "caption": "فَنَظَرَتِ الجَدَّةُ إِلى الشَّظايا،\\Nوسَكَتَت.",
+   "cap_short": "فَنَظَرَتِ الجَدَّةُ\\Nإِلى الشَّظايا"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "ثُمَّ قالَت: طَيِّب، نُنَظِّفُ المَكانَ.",
+   "caption": "ثُمَّ قالَت: طَيِّب،\\Nنُنَظِّفُ المَكانَ.",
+   "cap_short": "ثُمَّ قالَت: طَيِّب"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وفي اللَّيل، لَم يَنَم سَليمٌ.",
+   "caption": "وفي اللَّيل،\\Nلَم يَنَم سَليمٌ.",
+   "cap_short": "وفي اللَّيل"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "كانَ يُفَكِّرُ في كَذِبِه، وقَلبُه يَخفُق.",
+   "caption": "كانَ يُفَكِّرُ في كَذِبِه،\\Nوقَلبُه يَخفُق.",
+   "cap_short": "كانَ يُفَكِّرُ في\\Nكَذِبِه"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقامَ إِلى النافِذَةِ ونَظَرَ إِلى السَّماء.",
+   "caption": "فَقامَ إِلى النافِذَةِ ونَظَرَ إِلى السَّماء.",
+   "cap_short": "فَقامَ إِلى\\Nالنافِذَةِ ونَظَرَ"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ في نَفسِه: الكَذِبُ ثَقيلٌ جِدًّا.",
+   "caption": "فَقالَ في نَفسِه: الكَذِبُ ثَقيلٌ جِدًّا.",
+   "cap_short": "فَقالَ في نَفسِه"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الصَّباح، جاءَ إِلى الجَدَّةِ وهو خَجِل.",
+   "caption": "في الصَّباح،\\Nجاءَ إِلى الجَدَّةِ وهو خَجِل.",
+   "cap_short": "في الصَّباح"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ: يا جَدَّتي، أَنا كَسَرتُ الجَرَّة.",
+   "caption": "فَقالَ: يا جَدَّتي،\\Nأَنا كَسَرتُ الجَرَّة.",
+   "cap_short": "فَقالَ: يا جَدَّتي"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَتِ الجَدَّةُ بِرِفق، وقالَت: كُنتُ أَعرِف.",
+   "caption": "فَضَحِكَتِ الجَدَّةُ بِرِفق،\\Nوقالَت: كُنتُ أَعرِف.",
+   "cap_short": "فَضَحِكَتِ الجَدَّةُ\\Nبِرِفق"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: ولِمَ لَم تَقولي؟",
+   "caption": "فَقالَ سَليم: ولِمَ لَم تَقولي؟",
+   "cap_short": "فَقالَ سَليم"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت: كُنتُ أَنتَظِرُ أَن تَقولَها أَنت.",
+   "caption": "فَقالَت: كُنتُ أَنتَظِرُ أَن تَقولَها أَنت.",
+   "cap_short": "فَقالَت"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ: ولِماذا؟",
+   "caption": "فَقالَ: ولِماذا؟",
+   "cap_short": "فَقالَ"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت: لِأَنَّ الصِّدقَ يُريحُ القَلب.",
+   "caption": "فَقالَت: لِأَنَّ الصِّدقَ يُريحُ القَلب.",
+   "cap_short": "فَقالَت"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَمَلَ سَليمٌ الشَّظايا في سَلَّة.",
+   "caption": "فَحَمَلَ سَليمٌ الشَّظايا في سَلَّة.",
+   "cap_short": "فَحَمَلَ سَليمٌ\\Nالشَّظايا في سَلَّة"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَجاءَ بِالطِّينِ والماءِ لِيُصلِحَ الجَرَّة.",
+   "caption": "وَجاءَ بِالطِّينِ والماءِ لِيُصلِحَ الجَرَّة.",
+   "cap_short": "وَجاءَ بِالطِّينِ\\Nوالماءِ لِيُصلِحَ"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَساعَدَهُ يوسُف وكَريم في الإِصلاح.",
+   "caption": "فَساعَدَهُ يوسُف وكَريم في الإِصلاح.",
+   "cap_short": "فَساعَدَهُ يوسُف\\Nوكَريم في الإِصلاح"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ كَريم: الجَرَّةُ بَقِيَت جَديدَة!",
+   "caption": "فَقالَ كَريم: الجَرَّةُ بَقِيَت جَديدَة!",
+   "cap_short": "فَقالَ كَريم"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: الصِّدقُ أَصلَحَها أَكثَرَ مِنَ الطِّين.",
+   "caption": "فَقالَتِ الجَدَّة: الصِّدقُ أَصلَحَها أَكثَرَ مِنَ الطِّين.",
+   "cap_short": "فَقالَتِ الجَدَّة"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وفي المَساء، جَلَسَ سَليمٌ مَعَ جَدَّتِه في الفِناء.",
+   "caption": "وفي المَساء،\\Nجَلَسَ سَليمٌ مَعَ جَدَّتِه في الفِناء.",
+   "cap_short": "وفي المَساء"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ: الصِّدقُ نَجاةٌ وَلَو كانَ مُرًّا.",
+   "caption": "وقالَ: الصِّدقُ نَجاةٌ وَلَو كانَ مُرًّا.",
+   "cap_short": "وقالَ"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep24_s01.mp3",
+   "audio/ep24_s02.mp3",
+   "audio/ep24_s03.mp3",
+   "audio/ep24_s04.mp3",
+   "audio/ep24_s05.mp3",
+   "audio/ep24_s06.mp3",
+   "audio/ep24_s07.mp3",
+   "audio/ep24_s08.mp3",
+   "audio/ep24_s09.mp3",
+   "audio/ep24_s10.mp3",
+   "audio/ep24_s11.mp3",
+   "audio/ep24_s12.mp3",
+   "audio/ep24_s13.mp3",
+   "audio/ep24_s14.mp3",
+   "audio/ep24_s15.mp3",
+   "audio/ep24_s16.mp3",
+   "audio/ep24_s17.mp3",
+   "audio/ep24_s18.mp3",
+   "audio/ep24_s19.mp3",
+   "audio/ep24_s20.mp3",
+   "audio/ep24_s21.mp3",
+   "audio/ep24_s22.mp3",
+   "audio/ep24_s23.mp3",
+   "audio/ep24_s24.mp3",
+   "audio/ep24_s25.mp3",
+   "audio/ep24_s26.mp3",
+   "audio/ep24_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

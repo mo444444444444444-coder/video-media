@@ -1,0 +1,299 @@
+{
+ "episode": {
+  "id": "ep43",
+  "slug": "risalah_fi_alsallah",
+  "title": "رِسَالَةٌ فِي السَّلَّةِ",
+  "series": "حكايات القرية",
+  "subtitle": "حِكَايَةٌ عَنِ الصَّدَاقَةِ",
+  "moral": "كَلِمَةٌ طَيِّبَةٌ تُقَرِّبُ الْقُلُوبَ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "rose_courtyard",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "جَلَسَتْ مَرْيَمُ فِي سَاحَةِ الْبَيْتِ.",
+   "caption": "جَلَسَتْ مَرْيَمُ فِي سَاحَةِ الْبَيْتِ."
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "جَاءَ سَلِيمٌ وَمَعَهُ سَلَّةٌ صَغِيرَةٌ.",
+   "caption": "جَاءَ سَلِيمٌ وَمَعَهُ سَلَّةٌ صَغِيرَةٌ."
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "قَالَ: هَذِهِ السَّلَّةُ لِيُوسُفَ.",
+   "caption": "قَالَ: هَذِهِ السَّلَّةُ لِيُوسُفَ."
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "لَمْ يَخْرُجْ يُوسُفُ لِلَّعِبِ الْيَوْمَ.",
+   "caption": "لَمْ يَخْرُجْ يُوسُفُ لِلَّعِبِ الْيَوْمَ."
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "قَالَتْ مَرْيَمُ: لِنَضَعْ فِيهَا شَيْئًا يُفْرِحُهُ.",
+   "caption": "قَالَتْ مَرْيَمُ: لِنَضَعْ فِيهَا شَيْئًا يُفْرِحُهُ."
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "وَضَعَ سَلِيمٌ تَمْرَتَيْنِ فِي السَّلَّةِ.",
+   "caption": "وَضَعَ سَلِيمٌ تَمْرَتَيْنِ فِي السَّلَّةِ."
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "أَضَافَتْ مَرْيَمُ بُرْتُقَالَةً صَغِيرَةً.",
+   "caption": "أَضَافَتْ مَرْيَمُ بُرْتُقَالَةً صَغِيرَةً."
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "جَاءَتِ الْجَدَّةُ بِوَرَقَةٍ وَقَلَمٍ.",
+   "caption": "جَاءَتِ الْجَدَّةُ بِوَرَقَةٍ وَقَلَمٍ."
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "قَالَتْ: لِمَاذَا لَا تَكْتُبَانِ لَهُ رِسَالَةً؟",
+   "caption": "قَالَتْ: لِمَاذَا لَا تَكْتُبَانِ لَهُ رِسَالَةً؟"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "أَخَذَ سَلِيمٌ الْقَلَمَ وَفَكَّرَ.",
+   "caption": "أَخَذَ سَلِيمٌ الْقَلَمَ وَفَكَّرَ."
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "قَالَ: لَا أَعْرِفُ مَاذَا أَكْتُبُ.",
+   "caption": "قَالَ: لَا أَعْرِفُ مَاذَا أَكْتُبُ."
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "فَكَّرَتْ مَرْيَمُ فِي لَعْبَتِهِمُ الْمُفَضَّلَةِ.",
+   "caption": "فَكَّرَتْ مَرْيَمُ فِي لَعْبَتِهِمُ الْمُفَضَّلَةِ."
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "قَالَتْ: اُكْتُبْ أَنَّنَا نَفْتَقِدُهُ.",
+   "caption": "قَالَتْ: اُكْتُبْ أَنَّنَا نَفْتَقِدُهُ."
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "كَتَبَ سَلِيمٌ جُمْلَةً قَصِيرَةً.",
+   "caption": "كَتَبَ سَلِيمٌ جُمْلَةً قَصِيرَةً."
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "وَرَسَمَتْ مَرْيَمُ كُرَةً فِي زَاوِيَةِ الْوَرَقَةِ.",
+   "caption": "وَرَسَمَتْ مَرْيَمُ كُرَةً فِي زَاوِيَةِ الْوَرَقَةِ."
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "طَوَيَا الرِّسَالَةَ وَوَضَعَاهَا فِي السَّلَّةِ.",
+   "caption": "طَوَيَا الرِّسَالَةَ وَوَضَعَاهَا فِي السَّلَّةِ."
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "مَشَيَا فِي الزُّقَاقِ إِلَى بَيْتِ يُوسُفَ.",
+   "caption": "مَشَيَا فِي الزُّقَاقِ إِلَى بَيْتِ يُوسُفَ."
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "طَرَقَتْ مَرْيَمُ الْبَابَ بِرِفْقٍ.",
+   "caption": "طَرَقَتْ مَرْيَمُ الْبَابَ بِرِفْقٍ."
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "فَتَحَ يُوسُفُ الْبَابَ وَنَظَرَ إِلَيْهِمَا.",
+   "caption": "فَتَحَ يُوسُفُ الْبَابَ وَنَظَرَ إِلَيْهِمَا."
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "قَدَّمَ سَلِيمٌ السَّلَّةَ إِلَى صَدِيقِهِ.",
+   "caption": "قَدَّمَ سَلِيمٌ السَّلَّةَ إِلَى صَدِيقِهِ."
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "فَتَحَ يُوسُفُ الرِّسَالَةَ وَقَرَأَهَا.",
+   "caption": "فَتَحَ يُوسُفُ الرِّسَالَةَ وَقَرَأَهَا."
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "ثُمَّ رَأَى الْكُرَةَ فَضَحِكَ.",
+   "caption": "ثُمَّ رَأَى الْكُرَةَ فَضَحِكَ."
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "قَالَ: اشْتَقْتُ إِلَيْكُمَا أَيْضًا.",
+   "caption": "قَالَ: اشْتَقْتُ إِلَيْكُمَا أَيْضًا."
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "جَلَسَ الثَّلَاثَةُ قُرْبَ الْبَابِ.",
+   "caption": "جَلَسَ الثَّلَاثَةُ قُرْبَ الْبَابِ."
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "قَسَمَ يُوسُفُ الْبُرْتُقَالَةَ بِالتَّسَاوِي.",
+   "caption": "قَسَمَ يُوسُفُ الْبُرْتُقَالَةَ بِالتَّسَاوِي."
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "وَحَكَى لَهُمَا عَنْ يَوْمِهِ.",
+   "caption": "وَحَكَى لَهُمَا عَنْ يَوْمِهِ."
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "عَادَا إِلَى الْبَيْتِ وَهُمَا يَبْتَسِمَانِ.",
+   "caption": "عَادَا إِلَى الْبَيْتِ وَهُمَا يَبْتَسِمَانِ."
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep43_s01.mp3",
+   "audio/ep43_s02.mp3",
+   "audio/ep43_s03.mp3",
+   "audio/ep43_s04.mp3",
+   "audio/ep43_s05.mp3",
+   "audio/ep43_s06.mp3",
+   "audio/ep43_s07.mp3",
+   "audio/ep43_s08.mp3",
+   "audio/ep43_s09.mp3",
+   "audio/ep43_s10.mp3",
+   "audio/ep43_s11.mp3",
+   "audio/ep43_s12.mp3",
+   "audio/ep43_s13.mp3",
+   "audio/ep43_s14.mp3",
+   "audio/ep43_s15.mp3",
+   "audio/ep43_s16.mp3",
+   "audio/ep43_s17.mp3",
+   "audio/ep43_s18.mp3",
+   "audio/ep43_s19.mp3",
+   "audio/ep43_s20.mp3",
+   "audio/ep43_s21.mp3",
+   "audio/ep43_s22.mp3",
+   "audio/ep43_s23.mp3",
+   "audio/ep43_s24.mp3",
+   "audio/ep43_s25.mp3",
+   "audio/ep43_s26.mp3",
+   "audio/ep43_s27.mp3"
+  ]
+ }
+}

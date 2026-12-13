@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep35",
+  "slug": "al_jar",
+  "title": "الجارُ قَبلَ الدّار",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الجار",
+  "moral": "الجارُ قَبلَ الدّار",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "سَمِعَ سَليمٌ صَوتَ طَرْقٍ مِن بَيتِ الجار.",
+   "caption": "سَمِعَ سَليمٌ صَوتَ طَرْقٍ مِن بَيتِ الجار.",
+   "cap_short": "طَرْقٌ مِن بَيتِ الجار"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: الجارُ مَريض.",
+   "caption": "فَقالَتِ الجَدَّة: الجارُ مَريض.",
+   "cap_short": "الجارُ مَريض"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: نَزورُه؟",
+   "caption": "فَقالَ سَليم: نَزورُه؟",
+   "cap_short": "نَزورُه؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "فَقالَت: نَعم، ونَحمِلُ شَيئًا.",
+   "caption": "فَقالَت: نَعم،\\Nونَحمِلُ شَيئًا.",
+   "cap_short": "نَحمِلُ شَيئًا"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "فَأَخَذَ سَليمٌ خُبزًا وحَليبًا.",
+   "caption": "فَأَخَذَ سَليمٌ خُبزًا وحَليبًا.",
+   "cap_short": "خُبزٌ وحَليب"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "فَطَرَقا البابَ بِهُدوء.",
+   "caption": "فَطَرَقا البابَ بِهُدوء.",
+   "cap_short": "طَرَقا البابَ\\Nبِهُدوء"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "فَفَتَحَ الجارُ بِصَعوبَة.",
+   "caption": "فَفَتَحَ الجارُ بِصَعوبَة.",
+   "cap_short": "فَتَحَ بِصَعوبَة"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "فَقالَ: تَفَضَّلوا.",
+   "caption": "فَقالَ: تَفَضَّلوا.",
+   "cap_short": "تَفَضَّلوا"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "فَوَجَدا البَيتَ بارِدًا.",
+   "caption": "فَوَجَدا البَيتَ بارِدًا.",
+   "cap_short": "البَيتُ بارِد"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "فَأَشعَلَ سَليمٌ المِصباح.",
+   "caption": "فَأَشعَلَ سَليمٌ المِصباح.",
+   "cap_short": "أَشعَلَ المِصباح"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "فَسَخَّنَتِ الجَدَّةُ الحَليب.",
+   "caption": "فَسَخَّنَتِ الجَدَّةُ الحَليب.",
+   "cap_short": "سَخَّنَتِ الحَليب"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "فَشَرِبَ الجارُ وشَكَرَ.",
+   "caption": "فَشَرِبَ الجارُ وشَكَرَ.",
+   "cap_short": "شَرِبَ وشَكَر"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "فَقالَ: مِن أَينَ عَرَفتُم؟",
+   "caption": "فَقالَ: مِن أَينَ عَرَفتُم؟",
+   "cap_short": "مِن أَينَ عَرَفتُم؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "فَقالَتِ الجَدَّة: الجارُ يَسمَعُ جارَه.",
+   "caption": "فَقالَتِ الجَدَّة: الجارُ يَسمَعُ جارَه.",
+   "cap_short": "الجارُ يَسمَعُ\\Nجارَه"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "في الغَد، جاءَ أَولادُ الحارَة.",
+   "caption": "في الغَد،\\Nجاءَ أَولادُ الحارَة.",
+   "cap_short": "جاءَ أَولادُ الحارَة"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "فَقالَ يوسُف: نُنَظِّف بَيتَ الجار.",
+   "caption": "فَقالَ يوسُف: نُنَظِّف بَيتَ الجار.",
+   "cap_short": "نُنَظِّف بَيتَ الجار"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "فَجَمَعوا الغُبارَ ورَتَّبوا الفِراش.",
+   "caption": "فَجَمَعوا الغُبارَ ورَتَّبوا الفِراش.",
+   "cap_short": "رَتَّبوا الفِراش"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: ونَفتَحُ الشُّبّاك.",
+   "caption": "فَقالَ كَريم: ونَفتَحُ الشُّبّاك.",
+   "cap_short": "نَفتَحُ الشُّبّاك"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "فَدَخَلَتِ الشَّمسُ إِلى البَيت.",
+   "caption": "فَدَخَلَتِ الشَّمسُ إِلى البَيت.",
+   "cap_short": "دَخَلَتِ الشَّمس"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "فَقالَ الجارُ: البَيتُ صارَ جَديدًا.",
+   "caption": "فَقالَ الجارُ: البَيتُ صارَ جَديدًا.",
+   "cap_short": "البَيتُ صارَ جَديدًا"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "ثُمَّ جاءَ الطَّبيبُ وطَمأَنَه.",
+   "caption": "ثُمَّ جاءَ الطَّبيبُ وطَمأَنَه.",
+   "cap_short": "جاءَ الطَّبيب"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "فَقالَ الجارُ: جيراني أَهل.",
+   "caption": "فَقالَ الجارُ: جيراني أَهل.",
+   "cap_short": "جيراني أَهل"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "وفي المَساء، جَلَسوا كُلُّهُم في الفِناء.",
+   "caption": "وفي المَساء،\\Nجَلَسوا كُلُّهُم في الفِناء.",
+   "cap_short": "جَلَسوا في الفِناء"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "فَقالَ كَريم: الجارُ القَريبُ أَقرَبُ مِنَ البَعيد.",
+   "caption": "فَقالَ كَريم: الجارُ القَريبُ أَقرَبُ مِنَ البَعيد.",
+   "cap_short": "الجارُ القَريب"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "فَقالَتِ الجَدَّة: مَن ساعَدَ جارَه ساعَدَ نَفسَه.",
+   "caption": "فَقالَتِ الجَدَّة: مَن ساعَدَ جارَه ساعَدَ نَفسَه.",
+   "cap_short": "مَن ساعَدَ جارَه"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "فَشَكَرَهُمُ الجارُ بِدُعاء.",
+   "caption": "فَشَكَرَهُمُ الجارُ بِدُعاء.",
+   "cap_short": "شَكَرَهُم بِدُعاء"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "وقالَ سَليم: الجارُ قَبلَ الدّار.",
+   "caption": "وقالَ سَليم: الجارُ قَبلَ الدّار.",
+   "cap_short": "الجارُ قَبلَ الدّار"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep35_s01.mp3",
+   "audio/ep35_s02.mp3",
+   "audio/ep35_s03.mp3",
+   "audio/ep35_s04.mp3",
+   "audio/ep35_s05.mp3",
+   "audio/ep35_s06.mp3",
+   "audio/ep35_s07.mp3",
+   "audio/ep35_s08.mp3",
+   "audio/ep35_s09.mp3",
+   "audio/ep35_s10.mp3",
+   "audio/ep35_s11.mp3",
+   "audio/ep35_s12.mp3",
+   "audio/ep35_s13.mp3",
+   "audio/ep35_s14.mp3",
+   "audio/ep35_s15.mp3",
+   "audio/ep35_s16.mp3",
+   "audio/ep35_s17.mp3",
+   "audio/ep35_s18.mp3",
+   "audio/ep35_s19.mp3",
+   "audio/ep35_s20.mp3",
+   "audio/ep35_s21.mp3",
+   "audio/ep35_s22.mp3",
+   "audio/ep35_s23.mp3",
+   "audio/ep35_s24.mp3",
+   "audio/ep35_s25.mp3",
+   "audio/ep35_s26.mp3",
+   "audio/ep35_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

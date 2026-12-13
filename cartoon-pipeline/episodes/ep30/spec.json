@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep30",
+  "slug": "al_kitab",
+  "title": "الكِتابُ صَديقٌ لا يَملّ",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن القِراءَة",
+  "moral": "الكِتابُ صَديقٌ لا يَملّ",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في يَومٍ مُمِلّ، جَلَسَ سَليمٌ وَحدَه.",
+   "caption": "في يَومٍ مُمِلّ،\\Nجَلَسَ سَليمٌ وَحدَه.",
+   "cap_short": "يَومٌ مُمِلّ"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ: لا أَعرِفُ ماذا أَلعَب.",
+   "caption": "فَقالَ: لا أَعرِفُ ماذا أَلعَب.",
+   "cap_short": "لا أَعرِفُ\\Nماذا أَلعَب"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: خُذ هذَا الكِتاب.",
+   "caption": "فَقالَتِ الجَدَّة: خُذ هذَا الكِتاب.",
+   "cap_short": "خُذ هذَا الكِتاب"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: الكُتُبُ مُملَّة.",
+   "caption": "فَقالَ سَليم: الكُتُبُ مُملَّة.",
+   "cap_short": "الكُتُبُ مُملَّة"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت: اِقرَأ صَفحَةً واحِدَة فَقَط.",
+   "caption": "فَقالَت: اِقرَأ صَفحَةً واحِدَة فَقَط.",
+   "cap_short": "اِقرَأ صَفحَةً\\Nواحِدَة"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقَرَأَ سَليمٌ الصَّفحَةَ الأُولى.",
+   "caption": "فَقَرَأَ سَليمٌ الصَّفحَةَ الأُولى.",
+   "cap_short": "قَرَأَ الأُولى"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ قَرَأَ الثّانِيَة.",
+   "caption": "ثُمَّ قَرَأَ الثّانِيَة.",
+   "cap_short": "ثُمَّ الثّانِيَة"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَنَسِيَ الوَقتَ وهو يَقرَأ.",
+   "caption": "فَنَسِيَ الوَقتَ وهو يَقرَأ.",
+   "cap_short": "نَسِيَ الوَقت"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ: هذِه حِكايَةٌ جَميلَة!",
+   "caption": "فَقالَ: هذِه حِكايَةٌ جَميلَة!",
+   "cap_short": "حِكايَةٌ جَميلَة!"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الغَد، جاءَ يوسُفُ لِيَلعَب.",
+   "caption": "في الغَد،\\Nجاءَ يوسُفُ لِيَلعَب.",
+   "cap_short": "جاءَ يوسُفُ\\Nلِيَلعَب"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَوَجَدَ سَليمًا يَقرَأ.",
+   "caption": "فَوَجَدَ سَليمًا يَقرَأ.",
+   "cap_short": "وَجَدَهُ يَقرَأ"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ يوسُف: ماذا تَقرَأ؟",
+   "caption": "فَقالَ يوسُف: ماذا تَقرَأ؟",
+   "cap_short": "ماذا تَقرَأ؟"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَكى لَهُ سَليمٌ الحِكايَة.",
+   "caption": "فَحَكى لَهُ سَليمٌ الحِكايَة.",
+   "cap_short": "حَكى لَهُ الحِكايَة"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ يوسُف: أُريدُ أَن أَقرَأَها.",
+   "caption": "فَقالَ يوسُف: أُريدُ أَن أَقرَأَها.",
+   "cap_short": "أُريدُ أَن أَقرَأَها"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَأَعارَهُ سَليمٌ الكِتاب.",
+   "caption": "فَأَعارَهُ سَليمٌ الكِتاب.",
+   "cap_short": "أَعارَهُ الكِتاب"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقَرَأَ يوسُفُ كُلَّ يَومٍ قَليلًا.",
+   "caption": "فَقَرَأَ يوسُفُ كُلَّ يَومٍ قَليلًا.",
+   "cap_short": "قَرَأَ كُلَّ يَوم"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وفي الكُتّاب، سَأَلَ المُعَلِّمُ عَن كِتاب.",
+   "caption": "وفي الكُتّاب،\\Nسَأَلَ المُعَلِّمُ عَن كِتاب.",
+   "cap_short": "سُؤالٌ عَن كِتاب"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَرَفَعَ يوسُفُ يَدَه وحَكى.",
+   "caption": "فَرَفَعَ يوسُفُ يَدَه وحَكى.",
+   "cap_short": "رَفَعَ يَدَه وحَكى"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ المُعَلِّم: أَحسَنتُما جَميعًا.",
+   "caption": "فَقالَ المُعَلِّم: أَحسَنتُما جَميعًا.",
+   "cap_short": "أَحسَنتُما جَميعًا"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ كَريم: عِندي كِتابٌ في البَيت.",
+   "caption": "فَقالَ كَريم: عِندي كِتابٌ في البَيت.",
+   "cap_short": "عِندي كِتابٌ\\Nفي البَيت"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَأَحضَرَهُ كَريمٌ إِلى الكُتّاب.",
+   "caption": "فَأَحضَرَهُ كَريمٌ إِلى الكُتّاب.",
+   "cap_short": "أَحضَرَهُ لِلكُتّاب"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَصارَ عِندَهُم رُكنٌ صَغيرٌ لِلكُتُب.",
+   "caption": "فَصارَ عِندَهُم رُكنٌ صَغيرٌ لِلكُتُب.",
+   "cap_short": "رُكنٌ صَغيرٌ\\Nلِلكُتُب"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقَرَأَ الأَولادُ كُلُّهُم.",
+   "caption": "فَقَرَأَ الأَولادُ كُلُّهُم.",
+   "cap_short": "قَرَأَ الأَولادُ\\Nكُلُّهُم"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وفي المَساء، جَلَسَ سَليمٌ مَعَ الجَدَّة.",
+   "caption": "وفي المَساء،\\Nجَلَسَ سَليمٌ مَعَ الجَدَّة.",
+   "cap_short": "جَلَسا في المَساء"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت: الكِتابُ صَديقٌ لا يَملّ.",
+   "caption": "فَقالَت: الكِتابُ صَديقٌ لا يَملّ.",
+   "cap_short": "الكِتابُ صَديقٌ\\Nلا يَملّ"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: أُريدُ كِتابًا آخَر.",
+   "caption": "فَقالَ سَليم: أُريدُ كِتابًا آخَر.",
+   "cap_short": "أُريدُ كِتابًا آخَر"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ: القِراءَةُ تَفتَحُ بابًا.",
+   "caption": "وقالَ: القِراءَةُ تَفتَحُ بابًا.",
+   "cap_short": "القِراءَةُ تَفتَحُ\\Nبابًا"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep30_s01.mp3",
+   "audio/ep30_s02.mp3",
+   "audio/ep30_s03.mp3",
+   "audio/ep30_s04.mp3",
+   "audio/ep30_s05.mp3",
+   "audio/ep30_s06.mp3",
+   "audio/ep30_s07.mp3",
+   "audio/ep30_s08.mp3",
+   "audio/ep30_s09.mp3",
+   "audio/ep30_s10.mp3",
+   "audio/ep30_s11.mp3",
+   "audio/ep30_s12.mp3",
+   "audio/ep30_s13.mp3",
+   "audio/ep30_s14.mp3",
+   "audio/ep30_s15.mp3",
+   "audio/ep30_s16.mp3",
+   "audio/ep30_s17.mp3",
+   "audio/ep30_s18.mp3",
+   "audio/ep30_s19.mp3",
+   "audio/ep30_s20.mp3",
+   "audio/ep30_s21.mp3",
+   "audio/ep30_s22.mp3",
+   "audio/ep30_s23.mp3",
+   "audio/ep30_s24.mp3",
+   "audio/ep30_s25.mp3",
+   "audio/ep30_s26.mp3",
+   "audio/ep30_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

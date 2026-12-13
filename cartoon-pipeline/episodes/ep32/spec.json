@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep32",
+  "slug": "al_sual",
+  "title": "السُّؤالُ نِصفُ العِلم",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن السُّؤال",
+  "moral": "السُّؤالُ نِصفُ العِلم",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "في الكُتّاب، شَرَحَ المُعَلِّمُ دَرسَ النَّبات.",
+   "caption": "في الكُتّاب،\\Nشَرَحَ المُعَلِّمُ دَرسَ النَّبات.",
+   "cap_short": "دَرسُ النَّبات"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "فَقالَ: مَن عِندَهُ سُؤال؟",
+   "caption": "فَقالَ: مَن عِندَهُ سُؤال؟",
+   "cap_short": "مَن عِندَهُ سُؤال؟"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "فَسَكَتَ الأَولادُ كُلُّهُم.",
+   "caption": "فَسَكَتَ الأَولادُ كُلُّهُم.",
+   "cap_short": "سَكَتَ الأَولاد"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "وَكانَ سَليمٌ لا يَفهَم كَلِمَةً واحِدَة.",
+   "caption": "وَكانَ سَليمٌ لا يَفهَم كَلِمَةً واحِدَة.",
+   "cap_short": "سَليمٌ لَم يَفهَم"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "فَخافَ أَن يَسأَل.",
+   "caption": "فَخافَ أَن يَسأَل.",
+   "cap_short": "خافَ أَن يَسأَل"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "فَقالَ في نَفسِه: سُؤالي غَبِيّ.",
+   "caption": "فَقالَ في نَفسِه: سُؤالي غَبِيّ.",
+   "cap_short": "سُؤالي غَبِيّ"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "فَسَأَلَ يوسُفُ سُؤالًا صَغيرًا.",
+   "caption": "فَسَأَلَ يوسُفُ سُؤالًا صَغيرًا.",
+   "cap_short": "سُؤالٌ صَغير"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "فَأَجابَ المُعَلِّمُ بِصَبر.",
+   "caption": "فَأَجابَ المُعَلِّمُ بِصَبر.",
+   "cap_short": "أَجابَ بِصَبر"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "فَتَشَجَّعَ سَليمٌ ورَفَعَ يَدَه.",
+   "caption": "فَتَشَجَّعَ سَليمٌ ورَفَعَ يَدَه.",
+   "cap_short": "رَفَعَ سَليمٌ يَدَه"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "فَقالَ: يا أُستاذ، لِماذا يَحتاجُ النَّباتُ الشَّمس؟",
+   "caption": "فَقالَ: يا أُستاذ،\\Nلِماذا يَحتاجُ النَّباتُ الشَّمس؟",
+   "cap_short": "لِماذا الشَّمس؟"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "فَضَحِكَ بَعضُ الأَولاد.",
+   "caption": "فَضَحِكَ بَعضُ الأَولاد.",
+   "cap_short": "ضَحِكَ بَعضُهُم"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "فَقالَ المُعَلِّم: سُؤالٌ جَميل.",
+   "caption": "فَقالَ المُعَلِّم: سُؤالٌ جَميل.",
+   "cap_short": "سُؤالٌ جَميل"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "ثُمَّ شَرَحَ لِلصَّفِّ كُلِّه.",
+   "caption": "ثُمَّ شَرَحَ لِلصَّفِّ كُلِّه.",
+   "cap_short": "شَرَحَ لِلصَّف"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "فَقالَ كَريم: أَنا كُنتُ لا أَفهَم أَيضًا.",
+   "caption": "فَقالَ كَريم: أَنا كُنتُ لا أَفهَم أَيضًا.",
+   "cap_short": "أَنا كُنتُ\\Nلا أَفهَم"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "فَقالَت مَريم: وأَنا كَذلِك.",
+   "caption": "فَقالَت مَريم: وأَنا كَذلِك.",
+   "cap_short": "وأَنا كَذلِك"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "فَقالَ المُعَلِّم: سُؤالُ سَليم عَلَّمَ الصَّف.",
+   "caption": "فَقالَ المُعَلِّم: سُؤالُ سَليم عَلَّمَ الصَّف.",
+   "cap_short": "سُؤالُ سَليم\\Nعَلَّمَ الصَّف"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "فَسَأَلَ الأَولادُ كَثيرًا.",
+   "caption": "فَسَأَلَ الأَولادُ كَثيرًا.",
+   "cap_short": "سَأَلَ الأَولادُ\\Nكَثيرًا"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "فَصارَ الدَّرسُ حَديقَةَ أَسئِلَة.",
+   "caption": "فَصارَ الدَّرسُ حَديقَةَ أَسئِلَة.",
+   "cap_short": "حَديقَةُ أَسئِلَة"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "في الفَسحَة، قالَ يوسُف: كُنتُ خائِفًا مِثلَك.",
+   "caption": "في الفَسحَة،\\Nقالَ يوسُف: كُنتُ خائِفًا مِثلَك.",
+   "cap_short": "كُنتُ خائِفًا مِثلَك"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "فَقالَ سَليم: الخَوفُ يَمنَعُ السُّؤال.",
+   "caption": "فَقالَ سَليم: الخَوفُ يَمنَعُ السُّؤال.",
+   "cap_short": "الخَوفُ يَمنَعُ\\Nالسُّؤال"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "ثُمَّ لَعِبَ الأَولادُ في الفِناء.",
+   "caption": "ثُمَّ لَعِبَ الأَولادُ في الفِناء.",
+   "cap_short": "لَعِبَ الأَولاد"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "في الغَد، جاءَ المُعَلِّمُ بِصُندوق.",
+   "caption": "في الغَد،\\Nجاءَ المُعَلِّمُ بِصُندوق.",
+   "cap_short": "جاءَ بِصُندوق"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "فَقالَ: هذا صُندوقُ الأَسئِلَة.",
+   "caption": "فَقالَ: هذا صُندوقُ الأَسئِلَة.",
+   "cap_short": "صُندوقُ الأَسئِلَة"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "فَكَتَبَ كُلُّ وَلَدٍ سُؤالَه.",
+   "caption": "فَكَتَبَ كُلُّ وَلَدٍ سُؤالَه.",
+   "cap_short": "كُلُّ وَلَدٍ كَتَبَ"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "فَقَرَأَ المُعَلِّمُ الأَسئِلَةَ بِصَوتٍ عالٍ.",
+   "caption": "فَقَرَأَ المُعَلِّمُ الأَسئِلَةَ بِصَوتٍ عالٍ.",
+   "cap_short": "قَرَأَ الأَسئِلَة"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَ الأَولادُ وتَعَلَّموا.",
+   "caption": "فَضَحِكَ الأَولادُ وتَعَلَّموا.",
+   "cap_short": "ضَحِكوا وتَعَلَّموا"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "وقالَ سَليم: السُّؤالُ نِصفُ العِلم.",
+   "caption": "وقالَ سَليم: السُّؤالُ نِصفُ العِلم.",
+   "cap_short": "السُّؤالُ نِصفُ\\Nالعِلم"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep32_s01.mp3",
+   "audio/ep32_s02.mp3",
+   "audio/ep32_s03.mp3",
+   "audio/ep32_s04.mp3",
+   "audio/ep32_s05.mp3",
+   "audio/ep32_s06.mp3",
+   "audio/ep32_s07.mp3",
+   "audio/ep32_s08.mp3",
+   "audio/ep32_s09.mp3",
+   "audio/ep32_s10.mp3",
+   "audio/ep32_s11.mp3",
+   "audio/ep32_s12.mp3",
+   "audio/ep32_s13.mp3",
+   "audio/ep32_s14.mp3",
+   "audio/ep32_s15.mp3",
+   "audio/ep32_s16.mp3",
+   "audio/ep32_s17.mp3",
+   "audio/ep32_s18.mp3",
+   "audio/ep32_s19.mp3",
+   "audio/ep32_s20.mp3",
+   "audio/ep32_s21.mp3",
+   "audio/ep32_s22.mp3",
+   "audio/ep32_s23.mp3",
+   "audio/ep32_s24.mp3",
+   "audio/ep32_s25.mp3",
+   "audio/ep32_s26.mp3",
+   "audio/ep32_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

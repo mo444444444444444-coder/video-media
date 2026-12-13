@@ -1,0 +1,113 @@
+"""plan_ep30 - «الكِتابُ صَديقٌ لا يَملّ» (حكايات القرية ٣٠) - 29 plates.
+
+Act 1 (1-9)   البيت، أوَّل قِراءَة        K.kitchen + E3.courtyard
+Act 2 (10-21) الفناء والكُتّاب             E3.courtyard + D.kuttab
+Act 3 (22-27) رُكن الكُتُب والمَساء        D.kuttab + K.village
+"""
+from scene_engine import A, Q
+
+KIT = lambda shift=0: ("kitchen", dict(jars=3, table_shift=shift))
+YARD = lambda sx=820, sy=430, st=2, tx=250, th=430, night=False: (
+    "courtyard", dict(sun_x=sx, sun_y=sy, stage=st, tree_x=tx, tree_h=th, night=night))
+KUT = lambda sx=800, sy=460, books=True: ("kuttab", dict(sun_x=sx, sun_y=sy, books=books))
+VILL = lambda sx=320, sy=950, night=False: ("village", dict(sun_x=sx, sun_y=sy, night=night))
+
+PLAN = dict(
+    ep="ep30",
+    tint=("#EFE6F6", 0.08),
+    grain=0.95,
+    vig=0.28,
+    plates={
+        "title": dict(
+            bg=KUT(800, 460),
+            cast=[A("salim", 400, 1620, 1.85, "happy", 100, 94),
+                  A("granny", 720, 1610, 1.75, "happy", 60, 66, flip=True)],
+            props=[Q("shelf", x0=180, x1=420, y=1560)]),
+        # ---- act 1
+        "s01": dict(bg=YARD(820, 430),
+                    cast=[A("salim", 470, 1620, 2.00, "sad", 86, 90)]),
+        "s02": dict(bg=YARD(830, 435),
+                    cast=[A("salim", 470, 1620, 2.00, "sorry", 100, 94)]),
+        "s03": dict(bg=YARD(840, 440),
+                    cast=[A("granny", 720, 1600, 2.00, "calm", 110, 104, flip=True),
+                          A("salim", 360, 1620, 1.80, "worried", 20, 30)]),
+        "s04": dict(bg=YARD(850, 445),
+                    cast=[A("salim", 470, 1620, 2.00, "sorry", 86, 90)]),
+        "s05": dict(bg=YARD(860, 450),
+                    cast=[A("granny", 720, 1600, 2.05, "happy", 96, 102, flip=True),
+                          A("salim", 360, 1620, 1.75, "calm", 20, 30)]),
+        "s06": dict(bg=YARD(870, 455),
+                    cast=[A("salim", 470, 1620, 1.95, "calm", 96, 104)],
+                    props=[Q("table", x=880, y_top=1520, w=190, h=180)]),
+        "s07": dict(bg=YARD(880, 460),
+                    cast=[A("salim", 470, 1620, 1.95, "happy", 96, 104)],
+                    props=[Q("table", x=880, y_top=1520, w=190, h=180)]),
+        "s08": dict(bg=YARD(880, 460),
+                    cast=[A("salim", 470, 1620, 2.00, "happy", 96, 104)]),
+        "s09": dict(bg=YARD(880, 460),
+                    cast=[A("salim", 470, 1620, 2.05, "grin", 110, 104)]),
+        # ---- act 2
+        "s10": dict(bg=YARD(880, 460),
+                    cast=[A("yusuf", 620, 1620, 1.95, "happy", 100, 94, flip=True),
+                          A("salim", 360, 1620, 1.80, "happy", 24, 30)]),
+        "s11": dict(bg=YARD(880, 460),
+                    cast=[A("yusuf", 620, 1620, 1.95, "shock", 110, 104, flip=True)],
+                    props=[Q("table", x=860, y_top=1520, w=180, h=170)]),
+        "s12": dict(bg=YARD(880, 460),
+                    cast=[A("yusuf", 620, 1620, 2.00, "worried", 100, 94, flip=True),
+                          A("salim", 360, 1620, 1.80, "happy", 24, 30)]),
+        "s13": dict(bg=YARD(880, 460),
+                    cast=[A("salim", 470, 1620, 1.95, "grin", 110, 104)]),
+        "s14": dict(bg=YARD(880, 460),
+                    cast=[A("yusuf", 620, 1620, 2.00, "grin", 110, 104, flip=True),
+                          A("salim", 360, 1620, 1.80, "happy", 24, 30)]),
+        "s15": dict(bg=YARD(880, 460),
+                    cast=[A("salim", 400, 1620, 1.90, "happy", 110, 104),
+                          A("yusuf", 660, 1620, 1.85, "happy", 60, 66)]),
+        "s16": dict(bg=KUT(820, 470),
+                    cast=[A("yusuf", 520, 1620, 1.95, "calm", 96, 104)],
+                    props=[Q("table", x=180, y_top=1520, w=190, h=180)]),
+        "s17": dict(bg=KUT(830, 475),
+                    cast=[A("hagg", 700, 1610, 2.05, "calm", 110, 104, flip=True),
+                          A("yusuf", 380, 1620, 1.75, "happy", 24, 30)]),
+        "s18": dict(bg=KUT(840, 480),
+                    cast=[A("yusuf", 500, 1620, 2.00, "happy", 110, 104)]),
+        "s19": dict(bg=KUT(850, 480),
+                    cast=[A("hagg", 700, 1610, 2.05, "grin", 110, 104, flip=True),
+                          A("salim", 380, 1620, 1.75, "happy", 24, 30)]),
+        "s20": dict(bg=KUT(860, 480),
+                    cast=[A("karim", 600, 1620, 1.95, "grin", 110, 104, flip=True),
+                          A("yusuf", 380, 1620, 1.80, "happy", 24, 30)]),
+        "s21": dict(bg=KUT(870, 480),
+                    cast=[A("karim", 520, 1620, 2.00, "happy", 96, 104)],
+                    props=[Q("table", x=880, y_top=1520, w=190, h=180)]),
+        # ---- act 3
+        "s22": dict(bg=KUT(880, 480),
+                    cast=[A("salim", 380, 1620, 1.80, "happy", 86, 90),
+                          A("yusuf", 540, 1620, 1.75, "happy", 86, 90),
+                          A("karim", 700, 1620, 1.70, "happy", 86, 90)],
+                    props=[Q("shelf", x0=160, x1=380, y=1560)]),
+        "s23": dict(bg=KUT(880, 480),
+                    cast=[A("salim", 360, 1620, 1.78, "happy", 96, 104),
+                          A("yusuf", 520, 1620, 1.75, "happy", 96, 104),
+                          A("karim", 680, 1620, 1.72, "happy", 96, 104),
+                          A("maryam", 840, 1620, 1.68, "happy", 96, 104)]),
+        "s24": dict(bg=YARD(820, 430, 2, 250, 430, night=True),
+                    cast=[A("salim", 420, 1620, 1.90, "calm", 96, 104),
+                          A("granny", 720, 1600, 1.85, "happy", 60, 66, flip=True)],
+                    props=[Q("lantern", x=880, y=1380, h=170)]),
+        "s25": dict(bg=YARD(830, 435, 2, 250, 430, night=True),
+                    cast=[A("granny", 700, 1600, 2.00, "grin", 110, 104, flip=True),
+                          A("salim", 360, 1620, 1.80, "happy", 24, 30)]),
+        "s26": dict(bg=YARD(840, 440, 2, 250, 430, night=True),
+                    cast=[A("salim", 470, 1620, 2.00, "grin", 110, 104)],
+                    props=[Q("lantern", x=880, y=1380, h=170)]),
+        "s27": dict(bg=VILL(320, 950, night=True),
+                    cast=[A("salim", 470, 1620, 2.05, "grin", 110, 104),
+                          A("granny", 800, 1610, 1.80, "happy", 60, 66, flip=True)]),
+    },
+    moral=dict(palette=["#F5F0FA", "#EDE5F5", "#E2D7EF"],
+               props=[Q("shelf", x0=240, x1=760, y=1740),
+                      Q("table", x=520, y_top=1800, w=240, h=110),
+                      Q("lantern", x=880, y=1700, h=150)]),
+)

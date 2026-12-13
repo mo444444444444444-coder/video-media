@@ -1,0 +1,332 @@
+{
+ "episode": {
+  "id": "ep31",
+  "slug": "alkhair_yaood",
+  "title": "الخَيرُ يَعود",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية أَخيرَة",
+  "moral": "الخَيرُ يَعود",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in",
+  "subtitle": "حكايةٌ جَديدَة"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباح، جاءَ وَلَدٌ صَغيرٌ اسمُه أَحمد.",
+   "caption": "في الصَّباح،\\Nجاءَ وَلَدٌ صَغيرٌ اسمُه أَحمد.",
+   "cap_short": "وَلَدٌ صَغيرٌ\\Nاسمُه أَحمد"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "كانَ يَحمِلُ سَلَّةً ثَقيلَة.",
+   "caption": "كانَ يَحمِلُ سَلَّةً ثَقيلَة.",
+   "cap_short": "سَلَّةٌ ثَقيلَة"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: أُساعِدُك؟",
+   "caption": "فَقالَ سَليم: أُساعِدُك؟",
+   "cap_short": "أُساعِدُك؟"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ أَحمد: نَعَم، مِن فَضلِك.",
+   "caption": "فَقالَ أَحمد: نَعَم،\\Nمِن فَضلِك.",
+   "cap_short": "نَعَم، مِن فَضلِك"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَمَلا السَّلَّةَ مَعًا.",
+   "caption": "فَحَمَلا السَّلَّةَ مَعًا.",
+   "cap_short": "حَمَلا السَّلَّةَ مَعًا"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ أَحمد: أَنتَ طَيِّب.",
+   "caption": "فَقالَ أَحمد: أَنتَ طَيِّب.",
+   "cap_short": "أَنتَ طَيِّب"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: تَعَلَّمتُ ذلِك مِن جَدَّتي.",
+   "caption": "فَقالَ سَليم: تَعَلَّمتُ ذلِك مِن جَدَّتي.",
+   "cap_short": "تَعَلَّمتُ مِن جَدَّتي"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ مَشَيا إِلى السوق.",
+   "caption": "ثُمَّ مَشَيا إِلى السوق.",
+   "cap_short": "مَشَيا إِلى السوق"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَرَأَ أَحمدُ كيسًا عَلى الأَرض.",
+   "caption": "فَرَأَ أَحمدُ كيسًا عَلى الأَرض.",
+   "cap_short": "كيسٌ عَلى الأَرض"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: نَبحَثُ عَن صاحِبِه.",
+   "caption": "فَقالَ سَليم: نَبحَثُ عَن صاحِبِه.",
+   "cap_short": "نَبحَثُ عَن صاحِبِه"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَوَجَدا الرَّجُلَ قُربَ الدُّكّان.",
+   "caption": "فَوَجَدا الرَّجُلَ قُربَ الدُّكّان.",
+   "cap_short": "وَجَدا الرَّجُل"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَشَكَرَهُما الرَّجُلُ كَثيرًا.",
+   "caption": "فَشَكَرَهُما الرَّجُلُ كَثيرًا.",
+   "cap_short": "شَكَرَهُما كَثيرًا"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ أَحمد: كَيفَ عَرَفتَ؟",
+   "caption": "فَقالَ أَحمد: كَيفَ عَرَفتَ؟",
+   "cap_short": "كَيفَ عَرَفتَ؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: الأَمانَةُ عادَة.",
+   "caption": "فَقالَ سَليم: الأَمانَةُ عادَة.",
+   "cap_short": "الأَمانَةُ عادَة"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي الطَّريق، رَأَيا ماءَ السّاقِيَةِ يَتَدَفَّق.",
+   "caption": "وفي الطَّريق،\\Nرَأَيا ماءَ السّاقِيَةِ يَتَدَفَّق.",
+   "cap_short": "ماءٌ يَجري"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَرَدَّ أَحمدُ الماءَ إِلى السّاقِيَة.",
+   "caption": "فَرَدَّ أَحمدُ الماءَ إِلى السّاقِيَة.",
+   "cap_short": "أَغلَقَ الصُّنبور"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَضَحِكَ سَليمٌ وقال: تَعَلَّمتَ سَريعًا.",
+   "caption": "فَضَحِكَ سَليمٌ وقال: تَعَلَّمتَ سَريعًا.",
+   "cap_short": "تَعَلَّمتَ سَريعًا"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ جَلَسا في ظِلِّ الشَّجَرَة.",
+   "caption": "ثُمَّ جَلَسا في ظِلِّ الشَّجَرَة.",
+   "cap_short": "جَلَسا في الظِّل"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَكى سَليمٌ عَنِ العُصفورِ والماءِ والكِتاب.",
+   "caption": "فَحَكى سَليمٌ عَنِ العُصفورِ والماءِ والكِتاب.",
+   "cap_short": "حَكى الحَكايا"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ أَحمد: كَم حِكايَةً تَعرِف!",
+   "caption": "فَقالَ أَحمد: كَم حِكايَةً تَعرِف!",
+   "cap_short": "كَم حِكايَةً تَعرِف!"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: كُلُّها مِن جَدَّتي.",
+   "caption": "فَقالَ سَليم: كُلُّها مِن جَدَّتي.",
+   "cap_short": "كُلُّها مِن جَدَّتي"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في المَساء، رَجَعَ أَحمدُ إِلى بَيتِه.",
+   "caption": "في المَساء،\\Nرَجَعَ أَحمدُ إِلى بَيتِه.",
+   "cap_short": "رَجَعَ أَحمدُ\\Nإِلى بَيتِه"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَكى لِأُمِّه ما فَعَل.",
+   "caption": "فَحَكى لِأُمِّه ما فَعَل.",
+   "cap_short": "حَكى لِأُمِّه"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَت أُمُّه: صارَ عِندَكَ صَديقٌ طَيِّب.",
+   "caption": "فَقالَت أُمُّه: صارَ عِندَكَ صَديقٌ طَيِّب.",
+   "cap_short": "صارَ عِندَكَ\\Nصَديقٌ طَيِّب"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وفي اللَّيل، تَحَدَّثَ سَليمٌ مَعَ الجَدَّة.",
+   "caption": "وفي اللَّيل،\\Nتَحَدَّثَ سَليمٌ مَعَ الجَدَّة.",
+   "cap_short": "تَحَدَّثَ مَعَ الجَدَّة"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَت: الخَيرُ يَعود.",
+   "caption": "فَقالَت: الخَيرُ يَعود.",
+   "cap_short": "الخَيرُ يَعود"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ سَليم: مَن عَلَّمَ خَيرًا نالَ خَيرًا.",
+   "caption": "وقالَ سَليم: مَن عَلَّمَ خَيرًا نالَ خَيرًا.",
+   "cap_short": "مَن عَلَّمَ خَيرًا\\Nنالَ خَيرًا"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep31_s01.mp3",
+   "audio/ep31_s02.mp3",
+   "audio/ep31_s03.mp3",
+   "audio/ep31_s04.mp3",
+   "audio/ep31_s05.mp3",
+   "audio/ep31_s06.mp3",
+   "audio/ep31_s07.mp3",
+   "audio/ep31_s08.mp3",
+   "audio/ep31_s09.mp3",
+   "audio/ep31_s10.mp3",
+   "audio/ep31_s11.mp3",
+   "audio/ep31_s12.mp3",
+   "audio/ep31_s13.mp3",
+   "audio/ep31_s14.mp3",
+   "audio/ep31_s15.mp3",
+   "audio/ep31_s16.mp3",
+   "audio/ep31_s17.mp3",
+   "audio/ep31_s18.mp3",
+   "audio/ep31_s19.mp3",
+   "audio/ep31_s20.mp3",
+   "audio/ep31_s21.mp3",
+   "audio/ep31_s22.mp3",
+   "audio/ep31_s23.mp3",
+   "audio/ep31_s24.mp3",
+   "audio/ep31_s25.mp3",
+   "audio/ep31_s26.mp3",
+   "audio/ep31_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ },
+ "subtitle": "حكايةٌ جَديدَة"
+}

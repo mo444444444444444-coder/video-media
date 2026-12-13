@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep33",
+  "slug": "al_shajaa",
+  "title": "الشَّجاعَةُ تَغلِبُ الخَوف",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الخَوف",
+  "moral": "الشَّجاعَةُ تَغلِبُ الخَوف",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "night_blue",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "في اللَّيل، سَمِعَ سَليمٌ صَوتًا في الفِناء.",
+   "caption": "في اللَّيل،\\Nسَمِعَ سَليمٌ صَوتًا في الفِناء.",
+   "cap_short": "صَوتٌ في الفِناء"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "فَخافَ واختَبَأ تَحتَ الغِطاء.",
+   "caption": "فَخافَ واختَبَأ تَحتَ الغِطاء.",
+   "cap_short": "اختَبَأ تَحتَ الغِطاء"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "فَقالَ: لا شَكَّ أَنَّهُ وَحش.",
+   "caption": "فَقالَ: لا شَكَّ أَنَّهُ وَحش.",
+   "cap_short": "لا شَكَّ أَنَّهُ وَحش"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "فَنادى: يا جَدَّتي! تَعالَي.",
+   "caption": "فَنادى: يا جَدَّتي!\\Nتَعالَي.",
+   "cap_short": "يا جَدَّتي! تَعالَي"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "فَجاءَتِ الجَدَّةُ بِمِصباح.",
+   "caption": "فَجاءَتِ الجَدَّةُ بِمِصباح.",
+   "cap_short": "جاءَت بِمِصباح"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "فَقالَت: هاتِ يَدَك، ونَنظُر مَعًا.",
+   "caption": "فَقالَت: هاتِ يَدَك،\\Nونَنظُر مَعًا.",
+   "cap_short": "هاتِ يَدَك"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "فَمَشَيا إِلى الفِناءِ بِهُدوء.",
+   "caption": "فَمَشَيا إِلى الفِناءِ بِهُدوء.",
+   "cap_short": "مَشَيا بِهُدوء"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "فَوَجَدا عُصفورًا صَغيرًا عَلى الشَّجَرَة.",
+   "caption": "فَوَجَدا عُصفورًا صَغيرًا عَلى الشَّجَرَة.",
+   "cap_short": "عُصفورٌ عَلى الشَّجَرَة"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "كانَ يُرَفْرِفُ ويَصيح.",
+   "caption": "كانَ يُرَفْرِفُ ويَصيح.",
+   "cap_short": "يُرَفْرِفُ ويَصيح"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "فَقالَتِ الجَدَّة: الصَّوتُ كانَ مِنه.",
+   "caption": "فَقالَتِ الجَدَّة: الصَّوتُ كانَ مِنه.",
+   "cap_short": "الصَّوتُ كانَ مِنه"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "فَضَحِكَ سَليمٌ مِن نَفسِه.",
+   "caption": "فَضَحِكَ سَليمٌ مِن نَفسِه.",
+   "cap_short": "ضَحِكَ مِن نَفسِه"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "فَقالَ: كُنتُ أَخافُ مِن عُصفور.",
+   "caption": "فَقالَ: كُنتُ أَخافُ مِن عُصفور.",
+   "cap_short": "أَخافُ مِن عُصفور!"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "فَقالَت: الخَوفُ يَكبُرُ في الظَّلام.",
+   "caption": "فَقالَت: الخَوفُ يَكبُرُ في الظَّلام.",
+   "cap_short": "الخَوفُ يَكبُرُ\\Nفي الظَّلام"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "ثُمَّ هَبَّت رِيحٌ فَتَحَرَّكَ الغُصن.",
+   "caption": "ثُمَّ هَبَّت رِيحٌ فَتَحَرَّكَ الغُصن.",
+   "cap_short": "هَبَّت رِيح"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "فَخافَ العُصفورُ وأَفلَتَ مِنَ الشَّجَرَة.",
+   "caption": "فَخافَ العُصفورُ وأَفلَتَ مِنَ الشَّجَرَة.",
+   "cap_short": "أَفلَتَ العُصفور"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: نُساعِدُه.",
+   "caption": "فَقالَ سَليم: نُساعِدُه.",
+   "cap_short": "نُساعِدُه"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "فَجاءَ بِسَلَّةٍ ووَضَعَها تَحتَ الغُصن.",
+   "caption": "فَجاءَ بِسَلَّةٍ ووَضَعَها تَحتَ الغُصن.",
+   "cap_short": "سَلَّةٌ تَحتَ الغُصن"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "فَنَزَلَ العُصفورُ في السَّلَّة.",
+   "caption": "فَنَزَلَ العُصفورُ في السَّلَّة.",
+   "cap_short": "نَزَلَ في السَّلَّة"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "فَقالَتِ الجَدَّة: أَنتَ شُجاعٌ الآن.",
+   "caption": "فَقالَتِ الجَدَّة: أَنتَ شُجاعٌ الآن.",
+   "cap_short": "أَنتَ شُجاعٌ الآن"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "فَقالَ سَليم: الخَوفُ ذَهَبَ لَمّا نَظَرت.",
+   "caption": "فَقالَ سَليم: الخَوفُ ذَهَبَ لَمّا نَظَرت.",
+   "cap_short": "الخَوفُ ذَهَبَ"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "في الصَّباح، حَكى سَليمٌ لِأَصدِقائِه.",
+   "caption": "في الصَّباح،\\Nحَكى سَليمٌ لِأَصدِقائِه.",
+   "cap_short": "حَكى لِأَصدِقائِه"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "فَقالَ كَريم: وأَنا أَخافُ مِنَ الظَّلام.",
+   "caption": "فَقالَ كَريم: وأَنا أَخافُ مِنَ الظَّلام.",
+   "cap_short": "أَخافُ مِنَ الظَّلام"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "فَقالَ سَليم: اِنظُر تَحتَ السَّرير فَقَط.",
+   "caption": "فَقالَ سَليم: اِنظُر تَحتَ السَّرير فَقَط.",
+   "cap_short": "اِنظُر تَحتَ السَّرير"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "فَضَحِكَ الأَولادُ كُلُّهُم.",
+   "caption": "فَضَحِكَ الأَولادُ كُلُّهُم.",
+   "cap_short": "ضَحِكَ الأَولاد"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "ثُمَّ لَعِبوا في الفِناءِ حَتّى المَساء.",
+   "caption": "ثُمَّ لَعِبوا في الفِناءِ حَتّى المَساء.",
+   "cap_short": "لَعِبوا حَتّى المَساء"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "فَقالَتِ الجَدَّة: الشَّجاعَةُ نَظرٌ لا صُراخ.",
+   "caption": "فَقالَتِ الجَدَّة: الشَّجاعَةُ نَظرٌ لا صُراخ.",
+   "cap_short": "الشَّجاعَةُ نَظرٌ"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "وقالَ سَليم: الشَّجاعَةُ تَغلِبُ الخَوف.",
+   "caption": "وقالَ سَليم: الشَّجاعَةُ تَغلِبُ الخَوف.",
+   "cap_short": "الشَّجاعَةُ تَغلِبُ\\Nالخَوف"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep33_s01.mp3",
+   "audio/ep33_s02.mp3",
+   "audio/ep33_s03.mp3",
+   "audio/ep33_s04.mp3",
+   "audio/ep33_s05.mp3",
+   "audio/ep33_s06.mp3",
+   "audio/ep33_s07.mp3",
+   "audio/ep33_s08.mp3",
+   "audio/ep33_s09.mp3",
+   "audio/ep33_s10.mp3",
+   "audio/ep33_s11.mp3",
+   "audio/ep33_s12.mp3",
+   "audio/ep33_s13.mp3",
+   "audio/ep33_s14.mp3",
+   "audio/ep33_s15.mp3",
+   "audio/ep33_s16.mp3",
+   "audio/ep33_s17.mp3",
+   "audio/ep33_s18.mp3",
+   "audio/ep33_s19.mp3",
+   "audio/ep33_s20.mp3",
+   "audio/ep33_s21.mp3",
+   "audio/ep33_s22.mp3",
+   "audio/ep33_s23.mp3",
+   "audio/ep33_s24.mp3",
+   "audio/ep33_s25.mp3",
+   "audio/ep33_s26.mp3",
+   "audio/ep33_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

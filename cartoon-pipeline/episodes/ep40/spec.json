@@ -1,0 +1,326 @@
+{
+ "episode": {
+  "id": "ep40",
+  "slug": "khaytun_fi_alhawa",
+  "title": "خَيطٌ في الهَواء",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية طائِرَةٍ وَرَقِيَّة",
+  "moral": "جَرِّبْ تَغييرًا صَغيرًا",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "في السّوقِ، رَأَتْ مَريمُ طائِرَةً وَرَقِيَّةً حَمراءَ.",
+   "caption": "رَأَتْ مَريمُ\\Nطائِرَةً حَمراءَ",
+   "cap_short": "رَأَتْ مَريمُ\\Nطائِرَةً حَمراءَ"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "قالَتْ لِسَليمٍ: ما رَأيُكَ أَنْ نَصنَعَ واحِدَةً؟",
+   "caption": "يا سَليمُ،\\Nلِنَصنَعْ طائِرَةً",
+   "cap_short": "يا سَليمُ،\\Nلِنَصنَعْ طائِرَةً"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "أَعطاهُما البائِعُ وَرَقًا زائِدًا لا يَحتاجُ إِلَيهِ.",
+   "caption": "أَعطاهُما البائِعُ\\Nوَرَقًا زائِدًا",
+   "cap_short": "أَعطاهُما البائِعُ\\Nوَرَقًا زائِدًا"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "صَنَعا طائِرَةً زَرقاءَ، وَرَبَطا بِها خَيطًا طَويلًا.",
+   "caption": "صَنَعا مَعًا\\Nطائِرَةً زَرقاءَ",
+   "cap_short": "صَنَعا مَعًا\\Nطائِرَةً زَرقاءَ"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "قالَ سَليمٌ: سَتَطيرُ فَوقَ الشَّجَرَةِ!",
+   "caption": "سَتَطيرُ طائِرَتُنا\\Nفَوقَ الشَّجَرَةِ",
+   "cap_short": "سَتَطيرُ طائِرَتُنا\\Nفَوقَ الشَّجَرَةِ"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "وَخَرَجا إِلى مَرجٍ واسِعٍ بَعيدٍ عَنِ البُيوتِ.",
+   "caption": "خَرَجا مَعًا\\Nإِلى مَرجٍ واسِعٍ",
+   "cap_short": "خَرَجا مَعًا\\Nإِلى مَرجٍ واسِعٍ"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "أَمسَكَ سَليمٌ بِالخَيطِ، وَرَفَعَتْ مَريمُ الطّائِرَةَ.",
+   "caption": "أَمسَكَ بِالخَيطِ\\Nوَرَفَعَتِ الطّائِرَةَ",
+   "cap_short": "أَمسَكَ بِالخَيطِ\\Nوَرَفَعَتِ الطّائِرَةَ"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "وَهَبَّتْ نَسمَةٌ فَرَفَعَتِ الطّائِرَةَ قَليلًا.",
+   "caption": "هَبَّتْ نَسمَةٌ\\Nفَارتَفَعَتْ قَليلًا",
+   "cap_short": "هَبَّتْ نَسمَةٌ\\Nفَارتَفَعَتْ قَليلًا"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "لَكِنَّها دارَتْ في مَكانِها، ثُمَّ سَقَطَتْ.",
+   "caption": "دارَتِ الطّائِرَةُ\\Nثُمَّ سَقَطَتْ",
+   "cap_short": "دارَتِ الطّائِرَةُ\\Nثُمَّ سَقَطَتْ"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "رَكَضَ سَليمٌ أَسرَعَ في المُحاوَلَةِ الثّانِيَةِ.",
+   "caption": "حاوَلَ سَليمٌ\\Nأَنْ يَركُضَ أَسرَعَ",
+   "cap_short": "حاوَلَ سَليمٌ\\Nأَنْ يَركُضَ أَسرَعَ"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "فَدارَتِ الطّائِرَةُ مَرَّةً أُخرى، وَسَقَطَتْ.",
+   "caption": "دارَتْ ثانِيَةً\\Nوَسَقَطَتْ",
+   "cap_short": "دارَتْ ثانِيَةً\\Nوَسَقَطَتْ"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "قالَتْ مَريمُ: لَيسَتِ السُّرعَةُ هِيَ المُشكِلَةَ.",
+   "caption": "السُّرعَةُ لَيسَتْ\\Nهِيَ المُشكِلَةَ",
+   "cap_short": "السُّرعَةُ لَيسَتْ\\Nهِيَ المُشكِلَةَ"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "وَهُما عائِدانِ، مَرّا بِبُستانِ الجَدَّةِ.",
+   "caption": "في طَريقِ العَودَةِ\\Nمَرّا بِالبُستانِ",
+   "cap_short": "في طَريقِ العَودَةِ\\Nمَرّا بِالبُستانِ"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "عَلى السِّياجِ شَريطٌ قُماشِيٌّ يَمتَدُّ مَعَ النَّسيمِ.",
+   "caption": "شَريطُ قُماشٍ\\Nيَمتَدُّ مَعَ النَّسيمِ",
+   "cap_short": "شَريطُ قُماشٍ\\Nيَمتَدُّ مَعَ النَّسيمِ"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "فَقالَتْ مَريمُ: الشَّريطُ لا يَدورُ مِثلَ طائِرَتِنا.",
+   "caption": "الشَّريطُ لا يَدورُ\\Nمِثلَ طائِرَتِنا",
+   "cap_short": "الشَّريطُ لا يَدورُ\\Nمِثلَ طائِرَتِنا"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "سَأَلَتِ الجَدَّةُ: هَلْ لِطائِرَتِكُما ذَيلٌ؟",
+   "caption": "هَلْ لِلطّائِرَةِ\\Nذَيلٌ طَويلٌ؟",
+   "cap_short": "هَلْ لِلطّائِرَةِ\\Nذَيلٌ طَويلٌ؟"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "نَظَرَ الطِّفلانِ إِلى الطّائِرَةِ. كانَتْ بِلا ذَيلٍ!",
+   "caption": "نَظَرا إِلَيها\\Nكانَتْ بِلا ذَيلٍ",
+   "cap_short": "نَظَرا إِلَيها\\Nكانَتْ بِلا ذَيلٍ"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "قالَتِ الجَدَّةُ: قَدْ يُساعِدُها الذَّيلُ عَلى الثَّباتِ.",
+   "caption": "الذَّيلُ يُساعِدُها\\Nعَلى الثَّباتِ",
+   "cap_short": "الذَّيلُ يُساعِدُها\\Nعَلى الثَّباتِ"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "أَخَذا شَريطًا خَفيفًا مِنْ سَلَّةِ القُماشِ.",
+   "caption": "أَخَذا مِنَ السَّلَّةِ\\Nشَريطًا خَفيفًا",
+   "cap_short": "أَخَذا مِنَ السَّلَّةِ\\Nشَريطًا خَفيفًا"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "وَرَبَطَتْ مَريمُ الشَّريطَ بِأَسفَلِ الطّائِرَةِ.",
+   "caption": "رَبَطَتْ مَريمُ\\Nذَيلَ الطّائِرَةِ",
+   "cap_short": "رَبَطَتْ مَريمُ\\Nذَيلَ الطّائِرَةِ"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "وَعادا إِلى المَرجِ، وَانتَظَرا حَتّى هَبَّتْ نَسمَةٌ.",
+   "caption": "عادا إِلى المَرجِ\\Nوَانتَظَرا نَسمَةً",
+   "cap_short": "عادا إِلى المَرجِ\\Nوَانتَظَرا نَسمَةً"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "رَفَعَتْ مَريمُ الطّائِرَةَ وَقالَتْ: اِلآنَ يا سَليمُ!",
+   "caption": "رَفَعَتِ الطّائِرَةَ\\Nاِلآنَ يا سَليمُ",
+   "cap_short": "رَفَعَتِ الطّائِرَةَ\\Nاِلآنَ يا سَليمُ"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "هَذِهِ المَرَّةَ، اِرتَفَعَتِ الطّائِرَةُ دُونَ أَنْ تَدورَ.",
+   "caption": "ارتَفَعَتْ هَذِهِ المَرَّةَ\\Nدُونَ أَنْ تَدورَ",
+   "cap_short": "اِرتَفَعَتْ هَذِهِ المَرَّةَ\\Nدُونَ أَنْ تَدورَ"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "وَبَقِيَ الذَّيلُ يُرَفرِفُ خَلفَها في الهَواءِ.",
+   "caption": "ذَيلُها يُرَفرِفُ\\Nفي الهَواءِ",
+   "cap_short": "ذَيلُها يُرَفرِفُ\\Nفي الهَواءِ"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "ضَحِكَ سَليمٌ: لَمْ نَحتَجْ إِلى طائِرَةٍ جَديدَةٍ!",
+   "caption": "لَمْ نَحتَجْ إِلى\\Nطائِرَةٍ جَديدَةٍ",
+   "cap_short": "لَمْ نَحتَجْ طائِرَةً\\Nجَديدَةً"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "قالَتْ مَريمُ: غَيَّرْنا شَيئًا واحِدًا فَنَجَحْنا.",
+   "caption": "غَيَّرْنا شَيئًا واحِدًا\\Nفَنَجَحْنا",
+   "cap_short": "غَيَّرْنا شَيئًا واحِدًا\\Nفَنَجَحْنا"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "وَظَلَّتِ الطّائِرَةُ الزَّرقاءُ تَرقُصُ فَوقَ المَرجِ.",
+   "caption": "طائِرَتُهُما تَرقُصُ\\Nفَوقَ المَرجِ",
+   "cap_short": "طائِرَتُهُما تَرقُصُ\\Nفَوقَ المَرجِ"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep40_s01.mp3",
+   "audio/ep40_s02.mp3",
+   "audio/ep40_s03.mp3",
+   "audio/ep40_s04.mp3",
+   "audio/ep40_s05.mp3",
+   "audio/ep40_s06.mp3",
+   "audio/ep40_s07.mp3",
+   "audio/ep40_s08.mp3",
+   "audio/ep40_s09.mp3",
+   "audio/ep40_s10.mp3",
+   "audio/ep40_s11.mp3",
+   "audio/ep40_s12.mp3",
+   "audio/ep40_s13.mp3",
+   "audio/ep40_s14.mp3",
+   "audio/ep40_s15.mp3",
+   "audio/ep40_s16.mp3",
+   "audio/ep40_s17.mp3",
+   "audio/ep40_s18.mp3",
+   "audio/ep40_s19.mp3",
+   "audio/ep40_s20.mp3",
+   "audio/ep40_s21.mp3",
+   "audio/ep40_s22.mp3",
+   "audio/ep40_s23.mp3",
+   "audio/ep40_s24.mp3",
+   "audio/ep40_s25.mp3",
+   "audio/ep40_s26.mp3",
+   "audio/ep40_s27.mp3"
+  ]
+ }
+}

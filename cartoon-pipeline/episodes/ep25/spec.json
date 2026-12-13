@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep25",
+  "slug": "yad_wahida",
+  "title": "يَدٌ واحِدَةٌ لا تُصَفِّق",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن التَّعاوُن",
+  "moral": "يَدٌ واحِدَةٌ لا تُصَفِّق",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباح، نادى الفَلّاحُ أَولادَ القَريَة.",
+   "caption": "في الصَّباح،\\Nنادى الفَلّاحُ أَولادَ القَريَة.",
+   "cap_short": "في الصَّباح"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "قالَ: الحَصادُ كَثير، والمَطَرُ قَريب.",
+   "caption": "قالَ: الحَصادُ كَثير،\\Nوالمَطَرُ قَريب.",
+   "cap_short": "قالَ: الحَصادُ كَثير"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ سَليم: نَحمِلُ السِّلالَ قَبلَ المَطَر.",
+   "caption": "فَقالَ سَليم: نَحمِلُ السِّلالَ قَبلَ المَطَر.",
+   "cap_short": "فَقالَ سَليم"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَحَمَلَ سَليمٌ كيسًا كَبيرًا وَحدَه.",
+   "caption": "فَحَمَلَ سَليمٌ كيسًا كَبيرًا وَحدَه.",
+   "cap_short": "فَحَمَلَ سَليمٌ\\Nكيسًا كَبيرًا وَحدَه"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَمالَ الكيسُ وسَقَطَ عَلى الأَرض.",
+   "caption": "فَمالَ الكيسُ وسَقَطَ عَلى الأَرض.",
+   "cap_short": "فَمالَ الكيسُ\\Nوسَقَطَ عَلى الأَرض"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ يوسُف: أَنا أَحمِلُ مَعَك.",
+   "caption": "فَقالَ يوسُف: أَنا أَحمِلُ مَعَك.",
+   "cap_short": "فَقالَ يوسُف"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَحَمَلا الكيسَ مَعًا، فَثَقُلَ عَلَيهِما.",
+   "caption": "فَحَمَلا الكيسَ مَعًا،\\Nفَثَقُلَ عَلَيهِما.",
+   "cap_short": "فَحَمَلا الكيسَ\\Nمَعًا"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ كَريم: وأَنا مَعَكُما.",
+   "caption": "فَقالَ كَريم: وأَنا مَعَكُما.",
+   "cap_short": "فَقالَ كَريم"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَحَمَلوهُ ثَلاثَتُهُم، فَسارَ الكيسُ إِلى العَرَبة.",
+   "caption": "فَحَمَلوهُ ثَلاثَتُهُم،\\Nفَسارَ الكيسُ إِلى العَرَبة.",
+   "cap_short": "فَحَمَلوهُ\\Nثَلاثَتُهُم"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَضَحِكَ الأَولادُ وقالوا: يَدٌ واحِدَةٌ لا تُصَفِّق.",
+   "caption": "فَضَحِكَ الأَولادُ وقالوا: يَدٌ واحِدَةٌ لا تُصَفِّق.",
+   "cap_short": "فَضَحِكَ الأَولادُ\\Nوقالوا"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَجاءَت مَريمُ بِسَلَّةٍ صَغيرَة.",
+   "caption": "فَجاءَت مَريمُ بِسَلَّةٍ صَغيرَة.",
+   "cap_short": "فَجاءَت مَريمُ\\Nبِسَلَّةٍ صَغيرَة"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وقالَت: أَنا أَجمَعُ السَّنابِلَ.",
+   "caption": "وقالَت: أَنا أَجمَعُ السَّنابِلَ.",
+   "cap_short": "وقالَت"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجَمَعوا كُلُّهُم حَتّى امتَلأَتِ السِّلال.",
+   "caption": "فَجَمَعوا كُلُّهُم حَتّى امتَلأَتِ السِّلال.",
+   "cap_short": "فَجَمَعوا كُلُّهُم\\Nحَتّى امتَلأَتِ"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "ثُمَّ نَظَروا إِلى السَّماء: سَحابٌ أَسوَد.",
+   "caption": "ثُمَّ نَظَروا إِلى السَّماء: سَحابٌ أَسوَد.",
+   "cap_short": "ثُمَّ نَظَروا إِلى\\Nالسَّماء"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الفَلّاح: بِقِيَ العَرَبةُ الأَخيرَة.",
+   "caption": "فَقالَ الفَلّاح: بِقِيَ العَرَبةُ الأَخيرَة.",
+   "cap_short": "فَقالَ الفَلّاح"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَدَفَعوا العَرَبةَ جَميعًا.",
+   "caption": "فَدَفَعوا العَرَبةَ جَميعًا.",
+   "cap_short": "فَدَفَعوا العَرَبةَ\\Nجَميعًا"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَدَخَلَتِ العَرَبةُ المَخزَنَ قَبلَ المَطَر.",
+   "caption": "فَدَخَلَتِ العَرَبةُ المَخزَنَ قَبلَ المَطَر.",
+   "cap_short": "فَدَخَلَتِ العَرَبةُ\\Nالمَخزَنَ قَبلَ"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَنَزَلَ المَطَرُ غَزيرًا.",
+   "caption": "فَنَزَلَ المَطَرُ غَزيرًا.",
+   "cap_short": "فَنَزَلَ المَطَرُ\\Nغَزيرًا"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ الفَلّاح: لَو كُنتُم وَحدَكُم لَضاعَ الحَصاد.",
+   "caption": "فَقالَ الفَلّاح: لَو كُنتُم وَحدَكُم لَضاعَ الحَصاد.",
+   "cap_short": "فَقالَ الفَلّاح"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: كُلُّ واحِدٍ مِنّا يَحمِلُ قَليلًا.",
+   "caption": "فَقالَ سَليم: كُلُّ واحِدٍ مِنّا يَحمِلُ قَليلًا.",
+   "cap_short": "فَقالَ سَليم"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "وقالَ يوسُف: ومَعًا نَحمِلُ كَثيرًا.",
+   "caption": "وقالَ يوسُف: ومَعًا نَحمِلُ كَثيرًا.",
+   "cap_short": "وقالَ يوسُف"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وفي المَساء، جَلَسوا في الفِناء يَستَريحون.",
+   "caption": "وفي المَساء،\\Nجَلَسوا في الفِناء يَستَريحون.",
+   "cap_short": "وفي المَساء"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: التَّعاوُنُ يُقصِّرُ الطَّريق.",
+   "caption": "فَقالَتِ الجَدَّة: التَّعاوُنُ يُقصِّرُ الطَّريق.",
+   "cap_short": "فَقالَتِ الجَدَّة"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ كَريم: ولَو كُنّا وَحدَنا لَتَعِبنا.",
+   "caption": "فَقالَ كَريم: ولَو كُنّا وَحدَنا لَتَعِبنا.",
+   "cap_short": "فَقالَ كَريم"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَزَّعَتِ الجَدَّةُ خُبزًا عَلى الأَولاد.",
+   "caption": "فَوَزَّعَتِ الجَدَّةُ خُبزًا عَلى الأَولاد.",
+   "cap_short": "فَوَزَّعَتِ\\Nالجَدَّةُ خُبزًا"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَأَكَلوا وهُم فَرِحون.",
+   "caption": "فَأَكَلوا وهُم فَرِحون.",
+   "cap_short": "فَأَكَلوا وهُم\\Nفَرِحون"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ سَليم: يَدٌ واحِدَةٌ لا تُصَفِّق.",
+   "caption": "وقالَ سَليم: يَدٌ واحِدَةٌ لا تُصَفِّق.",
+   "cap_short": "وقالَ سَليم"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep25_s01.mp3",
+   "audio/ep25_s02.mp3",
+   "audio/ep25_s03.mp3",
+   "audio/ep25_s04.mp3",
+   "audio/ep25_s05.mp3",
+   "audio/ep25_s06.mp3",
+   "audio/ep25_s07.mp3",
+   "audio/ep25_s08.mp3",
+   "audio/ep25_s09.mp3",
+   "audio/ep25_s10.mp3",
+   "audio/ep25_s11.mp3",
+   "audio/ep25_s12.mp3",
+   "audio/ep25_s13.mp3",
+   "audio/ep25_s14.mp3",
+   "audio/ep25_s15.mp3",
+   "audio/ep25_s16.mp3",
+   "audio/ep25_s17.mp3",
+   "audio/ep25_s18.mp3",
+   "audio/ep25_s19.mp3",
+   "audio/ep25_s20.mp3",
+   "audio/ep25_s21.mp3",
+   "audio/ep25_s22.mp3",
+   "audio/ep25_s23.mp3",
+   "audio/ep25_s24.mp3",
+   "audio/ep25_s25.mp3",
+   "audio/ep25_s26.mp3",
+   "audio/ep25_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep29",
+  "slug": "al_sabr",
+  "title": "الصَّبرُ يُثمِر",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الصَّبر",
+  "moral": "الصَّبرُ يُثمِر",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "جاءَ سَليمٌ بِبِذرَةٍ صَغيرَة.",
+   "caption": "جاءَ سَليمٌ بِبِذرَةٍ صَغيرَة.",
+   "cap_short": "بِذرَةٌ صَغيرَة"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ: سَأَزرَعُها الآن.",
+   "caption": "فَقالَ: سَأَزرَعُها الآن.",
+   "cap_short": "سَأَزرَعُها الآن"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَزَرَعَها في الفِناءِ وسَقاها.",
+   "caption": "فَزَرَعَها في الفِناءِ وسَقاها.",
+   "cap_short": "زَرَعَها وسَقاها"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "في الغَد، نَظَرَ إِلى الأَرض: لا شَيء.",
+   "caption": "في الغَد،\\Nنَظَرَ إِلى الأَرض: لا شَيء.",
+   "cap_short": "لا شَيءَ في الأَرض"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ: لِماذا لا تَنبُت؟",
+   "caption": "فَقالَ: لِماذا لا تَنبُت؟",
+   "cap_short": "لِماذا لا تَنبُت؟"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: اِصبِر، النَّبتُ يَحتاجُ وَقتًا.",
+   "caption": "فَقالَتِ الجَدَّة: اِصبِر،\\Nالنَّبتُ يَحتاجُ وَقتًا.",
+   "cap_short": "اِصبِر، النَّبتُ\\Nيَحتاجُ وَقتًا"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسَقاها كُلَّ يَومٍ بِماءٍ قَليل.",
+   "caption": "فَسَقاها كُلَّ يَومٍ بِماءٍ قَليل.",
+   "cap_short": "سَقاها كُلَّ يَوم"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ كَريم: ما زالَت أَرضًا فَقَط.",
+   "caption": "فَقالَ كَريم: ما زالَت أَرضًا فَقَط.",
+   "cap_short": "ما زالَت أَرضًا"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَضَحِكَ سَليمٌ وصَبَر.",
+   "caption": "فَضَحِكَ سَليمٌ وصَبَر.",
+   "cap_short": "ضَحِكَ وصَبَر"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "في الأُسبوعِ الثّاني، ظَهَرَ وَرَقٌ صَغير.",
+   "caption": "في الأُسبوعِ الثّاني،\\Nظَهَرَ وَرَقٌ صَغير.",
+   "cap_short": "وَرَقٌ صَغير"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَصاحَ سَليم: نَبَتَت!",
+   "caption": "فَصاحَ سَليم: نَبَتَت!",
+   "cap_short": "نَبَتَت!"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجاءَ الأَولادُ لِيَرَوا.",
+   "caption": "فَجاءَ الأَولادُ لِيَرَوا.",
+   "cap_short": "جاءَ الأَولادُ\\Nلِيَرَوا"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ يوسُف: كَيفَ صَبَرتَ؟",
+   "caption": "فَقالَ يوسُف: كَيفَ صَبَرتَ؟",
+   "cap_short": "كَيفَ صَبَرتَ؟"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: كُنتُ أَسقيها وأَنتَظِر.",
+   "caption": "فَقالَ سَليم: كُنتُ أَسقيها وأَنتَظِر.",
+   "cap_short": "كُنتُ أَسقيها\\Nوأَنتَظِر"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "ثُمَّ جاءَت رِيحٌ شَديدَة.",
+   "caption": "ثُمَّ جاءَت رِيحٌ شَديدَة.",
+   "cap_short": "جاءَت رِيحٌ شَديدَة"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَخافَ سَليمٌ عَلى النَّبتَة.",
+   "caption": "فَخافَ سَليمٌ عَلى النَّبتَة.",
+   "cap_short": "خافَ عَلى النَّبتَة"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَوَضَعَ حَولَها حاجِزًا مِن خَشَب.",
+   "caption": "فَوَضَعَ حَولَها حاجِزًا مِن خَشَب.",
+   "cap_short": "حاجِزٌ مِن خَشَب"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَتِ الجَدَّة: أَحسَنتَ، هكذا نَحمي ما نُحِب.",
+   "caption": "فَقالَتِ الجَدَّة: أَحسَنتَ،\\Nهكذا نَحمي ما نُحِب.",
+   "cap_short": "نَحمي ما نُحِب"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي الأُسبوعِ الثّالِث، صارَت شَجَرَةً صَغيرَة.",
+   "caption": "وفي الأُسبوعِ الثّالِث،\\Nصارَت شَجَرَةً صَغيرَة.",
+   "cap_short": "صارَت شَجَرَةً\\Nصَغيرَة"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَجَلَسوا كُلُّهُم في ظِلِّها.",
+   "caption": "فَجَلَسوا كُلُّهُم في ظِلِّها.",
+   "cap_short": "جَلَسوا في ظِلِّها"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: الظِّلُّ بارِد!",
+   "caption": "فَقالَ كَريم: الظِّلُّ بارِد!",
+   "cap_short": "الظِّلُّ بارِد!"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: الصَّبرُ أَعطانا ظِلًّا.",
+   "caption": "فَقالَ سَليم: الصَّبرُ أَعطانا ظِلًّا.",
+   "cap_short": "الصَّبرُ أَعطانا ظِلًّا"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وفي المَساء، جاءَ الفَلّاحُ لِيَراها.",
+   "caption": "وفي المَساء،\\Nجاءَ الفَلّاحُ لِيَراها.",
+   "cap_short": "جاءَ الفَلّاحُ\\Nلِيَراها"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: مَن صَبَرَ نالَ.",
+   "caption": "فَقالَ: مَن صَبَرَ نالَ.",
+   "cap_short": "مَن صَبَرَ نالَ"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَتِ الجَدَّة: الصَّبرُ مِفتاحُ الفَرَج.",
+   "caption": "فَقالَتِ الجَدَّة: الصَّبرُ مِفتاحُ الفَرَج.",
+   "cap_short": "الصَّبرُ مِفتاحُ\\Nالفَرَج"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: سَأَزرَعُ واحِدَةً أُخرى.",
+   "caption": "فَقالَ سَليم: سَأَزرَعُ واحِدَةً أُخرى.",
+   "cap_short": "سَأَزرَعُ واحِدَةً\\Nأُخرى"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ: الصَّبرُ يُثمِر.",
+   "caption": "وقالَ: الصَّبرُ يُثمِر.",
+   "cap_short": "الصَّبرُ يُثمِر"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep29_s01.mp3",
+   "audio/ep29_s02.mp3",
+   "audio/ep29_s03.mp3",
+   "audio/ep29_s04.mp3",
+   "audio/ep29_s05.mp3",
+   "audio/ep29_s06.mp3",
+   "audio/ep29_s07.mp3",
+   "audio/ep29_s08.mp3",
+   "audio/ep29_s09.mp3",
+   "audio/ep29_s10.mp3",
+   "audio/ep29_s11.mp3",
+   "audio/ep29_s12.mp3",
+   "audio/ep29_s13.mp3",
+   "audio/ep29_s14.mp3",
+   "audio/ep29_s15.mp3",
+   "audio/ep29_s16.mp3",
+   "audio/ep29_s17.mp3",
+   "audio/ep29_s18.mp3",
+   "audio/ep29_s19.mp3",
+   "audio/ep29_s20.mp3",
+   "audio/ep29_s21.mp3",
+   "audio/ep29_s22.mp3",
+   "audio/ep29_s23.mp3",
+   "audio/ep29_s24.mp3",
+   "audio/ep29_s25.mp3",
+   "audio/ep29_s26.mp3",
+   "audio/ep29_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

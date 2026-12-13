@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep26",
+  "slug": "al_waqt",
+  "title": "الوَقتُ أَثمَنُ مِنَ الذَّهَب",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن الوَقت",
+  "moral": "الوَقتُ أَثمَنُ مِنَ الذَّهَب",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "warm_grain",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الصَّباح، صاحَتِ الجَدَّة: يا سَليم، الكُتّاب!",
+   "caption": "في الصَّباح،\\Nصاحَتِ الجَدَّة: يا سَليم، الكُتّاب!",
+   "cap_short": "نِداءُ الجَدَّة\\Nيا سَليم، الكُتّاب"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: دَقيقَةٌ واحِدَة.",
+   "caption": "فَقالَ سَليم: دَقيقَةٌ واحِدَة.",
+   "cap_short": "دَقيقَةٌ واحِدَة"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَلَعِبَ بِالكُرَةِ في الفِناء.",
+   "caption": "فَلَعِبَ بِالكُرَةِ في الفِناء.",
+   "cap_short": "لَعِبَ بِالكُرَةِ\\Nفي الفِناء"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "ثُمَّ لَعِبَ مَرَّةً أُخرى.",
+   "caption": "ثُمَّ لَعِبَ مَرَّةً أُخرى.",
+   "cap_short": "ثُمَّ لَعِبَ مَرَّةً\\Nأُخرى"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَمَضى الوَقتُ، والشَّمسُ تَعلو.",
+   "caption": "فَمَضى الوَقتُ،\\Nوالشَّمسُ تَعلو.",
+   "cap_short": "مَضى الوَقتُ\\Nوالشَّمسُ تَعلو"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَوَصَلَ الكُتّابَ مُتَأَخِّرًا.",
+   "caption": "فَوَصَلَ الكُتّابَ مُتَأَخِّرًا.",
+   "cap_short": "وَصَلَ مُتَأَخِّرًا"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَوَجَدَ البابَ مُغلَقًا والدَّرسَ بَدَأ.",
+   "caption": "فَوَجَدَ البابَ مُغلَقًا والدَّرسَ بَدَأ.",
+   "cap_short": "البابُ مُغلَق\\Nوالدَّرسُ بَدَأ"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ المُعَلِّم: تَأَخَّرتَ يا سَليم.",
+   "caption": "فَقالَ المُعَلِّم: تَأَخَّرتَ يا سَليم.",
+   "cap_short": "تَأَخَّرتَ يا سَليم"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَجَلَسَ في آخِرِ الصَّفِّ خَجِلًا.",
+   "caption": "فَجَلَسَ في آخِرِ الصَّفِّ خَجِلًا.",
+   "cap_short": "جَلَسَ خَجِلًا\\Nفي آخِرِ الصَّف"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "وَلَم يَفهَم دَرسَ اليَوم.",
+   "caption": "وَلَم يَفهَم دَرسَ اليَوم.",
+   "cap_short": "لَم يَفهَم دَرسَه"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَقالَ يوسُف: كُنتُ سَأَشرَحُ لَك.",
+   "caption": "فَقالَ يوسُف: كُنتُ سَأَشرَحُ لَك.",
+   "cap_short": "كُنتُ سَأَشرَحُ لَك"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: لَيتَني جِئتُ في وَقتي.",
+   "caption": "فَقالَ سَليم: لَيتَني جِئتُ في وَقتي.",
+   "cap_short": "لَيتَني جِئتُ\\Nفي وَقتي"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "في الغَد، ضَبَطَ سَليمٌ ساعَةَ الجَدِّ.",
+   "caption": "في الغَد،\\Nضَبَطَ سَليمٌ ساعَةَ الجَدِّ.",
+   "cap_short": "في الغَد\\Nضَبَطَ السّاعَة"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقامَ قَبلَ النّاس.",
+   "caption": "فَقامَ قَبلَ النّاس.",
+   "cap_short": "قامَ قَبلَ النّاس"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وَغَسَلَ وَجهَه وأَخَذَ كِتابَه.",
+   "caption": "وَغَسَلَ وَجهَه وأَخَذَ كِتابَه.",
+   "cap_short": "غَسَلَ وَجهَه\\Nوأَخَذَ كِتابَه"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَوَصَلَ قَبلَ المُعَلِّم.",
+   "caption": "فَوَصَلَ قَبلَ المُعَلِّم.",
+   "cap_short": "وَصَلَ قَبلَ المُعَلِّم"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَفَتَحَ الكِتابَ وهُوَ يَبتَسِم.",
+   "caption": "فَفَتَحَ الكِتابَ وهُوَ يَبتَسِم.",
+   "cap_short": "فَتَحَ الكِتابَ\\Nوهُوَ يَبتَسِم"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ المُعَلِّم: أَحسَنتَ يا سَليم.",
+   "caption": "فَقالَ المُعَلِّم: أَحسَنتَ يا سَليم.",
+   "cap_short": "أَحسَنتَ يا سَليم"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَفَهِمَ الدَّرسَ كُلَّه.",
+   "caption": "فَفَهِمَ الدَّرسَ كُلَّه.",
+   "cap_short": "فَهِمَ الدَّرسَ كُلَّه"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "وفي المَساء، ساعَدَ يوسُفَ في الواجِب.",
+   "caption": "وفي المَساء،\\Nساعَدَ يوسُفَ في الواجِب.",
+   "cap_short": "ساعَدَ يوسُفَ\\Nفي الواجِب"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَ يوسُف: شُكرًا، فَهِمتُها مِنك.",
+   "caption": "فَقالَ يوسُف: شُكرًا،\\Nفَهِمتُها مِنك.",
+   "cap_short": "شُكرًا، فَهِمتُها\\Nمِنك"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَقالَ سَليم: الوَقتُ لا يَنتَظِر.",
+   "caption": "فَقالَ سَليم: الوَقتُ لا يَنتَظِر.",
+   "cap_short": "الوَقتُ لا يَنتَظِر"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "فَسَأَلَتهُ الجَدَّة: ما أَحلى ما فَعَلتَ؟",
+   "caption": "فَسَأَلَتهُ الجَدَّة: ما أَحلى ما فَعَلتَ؟",
+   "cap_short": "ما أَحلى ما فَعَلت؟"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "out",
+   "transition": "dissolve",
+   "narration": "فَقالَ: صِرتُ أُحِبُّ الصَّباح.",
+   "caption": "فَقالَ: صِرتُ أُحِبُّ الصَّباح.",
+   "cap_short": "صِرتُ أُحِبُّ الصَّباح"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "in",
+   "transition": "fade",
+   "narration": "فَقالَت: مَن صانَ وَقتَه صانَ عَمَلَه.",
+   "caption": "فَقالَت: مَن صانَ وَقتَه صانَ عَمَلَه.",
+   "cap_short": "مَن صانَ وَقتَه\\Nصانَ عَمَلَه"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "right",
+   "transition": "dissolve",
+   "narration": "فَعَلَّقَ سَليمٌ ساعَةَ الجَدِّ عَلى الحائِط.",
+   "caption": "فَعَلَّقَ سَليمٌ ساعَةَ الجَدِّ عَلى الحائِط.",
+   "cap_short": "عَلَّقَ السّاعَة\\Nعَلى الحائِط"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "left",
+   "transition": "fade",
+   "narration": "وقالَ: الوَقتُ أَثمَنُ مِنَ الذَّهَب.",
+   "caption": "وقالَ: الوَقتُ أَثمَنُ مِنَ الذَّهَب.",
+   "cap_short": "الوَقتُ أَثمَنُ\\Nمِنَ الذَّهَب"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep26_s01.mp3",
+   "audio/ep26_s02.mp3",
+   "audio/ep26_s03.mp3",
+   "audio/ep26_s04.mp3",
+   "audio/ep26_s05.mp3",
+   "audio/ep26_s06.mp3",
+   "audio/ep26_s07.mp3",
+   "audio/ep26_s08.mp3",
+   "audio/ep26_s09.mp3",
+   "audio/ep26_s10.mp3",
+   "audio/ep26_s11.mp3",
+   "audio/ep26_s12.mp3",
+   "audio/ep26_s13.mp3",
+   "audio/ep26_s14.mp3",
+   "audio/ep26_s15.mp3",
+   "audio/ep26_s16.mp3",
+   "audio/ep26_s17.mp3",
+   "audio/ep26_s18.mp3",
+   "audio/ep26_s19.mp3",
+   "audio/ep26_s20.mp3",
+   "audio/ep26_s21.mp3",
+   "audio/ep26_s22.mp3",
+   "audio/ep26_s23.mp3",
+   "audio/ep26_s24.mp3",
+   "audio/ep26_s25.mp3",
+   "audio/ep26_s26.mp3",
+   "audio/ep26_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}

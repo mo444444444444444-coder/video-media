@@ -1,0 +1,330 @@
+{
+ "episode": {
+  "id": "ep34",
+  "slug": "man_hawal",
+  "title": "مَن حاوَلَ وَصَل",
+  "series": "حكايات القرية",
+  "subtitle": "حكاية عن المُحاوَلَة",
+  "moral": "مَن حاوَلَ وَصَل",
+  "moral_note": "حكايات القرية",
+  "channel_mark": "الكرتون زمان"
+ },
+ "look": "soft_paper",
+ "title_card": {
+  "image": "images/title.png",
+  "sec": 4.6,
+  "motion": "in"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "image": "images/s01.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "في الفِناء، صَنَعَ سَليمٌ طائِرَةً وَرَقِيَّة.",
+   "caption": "في الفِناء،\\Nصَنَعَ سَليمٌ طائِرَةً وَرَقِيَّة.",
+   "cap_short": "صَنَعَ طائِرَةً وَرَقِيَّة"
+  },
+  {
+   "n": 2,
+   "image": "images/s02.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "فَأَطلَقَها، فَسَقَطَت عَلى الأَرض.",
+   "caption": "فَأَطلَقَها،\\Nفَسَقَطَت عَلى الأَرض.",
+   "cap_short": "سَقَطَت عَلى الأَرض"
+  },
+  {
+   "n": 3,
+   "image": "images/s03.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "فَقالَ كَريم: اِترُكها، ما تَطير.",
+   "caption": "فَقالَ كَريم: اِترُكها،\\Nما تَطير.",
+   "cap_short": "اِترُكها، ما تَطير"
+  },
+  {
+   "n": 4,
+   "image": "images/s04.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "wiperight",
+   "narration": "فَقالَ سَليم: أُجَرِّب مَرَّةً أُخرى.",
+   "caption": "فَقالَ سَليم: أُجَرِّب مَرَّةً أُخرى.",
+   "cap_short": "أُجَرِّب مَرَّةً أُخرى"
+  },
+  {
+   "n": 5,
+   "image": "images/s05.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "smoothleft",
+   "narration": "فَغَيَّرَ الحَبلَ، وأَطلَقَها.",
+   "caption": "فَغَيَّرَ الحَبلَ،\\Nوأَطلَقَها.",
+   "cap_short": "غَيَّرَ الحَبل"
+  },
+  {
+   "n": 6,
+   "image": "images/s06.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "circleclose",
+   "narration": "فَمالَت وَسَقَطَت أَيضًا.",
+   "caption": "فَمالَت وَسَقَطَت أَيضًا.",
+   "cap_short": "مالَت وَسَقَطَت"
+  },
+  {
+   "n": 7,
+   "image": "images/s07.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "fade",
+   "narration": "فَجَلَسَ عَلى الأَرضِ وحَزِن.",
+   "caption": "فَجَلَسَ عَلى الأَرضِ وحَزِن.",
+   "cap_short": "جَلَسَ وحَزِن"
+  },
+  {
+   "n": 8,
+   "image": "images/s08.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "dissolve",
+   "narration": "فَجاءَتِ الجَدَّةُ وسَأَلَت.",
+   "caption": "فَجاءَتِ الجَدَّةُ وسَأَلَت.",
+   "cap_short": "جاءَتِ الجَدَّة"
+  },
+  {
+   "n": 9,
+   "image": "images/s09.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "wipeleft",
+   "narration": "فَقالَ: كُلُّ مَرَّةٍ تَسقُط.",
+   "caption": "فَقالَ: كُلُّ مَرَّةٍ تَسقُط.",
+   "cap_short": "كُلُّ مَرَّةٍ تَسقُط"
+  },
+  {
+   "n": 10,
+   "image": "images/s10.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "slideup",
+   "narration": "فَقالَت: أَرِني كَيفَ تَصنَعُها.",
+   "caption": "فَقالَت: أَرِني كَيفَ تَصنَعُها.",
+   "cap_short": "أَرِني كَيفَ تَصنَعُها"
+  },
+  {
+   "n": 11,
+   "image": "images/s11.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "circleopen",
+   "narration": "فَنَظَرَت إِلى الذَّيلِ وقالَت: الذَّيلُ ثَقيل.",
+   "caption": "فَنَظَرَت إِلى الذَّيلِ وقالَت: الذَّيلُ ثَقيل.",
+   "cap_short": "الذَّيلُ ثَقيل"
+  },
+  {
+   "n": 12,
+   "image": "images/s12.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "wiperight",
+   "narration": "فَخَفَّفَ سَليمٌ الذَّيل.",
+   "caption": "فَخَفَّفَ سَليمٌ الذَّيل.",
+   "cap_short": "خَفَّفَ الذَّيل"
+  },
+  {
+   "n": 13,
+   "image": "images/s13.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "smoothleft",
+   "narration": "ثُمَّ رَفَعَ الطائِرَةَ عالِيًا.",
+   "caption": "ثُمَّ رَفَعَ الطائِرَةَ عالِيًا.",
+   "cap_short": "رَفَعَها عالِيًا"
+  },
+  {
+   "n": 14,
+   "image": "images/s14.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "circleclose",
+   "narration": "فَطارَت قَليلًا ثُمَّ سَقَطَت.",
+   "caption": "فَطارَت قَليلًا ثُمَّ سَقَطَت.",
+   "cap_short": "طارَت ثُمَّ سَقَطَت"
+  },
+  {
+   "n": 15,
+   "image": "images/s15.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "fade",
+   "narration": "فَقالَ كَريم: قَرُبَت!",
+   "caption": "فَقالَ كَريم: قَرُبَت!",
+   "cap_short": "قَرُبَت!"
+  },
+  {
+   "n": 16,
+   "image": "images/s16.png",
+   "sec": 9.5,
+   "motion": "pan_l",
+   "transition": "dissolve",
+   "narration": "فَرَكَّبَ سَليمٌ عُودًا أَصغَر.",
+   "caption": "فَرَكَّبَ سَليمٌ عُودًا أَصغَر.",
+   "cap_short": "عُودٌ أَصغَر"
+  },
+  {
+   "n": 17,
+   "image": "images/s17.png",
+   "sec": 9.5,
+   "motion": "diag_br",
+   "transition": "wipeleft",
+   "narration": "وَجَرَبَ مَرَّةً ثالِثَة.",
+   "caption": "وَجَرَبَ مَرَّةً ثالِثَة.",
+   "cap_short": "جَرَبَ مَرَّةً ثالِثَة"
+  },
+  {
+   "n": 18,
+   "image": "images/s18.png",
+   "sec": 9.5,
+   "motion": "tilt_up",
+   "transition": "slideup",
+   "narration": "فَطارَت الطائِرَةُ فَوقَ الشَّجَرَة.",
+   "caption": "فَطارَت الطائِرَةُ فَوقَ الشَّجَرَة.",
+   "cap_short": "فَوقَ الشَّجَرَة!"
+  },
+  {
+   "n": 19,
+   "image": "images/s19.png",
+   "sec": 9.5,
+   "motion": "breathe",
+   "transition": "circleopen",
+   "narration": "فَصاحَ الأَولادُ فَرِحين.",
+   "caption": "فَصاحَ الأَولادُ فَرِحين.",
+   "cap_short": "صاحَ الأَولادُ\\Nفَرِحين"
+  },
+  {
+   "n": 20,
+   "image": "images/s20.png",
+   "sec": 9.5,
+   "motion": "diag_tr",
+   "transition": "wiperight",
+   "narration": "فَقالَ كَريم: كَيفَ فَعَلتَ؟",
+   "caption": "فَقالَ كَريم: كَيفَ فَعَلتَ؟",
+   "cap_short": "كَيفَ فَعَلتَ؟"
+  },
+  {
+   "n": 21,
+   "image": "images/s21.png",
+   "sec": 9.5,
+   "motion": "drift",
+   "transition": "smoothleft",
+   "narration": "فَقالَ سَليم: لَم أَترُكها تَسقُط.",
+   "caption": "فَقالَ سَليم: لَم أَترُكها تَسقُط.",
+   "cap_short": "لَم أَترُكها تَسقُط"
+  },
+  {
+   "n": 22,
+   "image": "images/s22.png",
+   "sec": 9.5,
+   "motion": "diag_bl",
+   "transition": "circleclose",
+   "narration": "فَجاءَ يوسُفُ لِيَراها.",
+   "caption": "فَجاءَ يوسُفُ لِيَراها.",
+   "cap_short": "جاءَ يوسُفُ لِيَراها"
+  },
+  {
+   "n": 23,
+   "image": "images/s23.png",
+   "sec": 9.5,
+   "motion": "push",
+   "transition": "fade",
+   "narration": "فَصَنَعَ كُلُّ وَلَدٍ طائِرَتَه.",
+   "caption": "فَصَنَعَ كُلُّ وَلَدٍ طائِرَتَه.",
+   "cap_short": "كُلُّ وَلَدٍ صَنَعَ"
+  },
+  {
+   "n": 24,
+   "image": "images/s24.png",
+   "sec": 9.5,
+   "motion": "pan_r",
+   "transition": "dissolve",
+   "narration": "فَطارَت ثَلاثُ طائِرَاتٍ مَعًا.",
+   "caption": "فَطارَت ثَلاثُ طائِرَاتٍ مَعًا.",
+   "cap_short": "ثَلاثُ طائِرَاتٍ مَعًا"
+  },
+  {
+   "n": 25,
+   "image": "images/s25.png",
+   "sec": 9.5,
+   "motion": "tilt_down",
+   "transition": "wipeleft",
+   "narration": "فَقالَتِ الجَدَّة: المُحاوَلَةُ الأَخيرَةُ هِيَ الَّتي تَنجَح.",
+   "caption": "فَقالَتِ الجَدَّة: المُحاوَلَةُ الأَخيرَةُ هِيَ الَّتي تَنجَح.",
+   "cap_short": "المُحاوَلَةُ الأَخيرَة"
+  },
+  {
+   "n": 26,
+   "image": "images/s26.png",
+   "sec": 9.5,
+   "motion": "pull",
+   "transition": "slideup",
+   "narration": "فَضَحِكَ الأَولادُ كُلُّهُم.",
+   "caption": "فَضَحِكَ الأَولادُ كُلُّهُم.",
+   "cap_short": "ضَحِكَ الأَولاد"
+  },
+  {
+   "n": 27,
+   "image": "images/s27.png",
+   "sec": 9.5,
+   "motion": "diag_tl",
+   "transition": "circleopen",
+   "narration": "وقالَ سَليم: مَن حاوَلَ وَصَل.",
+   "caption": "وقالَ سَليم: مَن حاوَلَ وَصَل.",
+   "cap_short": "مَن حاوَلَ وَصَل"
+  }
+ ],
+ "moral_card": {
+  "image": "images/moral.png",
+  "sec": 6.4,
+  "motion": "out"
+ },
+ "audio": {
+  "scene_files": [
+   "audio/ep34_s01.mp3",
+   "audio/ep34_s02.mp3",
+   "audio/ep34_s03.mp3",
+   "audio/ep34_s04.mp3",
+   "audio/ep34_s05.mp3",
+   "audio/ep34_s06.mp3",
+   "audio/ep34_s07.mp3",
+   "audio/ep34_s08.mp3",
+   "audio/ep34_s09.mp3",
+   "audio/ep34_s10.mp3",
+   "audio/ep34_s11.mp3",
+   "audio/ep34_s12.mp3",
+   "audio/ep34_s13.mp3",
+   "audio/ep34_s14.mp3",
+   "audio/ep34_s15.mp3",
+   "audio/ep34_s16.mp3",
+   "audio/ep34_s17.mp3",
+   "audio/ep34_s18.mp3",
+   "audio/ep34_s19.mp3",
+   "audio/ep34_s20.mp3",
+   "audio/ep34_s21.mp3",
+   "audio/ep34_s22.mp3",
+   "audio/ep34_s23.mp3",
+   "audio/ep34_s24.mp3",
+   "audio/ep34_s25.mp3",
+   "audio/ep34_s26.mp3",
+   "audio/ep34_s27.mp3"
+  ],
+  "tts": {
+   "engine": "edge-tts",
+   "default_voice": "ar-EG-SalmaNeural"
+  }
+ }
+}
