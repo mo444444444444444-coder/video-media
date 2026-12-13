@@ -16,6 +16,7 @@ R.pal=lambda name: {'maryam':('#B47A9A','#764D78','#422E46'),'granny':('#C69654'
 
 EP=Path('../episodes/ep45'); BUILD=EP/'build'
 CAPTIONS_PATH=EP/'captions.json'
+SIT_SCENES={0,3}  # scene 01 «جَلَسَتِ الجَدَّةُ» and scene 04 «وَاجْلِسِي هُنَا»: granny sits; pose comes from the shared rig
 CAPTIONS=json.loads(CAPTIONS_PATH.read_text(encoding='utf-8'))
 assert len(CAPTIONS)==30 and all(len(CAPTIONS[f'{i:02}'])==2 for i in range(1,28))
 W,H,FPS=R.W,R.H,R.FPS
