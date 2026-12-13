@@ -13,6 +13,19 @@ SAND = (226, 190, 142)
 NIGHT = (38, 54, 84)
 
 
+def _ground_shadow(cv, x, y, w, h, colour=(30, 21, 15), strength=1.0):
+    """Soft contact shadow on the sand (parent, 2026-12-13): rings fade outward."""
+    import os as _os
+    if _os.environ.get("NOSHADOW"):
+        return
+    shl = cv.layer((x - w - 12, y - h - 12, x + w + 12, y + h + 24))
+    for k, al in enumerate((14, 20, 26, 32, 38, 44, 52, 62)):
+        f = 1.0 - k * 0.075
+        shl.ell((x - w * f, y - h * f, x + w * f, y + h * f),
+                colour + (min(92, int(al * strength)),))
+    cv.paste(shl)
+
+
 def _shadow(cv, lay, dx=5, dy=10, blur=10, alpha=58):
     cv.paste(lay, shadow=dict(dx=dx, dy=dy, blur=blur, alpha=alpha))
 
@@ -36,6 +49,7 @@ def jar(cv, x, y_base, h, w, colour=CLAY, broken=False, dry=False):
                   (x - w * 0.15, y_base - body_h * 0.2)], (0, 0, 0, 0))
     lay.wobble(amp=1.0, seed=int(x) % 811)
     if not dry:
+        _ground_shadow(cv, x, y_base, w * 0.72, max(9.0, h * 0.09))
         _shadow(cv, lay)
     return lay
 
@@ -47,6 +61,7 @@ def ball(cv, x, y, r, colour=(198, 76, 58)):
               (246, 232, 208))
     lay.ell((x - r * 0.55, y - r * 0.6, x - r * 0.1, y - r * 0.15), (255, 246, 232))
     lay.wobble(amp=0.8, seed=int(x) % 733)
+    _ground_shadow(cv, x, y + r * 0.82, r * 1.02, max(7.0, r * 0.26))
     _shadow(cv, lay, dy=6, blur=8)
     return lay
 
@@ -380,12 +395,18 @@ def boat(cv, x, y, w, sail=(246, 240, 220), hull=(120, 78, 52)):
     return lay
 
 
-def birds(cv, pts, s=1.0, colour=(64, 62, 58)):
-    lay = cv.layer((min(p[0] for p in pts) - 60 * s, min(p[1] for p in pts) - 40 * s,
-                    max(p[0] for p in pts) + 60 * s, max(p[1] for p in pts) + 40 * s))
-    for (x, y) in pts:
-        lay.arc((x - 22 * s, y - 10 * s, x, y + 12 * s), 200, 340, 5 * s, colour)
-        lay.arc((x, y - 10 * s, x + 22 * s, y + 12 * s), 200, 340, 5 * s, colour)
+def birds(cv, pts, s=1.0, colour=(150, 146, 138)):
+    """Distant birds: light, soft and varied in size. Dark sharp chevrons read as stray
+    marks rather than birds (parent, 2026-12-13)."""
+    lay = cv.layer((min(p[0] for p in pts) - 70 * s, min(p[1] for p in pts) - 50 * s,
+                    max(p[0] for p in pts) + 70 * s, max(p[1] for p in pts) + 50 * s))
+    for i, (x, y) in enumerate(pts):
+        k = s * (0.78 + 0.22 * (i % 3))          # varied sizes
+        w = 3.0 * k
+        lay.arc((x - 22 * k, y - 10 * k, x, y + 12 * k), 200, 340, w, colour)
+        lay.arc((x, y - 10 * k, x + 22 * k, y + 12 * k), 200, 340, w, colour)
+    a = lay.img.split()[3].point(lambda v: int(v * 0.45))   # ~40% opacity
+    lay.img.putalpha(a)
     cv.paste(lay)
     return lay
 
