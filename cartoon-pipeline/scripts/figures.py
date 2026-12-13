@@ -137,6 +137,21 @@ def _mouth(lay, cx, cy, expr, talk=0.0):
         lay.capsule((cx - 10, cy), (cx + 10, cy), 5, (120, 58, 48))
 
 
+def _ground_shadow(cv, x, y, w, h, colour=(30, 21, 15), strength=1.0):
+    import os as _os
+    if _os.environ.get("NOSHADOW"):
+        return
+    """Soft oval contact shadow centred on the ground line (parent, 2026-12-13):
+    rings fade the edge, 25-35% darker than open sand 40px below the contact."""
+    shl = cv.layer((x - w - 12, y - h - 12, x + w + 12, y + h + 24))
+    # outer rings first: each ellipse REPLACES the pixel, so alpha must grow inward
+    for k, al in enumerate((14, 20, 26, 32, 38, 44, 52, 62)):
+        f = 1.0 - k * 0.075
+        shl.ell((x - w * f, y - h * f, x + w * f, y + h * f),
+                colour + (min(92, int(al * strength)),))
+    cv.paste(shl)
+
+
 def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
         shadow=True, head_tilt=0.0, crouch=0.0, dress=CREAM, vest=VEST,
         hair=None, skin=None, blink=False, look=0.0, talk=0.0, bob=0.0,
@@ -154,23 +169,19 @@ def boy(cv, x, y, s=1.0, arm_l=12, arm_r=12, expr="happy", flip=False,
 
     # legs + feet
     if sit <= 0.05:
+        _ground_shadow(cv, x, y + 12 * s, 68 * s, 30 * s, strength=1.35)
         for sd in (-1, 1):
             hx = x + sd * 24 * s
             lay.capsule((hx, by - 78 * s), (hx + sd * 3 * s, y - 16 * s), 26 * s, SKIN_D_)
-            lay.ell((hx - 20 * s, y - 18 * s, hx + 22 * s, y + 4 * s), (120, 84, 58))
+            lay.rr((hx - 18 * s, y - 16 * s, hx + 18 * s, y + 4 * s), 7 * s, (120, 84, 58))
+            lay.rr((hx - 18 * s, y - 2 * s, hx + 18 * s, y + 4 * s), 6 * s, (98, 68, 48))
 
     if sit > 0.05:
         # seated (parent, 2026-12-13): the skirt spreads on the sand, the knees come
         # forward toward the camera as two mounds, the shins are short, and the two
         # shoes are separate with a gap - one merged oval read as a single foot.
         hem_w = 78 * s
-        # soft oval shadow: concentric rings so the edge fades out (parent, 2026-12-13)
-        sw, shh = 104 * s, 24 * s
-        shl = cv.layer((x - sw - 10, y - shh - 10, x + sw + 10, y + shh + 10))
-        for k, al in enumerate((24, 18, 14, 10, 7, 5)):
-            f = 1.0 - k * 0.11
-            shl.ell((x - sw * f, y - shh * f, x + sw * f, y + shh * f), (30, 21, 15, al))
-        cv.paste(shl)
+        _ground_shadow(cv, x, y + 12 * s, 106 * s, 30 * s)
         # the skirt spreads behind the knees and reaches the sand
         lay.poly([(x - 46 * s, by - 200 * s), (x + 46 * s, by - 200 * s),
                   (x + hem_w, y - 10 * s), (x - hem_w, y - 10 * s)], dress)
@@ -262,15 +273,13 @@ def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False,
     y = y - bob * s + sit * 88 * s
     lay = Layer((x - 150 * s, y0 - 370 * s, x + 150 * s, y0 + 24 * s), cv.R, pad=30)
 
+    if sit <= 0.05:
+        _ground_shadow(cv, x, y0 + 12 * s, 70 * s, 30 * s, strength=1.35)
     # dress
     if sit > 0.05:
         # seated: the dress spreads on the ground, two separate feet in front
-        sw, shh = 108 * s, 24 * s
-        shl = cv.layer((x - sw - 10, y0 - shh - 10, x + sw + 10, y0 + shh + 10))
-        for k, al in enumerate((24, 18, 14, 10, 7, 5)):
-            f = 1.0 - k * 0.11
-            shl.ell((x - sw * f, y0 - shh * f, x + sw * f, y0 + shh * f), (30, 21, 15, al))
-        cv.paste(shl)
+        # the shadow reaches past the dress on both sides so it reads on the sand
+        _ground_shadow(cv, x, y0 + 14 * s, 122 * s, 32 * s)
         lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
                   (x + 86 * s, y0 - 34 * s), (x - 86 * s, y0 - 34 * s)], dress)
         # the hem pools on the ground in a curve, like the boy's robe
@@ -278,10 +287,12 @@ def granny(cv, x, y, s=1.0, arm_l=16, arm_r=16, expr="happy", flip=False,
         lay.ell((x - 88 * s, y0 - 40 * s, x + 88 * s, y0 - 4 * s), shade(dress, 0.88))
         lay.poly([(x - 22 * s, y - 198 * s), (x + 22 * s, y - 198 * s),
                   (x + 40 * s, y0 - 60 * s), (x - 40 * s, y0 - 60 * s)], shade(dress, 1.14))
+        # brown legs join the dress to the shoes - no sand gap under the hem
         for sd in (-1, 1):
             kx = x + sd * 26 * s
-            lay.rr((kx - 18 * s, y0 - 2 * s, kx + 18 * s, y0 + 20 * s), 8 * s, (110, 84, 62))
-            lay.rr((kx - 18 * s, y0 + 11 * s, kx + 18 * s, y0 + 20 * s), 6 * s, (92, 68, 50))
+            lay.capsule((kx, y0 - 44 * s), (kx, y0 - 12 * s), 13 * s, (170, 114, 74))
+            lay.rr((kx - 18 * s, y0 - 18 * s, kx + 18 * s, y0 + 6 * s), 8 * s, (110, 84, 62))
+            lay.rr((kx - 18 * s, y0 - 2 * s, kx + 18 * s, y0 + 6 * s), 6 * s, (92, 68, 50))
     else:
         lay.poly([(x - 44 * s, y - 205 * s), (x + 44 * s, y - 205 * s),
                   (x + 88 * s, y - 40 * s), (x - 88 * s, y - 40 * s)], dress)
