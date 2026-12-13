@@ -117,6 +117,7 @@ def render(i,c,sig):
    name={'hagg':'vendor','umm':'maryam'}.get(name,name); x=v['x']*.53333; y=v['y']*.53333 - (16 if i in (16,18,20,24) else 0); s=v['s']*(.57 if len(actors)==1 else .51)*{'salim':1.0,'yusuf':0.95,'karim':0.90}.get(name,1.0)
    side=-1 if v.get('flip') else 1
    if len(actors)==2: side=1 if k==0 else -1
+   if i==8 and k==1: x+=14
    if i in (1,12,14,15,16,18) and len(names)<3: x=min(399,max(191,x))
    x=min(451,max(125,x)); close=distance=='close' and k==0
    if close:s*=1.06
@@ -151,9 +152,9 @@ def render(i,c,sig):
     feet=ImageDraw.Draw(lay)
     for delta in (-27,27):
      q=x+delta*s
-     feet.rounded_rectangle((q-9*s,y-56*s,q+9*s,y-26*s),radius=round(5*s),fill=R.SKIN)
-     feet.rounded_rectangle((q-13*s,y-32*s,q+13*s,y-9*s),radius=round(6*s),fill='#6B4A2F')
-     feet.ellipse((q-17*s,y-15*s,q+18*s,y+2),fill='#4A3220')
+     feet.rounded_rectangle((q-9*s,y-54*s,q+9*s,y-16*s),radius=round(5*s),fill=R.SKIN)
+     feet.rounded_rectangle((q-12*s,y-30*s,q+12*s,y-2*s),radius=round(6*s),fill='#6B4A2F')
+     feet.ellipse((q-15*s,y-10*s,q+16*s,y+3),fill='#4A3220')
    hd=R.face(name,sh,nod,blink,amp,t); hpos=(round(x-hd.width/2 + nod*.41*s),round(y-268*s-hd.height/2 + 2*math.sin(t*3.2))); lay.alpha_composite(hd,hpos)
    hand=R.limb(lay,x+side*47*s,y-194*s,action,wrist,side,s,coat); hands.append(hand);hand_range[k].append(hand[1])
   actor_bounds=lay.getbbox()
@@ -213,13 +214,13 @@ def render(i,c,sig):
   if i in BIRD_PROP:
    bd=ImageDraw.Draw(frame); mode=BIRD_PROP[i]
    if mode=='basket':
-    BP.basket(bd,428,792,168,58); BP.bird(bd,428,790,1.15,'basket')
+    BP.bird(bd,418,672,2.0,'basket'); BP.basket(bd,418,706,200,66)
    elif mode=='fly':
-    BP.bird(bd,330,404+11*math.sin(t*2.4),1.25,'fly')
+    BP.bird(bd,330,412+11*math.sin(t*2.4),2.4,'fly')
    else:
-    bd.line((14,486,118,462),fill='#5B3E2A',width=9)
-    bd.ellipse((26,448,70,474),fill='#5E7C4A')
-    BP.bird(bd,82,464,1.15,'perch')
+    bd.line((26,410,268,352),fill='#5B3E2A',width=11)
+    bd.ellipse((60,372,116,404),fill='#5E7C4A')
+    BP.bird(bd,212,362,1.95,'perch')
   raw.stdin.write(frame.tobytes())
  raw.stdin.close(); assert raw.wait()==0
  for k in hand_range: assert max(hand_range[k])-min(hand_range[k])>(10 if (i,k) in ((8,0),(25,0)) else 20) and min(blinks[k])<.1,(i,k)

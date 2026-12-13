@@ -150,8 +150,8 @@ def render(i,c,sig):
     feet=ImageDraw.Draw(lay)
     for delta in (-27,27):
      q=x+delta*s
-     feet.rounded_rectangle((q-9*s,y-56*s,q+9*s,y-26*s),radius=round(5*s),fill=R.SKIN)
-     feet.rounded_rectangle((q-13*s,y-32*s,q+13*s,y-9*s),radius=round(6*s),fill='#6B4A2F')
+     feet.rounded_rectangle((q-9*s,y-72*s,q+9*s,y-24*s),radius=round(5*s),fill=R.SKIN)
+     feet.rounded_rectangle((q-13*s,y-36*s,q+13*s,y-6*s),radius=round(6*s),fill='#6B4A2F')
      feet.ellipse((q-17*s,y-15*s,q+18*s,y+2),fill='#4A3220')
    hd=R.face(name,sh,nod,blink,amp,t); hpos=(round(x-hd.width/2 + nod*.41*s),round(y-268*s-hd.height/2 + 2*math.sin(t*3.2))); lay.alpha_composite(hd,hpos)
    hand=R.limb(lay,x+side*47*s,y-194*s,action,wrist,side,s,coat); hands.append(hand);hand_range[k].append(hand[1])
