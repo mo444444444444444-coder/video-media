@@ -143,11 +143,14 @@ def render(i,c,sig):
     side=1; x=293; y-=29
     action=R.interp([(0,24),(1.0,52),(3.12,104),(5.72,104),(8.8,38)],t); wrist=R.interp([(0,9),(2.9,8),(5.75,8),(8.9,21)],t)
    coat,_,_=R.pal(name)
+   if i in BLANKET_SCENES and k==0:
+    action=26+16*math.sin(t*1.1); wrist=10
    R.torso(lay,x,y,s,name,legs=not seat)
    # Draw resting sleeve in front, articulated out from the actual shoulder.
    _,trim,_=R.pal(name)
    passive=43+5*math.sin(t*1.75+k)
-   R.limb(lay,x-side*44*s,y-194*s,passive,-23,-side,s,trim)
+   if not (i in BLANKET_SCENES and k==0):
+    R.limb(lay,x-side*44*s,y-194*s,passive,-23,-side,s,trim)
    if name=='granny':
     feet=ImageDraw.Draw(lay)
     for delta in (-27,27):
@@ -159,13 +162,16 @@ def render(i,c,sig):
    hand=R.limb(lay,x+side*47*s,y-194*s,action,wrist,side,s,coat); hands.append(hand);hand_range[k].append(hand[1])
    if i in BLANKET_SCENES and k==0:
     # scene 02: hiding under the blanket, only his face out
-    bl=ImageDraw.Draw(lay); t0=y-206*s; b0=y+6*s
-    bl.polygon([(x-80*s,t0),(x+80*s,t0),(x+126*s,b0),(x-126*s,b0)],fill='#C7A06B')
-    bl.ellipse((x-126*s,b0-24*s,x+126*s,b0+12*s),fill='#C7A06B')
-    bl.polygon([(x-80*s,t0),(x-18*s,t0),(x-12*s,b0),(x-126*s,b0)],fill='#D3B27C')
-    for fx in (-62,-18,30,74):
-     bl.line((x+fx*s,t0+22*s,x+fx*1.28*s,b0-14*s),fill='#A9834F',width=max(2,int(4*s)))
-    bl.line((x-92*s,t0+3*s,x+92*s,t0+3*s),fill='#8F6B3E',width=max(2,int(5*s)))
+    bl=ImageDraw.Draw(lay); t0=y-198*s; b0=y+8*s
+    bl.ellipse((x-120*s,b0-26*s,x+120*s,b0+16*s),fill=(60,42,24,70))          # soft shadow on the sand
+    hem=[(x-118*s,b0-10*s),(x-88*s,b0+4*s),(x-52*s,b0-6*s),(x-14*s,b0+6*s),(x+24*s,b0-6*s),(x+62*s,b0+4*s),(x+96*s,b0-8*s),(x+122*s,b0+2*s)]
+    bl.polygon([(x-74*s,t0)]+hem+[(x+74*s,t0)],fill='#C7A06B')                # cloth body
+    bl.polygon([(x-74*s,t0),(x-6*s,t0),(x-2*s,b0),(x-118*s,b0-10*s)],fill='#D3B27C')  # lit side
+    for fx,w in ((-58,5),(-20,4),(18,5),(56,4)):
+     bl.line((x+fx*s,t0+26*s,x+fx*1.22*s,b0-18*s),fill='#A9834F',width=max(2,int(w*s)))
+    for fx in (-40,6,46):
+     bl.line((x+fx*s,t0+40*s,x+fx*1.14*s,b0-30*s),fill='#B98F58',width=max(2,int(2*s)))
+    bl.line((x-74*s,t0+2*s,x+74*s,t0+2*s),fill='#8F6B3E',width=max(2,int(4*s)))
   actor_bounds=lay.getbbox()
   d=ImageDraw.Draw(frame)
   # ground detail goes UNDER the actors: grass tufts must never cross a hem
